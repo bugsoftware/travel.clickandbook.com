@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 16:02-0500\n"
+"POT-Creation-Date: 2026-12-08 17:00-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -328,31 +328,6 @@ msgstr ""
 msgid "We could not verify your browser session, so the booking was not sent and your card was not charged. Please go back, reload the page and try again."
 msgstr ""
 #
-# File: module/Application/src/Controller/BookingController.php, line: 288
-msgid "Action Required: New cruise payment received – review required"
-msgstr ""
-#
-# File: module/Application/src/Controller/BookingController.php, line: 839
-# File: module/Application/src/Controller/BookingController.php, line: 2105
-# File: module/Application/src/Controller/BookingController.php, line: 3152
-msgid "Pay Your Reservation Online"
-msgstr ""
-#
-# File: module/Application/src/Controller/BookingController.php, line: 840
-# File: module/Application/src/Controller/BookingController.php, line: 2106
-# File: module/Application/src/Controller/BookingController.php, line: 3153
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1804
-msgid "Securely pay your travel reservations online."
-msgstr ""
-#
-# File: module/Application/src/Controller/BookingController.php, line: 1881
-# File: module/Application/src/Controller/BookingController.php, line: 1882
-# File: module/Application/view/application/booking/details.phtml, line: 540
-# File: module/Application/view/application/booking/details2.phtml, line: 766
-# File: module/Application/view/application/booking/details2.phtml, line: 1207
-msgid "Reservation Details"
-msgstr ""
-#
 # File: module/Application/src/Controller/CartController.php, line: 214
 # File: module/Application/view/application/cart/summary.phtml, line: 1649
 msgid "Your Customized Vacation Package – Ready for Your Review!"
@@ -394,8 +369,8 @@ msgstr ""
 #
 # File: module/Application/src/Controller/CartController.php, line: 325
 # File: module/Application/view/application/booking/details.phtml, line: 499
-# File: module/Application/view/application/booking/details2.phtml, line: 1175
 # File: module/Application/view/application/booking/paynow.phtml, line: 393
+# File: module/Application/view/application/booking/details2.phtml, line: 1176
 # File: module/Application/view/application/cart/partial/cart2-lib.php, line: 174
 # File: module/Application/view/application/cart/confirm.phtml, line: 133
 # File: module/Application/view/application/cart/confirm2.phtml, line: 278
@@ -557,10 +532,10 @@ msgstr ""
 # File: module/Application/view/application/air/index2.phtml, line: 187
 # File: module/Application/view/application/booking/details.phtml, line: 150
 # File: module/Application/view/application/booking/details.phtml, line: 385
+# File: module/Application/view/application/booking/paynow.phtml, line: 334
 # File: module/Application/view/application/booking/details2.phtml, line: 913
 # File: module/Application/view/application/booking/details2.phtml, line: 985
 # File: module/Application/view/application/booking/details2.phtml, line: 1048
-# File: module/Application/view/application/booking/paynow.phtml, line: 334
 # File: module/Application/view/application/cart/partial/cart2-lib.php, line: 136
 # File: module/Application/view/application/cart/confirm.phtml, line: 19
 # File: module/Application/view/application/cart/confirm.phtml, line: 34
@@ -1336,6 +1311,31 @@ msgstr ""
 msgid "Secure Payments powered by stripe"
 msgstr ""
 #
+# File: module/Application/src/Controller/BookingController.php, line: 288
+msgid "Action Required: New cruise payment received – review required"
+msgstr ""
+#
+# File: module/Application/src/Controller/BookingController.php, line: 839
+# File: module/Application/src/Controller/BookingController.php, line: 2106
+# File: module/Application/src/Controller/BookingController.php, line: 3153
+msgid "Pay Your Reservation Online"
+msgstr ""
+#
+# File: module/Application/src/Controller/BookingController.php, line: 840
+# File: module/Application/src/Controller/BookingController.php, line: 2107
+# File: module/Application/src/Controller/BookingController.php, line: 3154
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1804
+msgid "Securely pay your travel reservations online."
+msgstr ""
+#
+# File: module/Application/src/Controller/BookingController.php, line: 1882
+# File: module/Application/src/Controller/BookingController.php, line: 1883
+# File: module/Application/view/application/booking/details.phtml, line: 540
+# File: module/Application/view/application/booking/details2.phtml, line: 766
+# File: module/Application/view/application/booking/details2.phtml, line: 1208
+msgid "Reservation Details"
+msgstr ""
+#
 # File: module/Application/view/application/activities/partial/commission-card.phtml, line: 39
 # File: module/Application/view/application/activities/summary2.phtml, line: 318
 # File: module/Application/view/application/activities/summary2.phtml, line: 326
@@ -1519,10 +1519,10 @@ msgstr ""
 # File: module/Application/view/application/air/index2.phtml, line: 535
 # File: module/Application/view/application/booking/details.phtml, line: 111
 # File: module/Application/view/application/booking/details.phtml, line: 477
-# File: module/Application/view/application/booking/details2.phtml, line: 309
 # File: module/Application/view/application/booking/paynow2.phtml, line: 682
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1129
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1683
+# File: module/Application/view/application/booking/details2.phtml, line: 309
 # File: module/Application/view/application/cars/index.phtml, line: 758
 # File: module/Application/view/application/cars/index2.phtml, line: 356
 # File: module/Application/view/application/cart/partial/cart2-lib.php, line: 92
@@ -1781,10 +1781,10 @@ msgstr ""
 # File: module/Application/view/application/air/index2.phtml, line: 531
 # File: module/Application/view/application/booking/details.phtml, line: 111
 # File: module/Application/view/application/booking/details.phtml, line: 477
-# File: module/Application/view/application/booking/details2.phtml, line: 309
 # File: module/Application/view/application/booking/paynow2.phtml, line: 682
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1129
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1683
+# File: module/Application/view/application/booking/details2.phtml, line: 309
 # File: module/Application/view/application/bus/index.phtml, line: 119
 # File: module/Application/view/application/bus/index2.phtml, line: 276
 # File: module/Application/view/application/bus/search2.phtml, line: 724
@@ -2182,10 +2182,10 @@ msgstr ""
 # File: module/Application/view/application/air/index2.phtml, line: 543
 # File: module/Application/view/application/booking/details.phtml, line: 112
 # File: module/Application/view/application/booking/details.phtml, line: 477
-# File: module/Application/view/application/booking/details2.phtml, line: 310
 # File: module/Application/view/application/booking/paynow2.phtml, line: 683
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1129
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1684
+# File: module/Application/view/application/booking/details2.phtml, line: 310
 # File: module/Application/view/application/cars/index.phtml, line: 756
 # File: module/Application/view/application/cars/index2.phtml, line: 354
 # File: module/Application/view/application/cart/partial/cart2-lib.php, line: 95
@@ -2476,10 +2476,10 @@ msgstr ""
 # File: module/Application/view/application/air/index2.phtml, line: 539
 # File: module/Application/view/application/booking/details.phtml, line: 112
 # File: module/Application/view/application/booking/details.phtml, line: 477
-# File: module/Application/view/application/booking/details2.phtml, line: 310
 # File: module/Application/view/application/booking/paynow2.phtml, line: 683
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1129
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1684
+# File: module/Application/view/application/booking/details2.phtml, line: 310
 # File: module/Application/view/application/bus/index.phtml, line: 124
 # File: module/Application/view/application/bus/index2.phtml, line: 289
 # File: module/Application/view/application/bus/search2.phtml, line: 732
@@ -3078,11 +3078,11 @@ msgstr ""
 # File: module/Application/view/application/air/index2.phtml, line: 524
 # File: module/Application/view/application/air/index2.phtml, line: 528
 # File: module/Application/view/application/air/index2.phtml, line: 529
-# File: module/Application/view/application/booking/details2.phtml, line: 786
 # File: module/Application/view/application/booking/paynow.phtml, line: 344
 # File: module/Application/view/application/booking/paynow2.phtml, line: 480
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1128
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1671
+# File: module/Application/view/application/booking/details2.phtml, line: 786
 # File: module/Application/view/application/cart/confirm.phtml, line: 215
 # File: module/Application/view/application/cart/confirm.phtml, line: 232
 # File: module/Application/view/application/cart/confirm.phtml, line: 721
@@ -3227,12 +3227,12 @@ msgstr ""
 # File: module/Application/view/application/air/passengers2.phtml, line: 454
 # File: module/Application/view/application/air/passengers2.phtml, line: 762
 # File: module/Application/view/application/air/passengers2.phtml, line: 1013
-# File: module/Application/view/application/booking/details2.phtml, line: 1261
 # File: module/Application/view/application/booking/paynow.phtml, line: 42
 # File: module/Application/view/application/booking/paynow.phtml, line: 659
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1097
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1756
 # File: module/Application/view/application/booking/paynowitem.phtml, line: 15
+# File: module/Application/view/application/booking/details2.phtml, line: 1262
 # File: module/Application/view/application/bus/confirm2.phtml, line: 362
 # File: module/Application/view/application/bus/payment.phtml, line: 42
 # File: module/Application/view/application/bus/payment.phtml, line: 47
@@ -3540,9 +3540,9 @@ msgstr ""
 # File: module/Application/view/application/air/passengers2.phtml, line: 252
 # File: module/Application/view/application/air/passengers2.phtml, line: 267
 # File: module/Application/view/application/booking/details.phtml, line: 113
-# File: module/Application/view/application/booking/details2.phtml, line: 313
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1129
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1685
+# File: module/Application/view/application/booking/details2.phtml, line: 313
 # File: module/Application/view/application/cart/partial/cart2-lib.php, line: 98
 # File: module/Application/view/application/cart/passengers.phtml, line: 704
 # File: module/Application/view/application/cart/payment.phtml, line: 338
@@ -3591,9 +3591,9 @@ msgstr ""
 # File: module/Application/view/application/air/summary.phtml, line: 843
 # File: module/Application/view/application/air/passengers2.phtml, line: 267
 # File: module/Application/view/application/booking/details.phtml, line: 113
-# File: module/Application/view/application/booking/details2.phtml, line: 313
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1129
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1685
+# File: module/Application/view/application/booking/details2.phtml, line: 313
 # File: module/Application/view/application/cart/confirm.phtml, line: 511
 # File: module/Application/view/application/cart/passengers.phtml, line: 706
 # File: module/Application/view/application/cart/passengers.phtml, line: 794
@@ -3933,16 +3933,16 @@ msgstr ""
 # File: module/Application/view/application/air/passengersconfirmeddepartures2.phtml, line: 229
 # File: module/Application/view/application/booking/details.phtml, line: 341
 # File: module/Application/view/application/booking/details.phtml, line: 350
-# File: module/Application/view/application/booking/details2.phtml, line: 799
-# File: module/Application/view/application/booking/details2.phtml, line: 968
-# File: module/Application/view/application/booking/details2.phtml, line: 1021
-# File: module/Application/view/application/booking/details2.phtml, line: 1253
 # File: module/Application/view/application/booking/paynow.phtml, line: 627
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1143
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1759
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1762
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1771
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1836
+# File: module/Application/view/application/booking/details2.phtml, line: 799
+# File: module/Application/view/application/booking/details2.phtml, line: 968
+# File: module/Application/view/application/booking/details2.phtml, line: 1021
+# File: module/Application/view/application/booking/details2.phtml, line: 1254
 # File: module/Application/view/application/bus/payment2.phtml, line: 486
 # File: module/Application/view/application/bus/processing.phtml, line: 93
 # File: module/Application/view/application/bus/processing2.phtml, line: 390
@@ -4688,13 +4688,13 @@ msgstr ""
 # File: module/Application/view/application/air/ticketing2.phtml, line: 1345
 # File: module/Application/view/application/air/airline2.phtml, line: 1087
 # File: module/Application/view/application/booking/details.phtml, line: 655
-# File: module/Application/view/application/booking/details2.phtml, line: 1310
-# File: module/Application/view/application/booking/details2.phtml, line: 1351
 # File: module/Application/view/application/booking/paynow.phtml, line: 987
 # File: module/Application/view/application/booking/paynow.phtml, line: 990
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1847
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1859
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1862
+# File: module/Application/view/application/booking/details2.phtml, line: 1311
+# File: module/Application/view/application/booking/details2.phtml, line: 1352
 # File: module/Application/view/application/cars/confirm.phtml, line: 153
 # File: module/Application/view/application/cars/confirm2.phtml, line: 464
 # File: module/Application/view/application/cars/payment2.phtml, line: 532
@@ -5405,8 +5405,8 @@ msgstr ""
 # File: module/Application/view/application/activities/confirm3.phtml, line: 367
 # File: module/Application/view/application/air/confirm2.phtml, line: 321
 # File: module/Application/view/application/air/ticketing2.phtml, line: 591
-# File: module/Application/view/application/booking/details2.phtml, line: 758
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1802
+# File: module/Application/view/application/booking/details2.phtml, line: 758
 # File: module/Application/view/application/bus/confirm2.phtml, line: 392
 # File: module/Application/view/application/bus/processing2.phtml, line: 410
 # File: module/Application/view/application/cars/confirm2.phtml, line: 454
@@ -6106,7 +6106,7 @@ msgstr ""
 # File: module/Application/view/application/air/search.phtml, line: 488
 # File: module/Application/view/application/air/search2.phtml, line: 1016
 # File: module/Application/view/application/air/segment.phtml, line: 139
-# File: module/Application/view/application/booking/details2.phtml, line: 1330
+# File: module/Application/view/application/booking/details2.phtml, line: 1331
 # File: module/Application/view/application/cruises/offer3.phtml, line: 339
 # File: module/Application/view/application/cruises/offer3.phtml, line: 850
 # File: module/Application/view/application/cruises/offer3.phtml, line: 914
@@ -10320,7 +10320,7 @@ msgstr ""
 # File: module/Application/view/application/air/seating2.phtml, line: 896
 # File: module/Application/view/application/air/summary.phtml, line: 39
 # File: module/Application/view/application/air/summary.phtml, line: 202
-# File: module/Application/view/application/booking/details2.phtml, line: 1342
+# File: module/Application/view/application/booking/details2.phtml, line: 1343
 # File: module/Application/view/application/bus/confirm.phtml, line: 87
 # File: module/Application/view/application/bus/confirm2.phtml, line: 336
 # File: module/Application/view/application/bus/index.phtml, line: 117
@@ -11358,7 +11358,7 @@ msgstr ""
 # File: module/Application/view/application/air/passengersconfirmeddepartures2.phtml, line: 133
 # File: module/Application/view/application/booking/cancelmytrip.phtml, line: 79
 # File: module/Application/view/application/booking/details.phtml, line: 642
-# File: module/Application/view/application/booking/details2.phtml, line: 1294
+# File: module/Application/view/application/booking/details2.phtml, line: 1295
 # File: module/Application/view/application/bus/passengers.phtml, line: 155
 # File: module/Application/view/application/bus/payment.phtml, line: 218
 # File: module/Application/view/application/bus/payment2.phtml, line: 444
@@ -11513,7 +11513,7 @@ msgstr ""
 # File: module/Application/view/application/air/passengersconfirmeddepartures2.phtml, line: 134
 # File: module/Application/view/application/booking/cancelmytrip.phtml, line: 80
 # File: module/Application/view/application/booking/details.phtml, line: 638
-# File: module/Application/view/application/booking/details2.phtml, line: 1293
+# File: module/Application/view/application/booking/details2.phtml, line: 1294
 # File: module/Application/view/application/bus/payment.phtml, line: 214
 # File: module/Application/view/application/bus/payment2.phtml, line: 440
 # File: module/Application/view/application/cars/confirm2.phtml, line: 394
@@ -15921,10 +15921,10 @@ msgstr ""
 # File: module/Application/view/application/air/airline2.phtml, line: 1001
 # File: module/Application/view/application/booking/details.phtml, line: 36
 # File: module/Application/view/application/booking/details.phtml, line: 450
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1120
 # File: module/Application/view/application/booking/details2.phtml, line: 783
 # File: module/Application/view/application/booking/details2.phtml, line: 900
 # File: module/Application/view/application/booking/details2.phtml, line: 1084
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1120
 # File: module/Application/view/application/cart/confirm.phtml, line: 19
 # File: module/Application/view/application/cart/confirm.phtml, line: 460
 # File: module/Application/view/application/destinations/index.phtml, line: 447
@@ -16298,7 +16298,7 @@ msgstr ""
 # File: module/Application/view/application/air/seating.phtml, line: 453
 # File: module/Application/view/application/air/summary.phtml, line: 200
 # File: module/Application/view/application/booking/details.phtml, line: 475
-# File: module/Application/view/application/booking/details2.phtml, line: 1145
+# File: module/Application/view/application/booking/details2.phtml, line: 1146
 # File: module/Application/view/application/cart/summary.phtml, line: 77
 # File: module/Application/view/application/cart/summary.phtml, line: 300
 # File: module/Application/view/application/cart/summary.phtml, line: 690
@@ -17881,7 +17881,7 @@ msgstr ""
 #
 # File: module/Application/view/application/agent/commissions.phtml, line: 142
 # File: module/Application/view/application/booking/details.phtml, line: 607
-# File: module/Application/view/application/booking/details2.phtml, line: 1214
+# File: module/Application/view/application/booking/details2.phtml, line: 1215
 # File: module/Application/view/application/disney-tickets/confirm2.phtml, line: 88
 # File: module/Application/view/application/disney-tickets/search.phtml, line: 62
 # File: module/Application/view/application/disney-tickets/select.phtml, line: 286
@@ -19068,15 +19068,15 @@ msgstr ""
 # File: module/Application/view/application/agent/reservations2.phtml, line: 283
 # File: module/Application/view/application/booking/details.phtml, line: 405
 # File: module/Application/view/application/booking/details.phtml, line: 626
-# File: module/Application/view/application/booking/details2.phtml, line: 809
-# File: module/Application/view/application/booking/details2.phtml, line: 833
-# File: module/Application/view/application/booking/details2.phtml, line: 834
-# File: module/Application/view/application/booking/details2.phtml, line: 1034
-# File: module/Application/view/application/booking/details2.phtml, line: 1265
 # File: module/Application/view/application/booking/paynow.phtml, line: 407
 # File: module/Application/view/application/booking/paynow.phtml, line: 439
 # File: module/Application/view/application/booking/paynow.phtml, line: 470
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1564
+# File: module/Application/view/application/booking/details2.phtml, line: 809
+# File: module/Application/view/application/booking/details2.phtml, line: 833
+# File: module/Application/view/application/booking/details2.phtml, line: 834
+# File: module/Application/view/application/booking/details2.phtml, line: 1034
+# File: module/Application/view/application/booking/details2.phtml, line: 1266
 # File: module/Application/view/application/login/reservations.phtml, line: 104
 # File: module/Application/view/application/login/reservations.phtml, line: 106
 # File: module/Application/view/application/login/reservations2.phtml, line: 261
@@ -19147,7 +19147,7 @@ msgstr ""
 # File: module/Application/view/application/agent/reservations.phtml, line: 238
 # File: module/Application/view/application/agent/reservations2.phtml, line: 362
 # File: module/Application/view/application/booking/details.phtml, line: 665
-# File: module/Application/view/application/booking/details2.phtml, line: 1549
+# File: module/Application/view/application/booking/details2.phtml, line: 1550
 # File: module/Application/view/application2/agent/reservations.phtml, line: 360
 msgid "Cancel reservation"
 msgstr ""
@@ -19155,7 +19155,7 @@ msgstr ""
 # File: module/Application/view/application/agent/reservations.phtml, line: 244
 # File: module/Application/view/application/agent/reservations2.phtml, line: 363
 # File: module/Application/view/application/booking/details.phtml, line: 671
-# File: module/Application/view/application/booking/details2.phtml, line: 1550
+# File: module/Application/view/application/booking/details2.phtml, line: 1551
 # File: module/Application/view/application2/agent/reservations.phtml, line: 366
 msgid "Are you sure you want to cancel this reservation?"
 msgstr ""
@@ -19168,7 +19168,7 @@ msgstr ""
 # File: module/Application/view/application/air/ticketing.phtml, line: 1020
 # File: module/Application/view/application/air/ticketing2.phtml, line: 1333
 # File: module/Application/view/application/booking/details.phtml, line: 679
-# File: module/Application/view/application/booking/details2.phtml, line: 1554
+# File: module/Application/view/application/booking/details2.phtml, line: 1555
 # File: module/Application/view/application/cart/summary.phtml, line: 1581
 # File: module/Application/view/application/cart/summary2.phtml, line: 718
 # File: module/Application/view/application/escorted-tours/select.phtml, line: 394
@@ -19195,7 +19195,7 @@ msgstr ""
 # File: module/Application/view/application/agent/reservations.phtml, line: 250
 # File: module/Application/view/application/agent/reservations2.phtml, line: 364
 # File: module/Application/view/application/booking/details.phtml, line: 680
-# File: module/Application/view/application/booking/details2.phtml, line: 1555
+# File: module/Application/view/application/booking/details2.phtml, line: 1556
 # File: module/Application/view/application2/agent/reservations.phtml, line: 372
 msgid "Yes, Cancel reservation"
 msgstr ""
@@ -19285,15 +19285,15 @@ msgstr ""
 # File: module/Application/view/application/air/ticketing2.phtml, line: 822
 # File: module/Application/view/application/air/ticketing2.phtml, line: 1246
 # File: module/Application/view/application/air/ticketing2.phtml, line: 1413
-# File: module/Application/view/application/booking/details2.phtml, line: 770
-# File: module/Application/view/application/booking/details2.phtml, line: 883
-# File: module/Application/view/application/booking/details2.phtml, line: 964
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1108
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1228
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1288
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1295
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1555
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1894
+# File: module/Application/view/application/booking/details2.phtml, line: 770
+# File: module/Application/view/application/booking/details2.phtml, line: 883
+# File: module/Application/view/application/booking/details2.phtml, line: 964
 # File: module/Application/view/application/bus/confirm2.phtml, line: 264
 # File: module/Application/view/application/bus/confirm2.phtml, line: 272
 # File: module/Application/view/application/bus/processing2.phtml, line: 288
@@ -20906,8 +20906,8 @@ msgstr ""
 # File: module/Application/view/application/air/charters.phtml, line: 662
 # File: module/Application/view/application/air/charters2.phtml, line: 308
 # File: module/Application/view/application/air/inspiration.phtml, line: 418
-# File: module/Application/view/application/booking/details2.phtml, line: 780
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1124
+# File: module/Application/view/application/booking/details2.phtml, line: 780
 # File: module/Application/view/application/cart/summary.phtml, line: 187
 # File: module/Application/view/application/cart/summary.phtml, line: 450
 # File: module/Application/view/application/cart/summary.phtml, line: 1013
@@ -25996,12 +25996,12 @@ msgstr ""
 #
 # File: module/Application/view/application/air/summary.phtml, line: 1218
 # File: module/Application/view/application/air/summary2.phtml, line: 1170
-# File: module/Application/view/application/booking/details2.phtml, line: 802
-# File: module/Application/view/application/booking/details2.phtml, line: 1254
 # File: module/Application/view/application/booking/paynow.phtml, line: 629
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1147
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1767
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1772
+# File: module/Application/view/application/booking/details2.phtml, line: 802
+# File: module/Application/view/application/booking/details2.phtml, line: 1255
 # File: module/Application/view/application/bus/confirm.phtml, line: 60
 # File: module/Application/view/application/bus/confirm2.phtml, line: 372
 # File: module/Application/view/application/bus/processing.phtml, line: 93
@@ -26728,8 +26728,8 @@ msgstr ""
 #
 # File: module/Application/view/application/air/ticketing2.phtml, line: 763
 # File: module/Application/view/application/air/ticketing2.phtml, line: 767
-# File: module/Application/view/application/booking/details2.phtml, line: 1274
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1719
+# File: module/Application/view/application/booking/details2.phtml, line: 1275
 msgid "Document"
 msgstr ""
 #
@@ -27356,9 +27356,9 @@ msgid "per passenger"
 msgstr ""
 #
 # File: module/Application/view/application/booking/partials/paynow-deposit.phtml, line: 51
-# File: module/Application/view/application/booking/details2.phtml, line: 1256
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1606
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1775
+# File: module/Application/view/application/booking/details2.phtml, line: 1257
 # File: module/Application/view/application/cruises/payment2.phtml, line: 662
 # File: module/Application/view/application/escorted-tours/partials/deposit-info.phtml, line: 45
 # File: module/Application/view/application/group-tours/done.phtml, line: 117
@@ -27601,9 +27601,9 @@ msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 427
 # File: module/Application/view/application/booking/details.phtml, line: 430
-# File: module/Application/view/application/booking/details2.phtml, line: 1086
-# File: module/Application/view/application/booking/details2.phtml, line: 1134
 # File: module/Application/view/application/booking/paynow.phtml, line: 423
+# File: module/Application/view/application/booking/details2.phtml, line: 1086
+# File: module/Application/view/application/booking/details2.phtml, line: 1135
 # File: module/Application/view/application/cart/partial/cart2-lib.php, line: 265
 # File: module/Application/view/application/cart/confirm.phtml, line: 460
 # File: module/Application/view/application/cart/confirm2.phtml, line: 327
@@ -27627,7 +27627,7 @@ msgid "Transfer from"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 452
-# File: module/Application/view/application/booking/details2.phtml, line: 1139
+# File: module/Application/view/application/booking/details2.phtml, line: 1140
 # File: module/Application/view/application/bus/processing.phtml, line: 39
 # File: module/Application/view/application/bus/processing.phtml, line: 51
 # File: module/Application/view/application/bus/processing.phtml, line: 111
@@ -27641,12 +27641,12 @@ msgid "Voucher"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 467
-# File: module/Application/view/application/booking/details2.phtml, line: 1143
+# File: module/Application/view/application/booking/details2.phtml, line: 1144
 msgid "CANCELLATION DEADLINE"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 471
-# File: module/Application/view/application/booking/details2.phtml, line: 1144
+# File: module/Application/view/application/booking/details2.phtml, line: 1145
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 374
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 381
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 459
@@ -27660,7 +27660,7 @@ msgid "PNR"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 496
-# File: module/Application/view/application/booking/details2.phtml, line: 1184
+# File: module/Application/view/application/booking/details2.phtml, line: 1185
 # File: module/Application/view/application/escorted-tours/info2.phtml, line: 626
 # File: module/Application/view/application/escorted-tours/info3.phtml, line: 701
 # File: module/Application/view/application/river-cruises/ship.phtml, line: 127
@@ -27670,7 +27670,7 @@ msgid "Accommodation"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 532
-# File: module/Application/view/application/booking/details2.phtml, line: 1199
+# File: module/Application/view/application/booking/details2.phtml, line: 1200
 # File: module/Application/view/application/catalog/destination.phtml, line: 47
 # File: module/Application/view/application/destinations/disneysearch.phtml, line: 476
 # File: module/Application/view/application/hotels/brands.phtml, line: 277
@@ -27683,27 +27683,27 @@ msgid "view on map"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 554
-# File: module/Application/view/application/booking/details2.phtml, line: 1210
+# File: module/Application/view/application/booking/details2.phtml, line: 1211
 msgid "Cancelation Policies"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 555
-# File: module/Application/view/application/booking/details2.phtml, line: 1210
+# File: module/Application/view/application/booking/details2.phtml, line: 1211
 msgid "You may cancel your reservation without any charges before"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 555
-# File: module/Application/view/application/booking/details2.phtml, line: 1210
+# File: module/Application/view/application/booking/details2.phtml, line: 1211
 msgid "In the event of a no-show, the total amount of the reservation will be charged."
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 561
-# File: module/Application/view/application/booking/details2.phtml, line: 1211
+# File: module/Application/view/application/booking/details2.phtml, line: 1212
 msgid "Reservation Status"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 568
-# File: module/Application/view/application/booking/details2.phtml, line: 1212
+# File: module/Application/view/application/booking/details2.phtml, line: 1213
 msgid "Payment Status"
 msgstr ""
 #
@@ -27748,19 +27748,19 @@ msgid "Transaction will be processed through airline's processing system"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 599
-# File: module/Application/view/application/booking/details2.phtml, line: 783
-# File: module/Application/view/application/booking/details2.phtml, line: 1213
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1119
+# File: module/Application/view/application/booking/details2.phtml, line: 783
+# File: module/Application/view/application/booking/details2.phtml, line: 1214
 msgid "Travel Dates"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 606
-# File: module/Application/view/application/booking/details2.phtml, line: 1214
+# File: module/Application/view/application/booking/details2.phtml, line: 1215
 msgid "Room Occupancy"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 607
-# File: module/Application/view/application/booking/details2.phtml, line: 1214
+# File: module/Application/view/application/booking/details2.phtml, line: 1215
 # File: module/Application/view/application/bus/confirm2.phtml, line: 365
 # File: module/Application/view/application/bus/index.phtml, line: 121
 # File: module/Application/view/application/bus/index2.phtml, line: 281
@@ -27785,7 +27785,7 @@ msgid "adult"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 607
-# File: module/Application/view/application/booking/details2.phtml, line: 1214
+# File: module/Application/view/application/booking/details2.phtml, line: 1215
 # File: module/Application/view/application/disney-tickets/confirm2.phtml, line: 88
 # File: module/Application/view/application/disney-tickets/search.phtml, line: 62
 # File: module/Application/view/application/disney-tickets/select.phtml, line: 286
@@ -27821,7 +27821,7 @@ msgid "adults"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 607
-# File: module/Application/view/application/booking/details2.phtml, line: 1214
+# File: module/Application/view/application/booking/details2.phtml, line: 1215
 # File: module/Application/view/application/bus/confirm.phtml, line: 93
 # File: module/Application/view/application/bus/confirm2.phtml, line: 345
 # File: module/Application/view/application/bus/confirm2.phtml, line: 365
@@ -27849,28 +27849,28 @@ msgid "child"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 613
-# File: module/Application/view/application/booking/details2.phtml, line: 1202
-# File: module/Application/view/application/booking/details2.phtml, line: 1215
+# File: module/Application/view/application/booking/details2.phtml, line: 1203
+# File: module/Application/view/application/booking/details2.phtml, line: 1216
 msgid "Confirmation Voucher"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 633
-# File: module/Application/view/application/booking/details2.phtml, line: 1288
+# File: module/Application/view/application/booking/details2.phtml, line: 1289
 msgid "Your Travel Agent"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 636
-# File: module/Application/view/application/booking/details2.phtml, line: 1291
+# File: module/Application/view/application/booking/details2.phtml, line: 1292
 msgid "Here to help you"
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 645
-# File: module/Application/view/application/booking/details2.phtml, line: 1295
+# File: module/Application/view/application/booking/details2.phtml, line: 1296
 msgid "Your agent can provide personalized support whenever you need it."
 msgstr ""
 #
 # File: module/Application/view/application/booking/details.phtml, line: 654
-# File: module/Application/view/application/booking/details2.phtml, line: 1309
+# File: module/Application/view/application/booking/details2.phtml, line: 1310
 # File: module/Application/view/application/catalog/destination2.phtml, line: 589
 # File: module/Application/view/application/catalog/destination2.phtml, line: 642
 # File: module/Application/view/application/cruises/offer3.phtml, line: 658
@@ -27903,284 +27903,6 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/select-v2.phtml, line: 146
 # File: module/Application/view/application2/hotels/search.phtml, line: 513
 msgid "Map"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 207
-# File: module/Application/view/application/cars/index.phtml, line: 81
-# File: module/Application/view/application/cars/index.phtml, line: 123
-# File: module/Application/view/application/cars/index2.phtml, line: 94
-# File: module/Application/view/application/cars/search2.phtml, line: 132
-# File: module/Application/view/application/cart/index.phtml, line: 257
-# File: module/Application/view/application/cart/index.phtml, line: 290
-# File: module/Application/view/application/index/index.phtml, line: 1156
-# File: module/Application/view/application/index/index.phtml, line: 1223
-# File: module/Application/view/application/index/index.phtml, line: 1411
-# File: module/Application/view/application/index/index.phtml, line: 1445
-# File: module/Application/view/application/transfers/index.phtml, line: 99
-# File: module/Application/view/application/transfers/index.phtml, line: 166
-# File: module/Application/view/application/transfers/index2.phtml, line: 90
-# File: module/Application/view/application/transfers/index3.phtml, line: 67
-# File: module/Application/view/application/transfers/search.phtml, line: 54
-# File: module/Application/view/application/transfers/search.phtml, line: 96
-# File: module/Application/view/application/transfers/search2.phtml, line: 108
-# File: module/Application/view/application/transfers/search3.phtml, line: 118
-msgid "Midnight"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 209
-# File: module/Application/view/application/cars/index.phtml, line: 92
-# File: module/Application/view/application/cars/index.phtml, line: 134
-# File: module/Application/view/application/cars/index2.phtml, line: 96
-# File: module/Application/view/application/cars/search2.phtml, line: 134
-# File: module/Application/view/application/cart/index.phtml, line: 268
-# File: module/Application/view/application/cart/index.phtml, line: 301
-# File: module/Application/view/application/index/index.phtml, line: 1167
-# File: module/Application/view/application/index/index.phtml, line: 1234
-# File: module/Application/view/application/index/index.phtml, line: 1422
-# File: module/Application/view/application/index/index.phtml, line: 1456
-# File: module/Application/view/application/transfers/index.phtml, line: 110
-# File: module/Application/view/application/transfers/index.phtml, line: 177
-# File: module/Application/view/application/transfers/index2.phtml, line: 92
-# File: module/Application/view/application/transfers/index3.phtml, line: 69
-# File: module/Application/view/application/transfers/search.phtml, line: 65
-# File: module/Application/view/application/transfers/search.phtml, line: 107
-# File: module/Application/view/application/transfers/search2.phtml, line: 110
-# File: module/Application/view/application/transfers/search3.phtml, line: 120
-msgid "Noon"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 750
-# File: module/Application/view/application/login/partial/acc2-top.phtml, line: 111
-# File: module/Application/view/application/login/coupons.phtml, line: 58
-# File: module/Application/view/application/login/pointscalculator.phtml, line: 80
-# File: module/Application/view/application/login/reservations2.phtml, line: 211
-# File: module/Application/view/application/login/rewards.phtml, line: 100
-# File: module/Application/view/application/login/termsandconditions.phtml, line: 42
-msgid "My Trips"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 756
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1800
-msgid "Download itinerary"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 776
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1114
-msgid "day to go"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 776
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1114
-msgid "days to go"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 789
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1133
-msgid "Booked on"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 796
-# File: module/Application/view/application/booking/details2.phtml, line: 1257
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1140
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1762
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1836
-msgid "Amount due"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 804
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1768
-msgid "paid"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 804
-msgid "charged by the airline"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 806
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1148
-msgid "paid of"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 839
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1511
-msgid "There are no active services in this reservation."
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 927
-msgid "segments"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 938
-msgid "Locator"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1189
-# File: module/Application/view/application/destinations/lasvegas2.phtml, line: 317
-# File: module/Application/view/application/trips/detail2.phtml, line: 797
-# File: module/Application/view/application/trips/detail2.phtml, line: 1107
-# File: module/Application/view/application/trips/detail2.phtml, line: 1334
-# File: module/Application/view/application/trips/detail3.phtml, line: 623
-# File: module/Application/view/application/trips/detail3.phtml, line: 1037
-# File: module/Application/view/application/trips/detail4.phtml, line: 638
-# File: module/Application/view/application/trips/detail4.phtml, line: 1055
-# File: module/Application/view/application/trips/detail5.phtml, line: 780
-# File: module/Application/view/application/trips/detail5.phtml, line: 1040
-# File: module/Application/view/application/trips/detail5.phtml, line: 1267
-# File: module/Application/view/application/trips/detail6.phtml, line: 780
-# File: module/Application/view/application/trips/detail6.phtml, line: 1040
-# File: module/Application/view/application/trips/detail6.phtml, line: 1267
-msgid "Photos"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1192
-msgid "Swipe for more"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1196
-# File: module/Application/view/application/cart/confirm2.phtml, line: 283
-# File: module/Application/view/application/cart/index2.phtml, line: 163
-# File: module/Application/view/application/cart/summary2.phtml, line: 302
-# File: module/Application/view/application/catalog/destination2.phtml, line: 555
-# File: module/Application/view/application/catalog/destination2.phtml, line: 630
-# File: module/Application/view/application/content/pages2.phtml, line: 332
-# File: module/Application/view/application/content/pages2.phtml, line: 456
-# File: module/Application/view/application/destinations/peru2.phtml, line: 114
-# File: module/Application/view/application/destinations/disneysearch.phtml, line: 239
-# File: module/Application/view/application/destinations/disneysearch.phtml, line: 240
-# File: module/Application/view/application/destinations/disneysearch.phtml, line: 241
-# File: module/Application/view/application/destinations/disneysearch.phtml, line: 242
-# File: module/Application/view/application/destinations/disneysearch.phtml, line: 243
-# File: module/Application/view/application/destinations/disneysearch.phtml, line: 244
-# File: module/Application/view/application/destinations/disneysearch.phtml, line: 245
-# File: module/Application/view/application/destinations/disneysearch.phtml, line: 246
-# File: module/Application/view/application/hotels/brands2.phtml, line: 359
-# File: module/Application/view/application/hotels/brands2.phtml, line: 670
-# File: module/Application/view/application/hotels/summary2.phtml, line: 410
-# File: module/Application/view/application/hotels/search.phtml, line: 294
-# File: module/Application/view/application/hotels/search.phtml, line: 295
-# File: module/Application/view/application/hotels/search.phtml, line: 296
-# File: module/Application/view/application/hotels/search.phtml, line: 297
-# File: module/Application/view/application/hotels/search.phtml, line: 298
-# File: module/Application/view/application/hotels/search.phtml, line: 299
-# File: module/Application/view/application/hotels/search.phtml, line: 300
-# File: module/Application/view/application/hotels/search.phtml, line: 301
-# File: module/Application/view/application/packages/search.phtml, line: 189
-# File: module/Application/view/application/packages/search2.phtml, line: 195
-# File: module/Application/view/application/packages/search2.phtml, line: 568
-# File: module/Application/view/application/packages/view2.phtml, line: 241
-# File: module/Application/view/application/sales/index.phtml, line: 401
-# File: module/Application/view/application/sales/index2.phtml, line: 318
-# File: module/Application/view/application/trips/index2.phtml, line: 540
-# File: module/Application/view/offers/lastminute/index.phtml, line: 1652
-# File: module/Application/view/offers/travelers-choice/index.phtml, line: 587
-# File: module/Application/view/offers/travelers-choice/index.phtml, line: 714
-# File: translate-dummy.php, line: 84
-msgid "stars"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1251
-# File: module/Application/view/application/cart/confirm2.phtml, line: 417
-msgid "Payment summary"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1255
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1774
-msgid "Charged by the airline"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1259
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1694
-msgid "Payment history"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1271
-# File: module/Application/view/application/booking/paynow2.phtml, line: 1714
-msgid "Documents"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1274
-msgid "opens in a new tab"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1324
-msgid "Change your transfer"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1328
-# File: module/Application/view/application/index/index.phtml, line: 1149
-# File: module/Application/view/application/index/index.phtml, line: 1216
-# File: module/Application/view/application/transfers/index.phtml, line: 92
-# File: module/Application/view/application/transfers/index.phtml, line: 159
-# File: module/Application/view/application/transfers/index2.phtml, line: 213
-# File: module/Application/view/application/transfers/index3.phtml, line: 216
-# File: module/Application/view/application/transfers/search.phtml, line: 42
-# File: module/Application/view/application/transfers/search.phtml, line: 89
-# File: module/Application/view/application/transfers/search2.phtml, line: 461
-# File: module/Application/view/application/transfers/search2.phtml, line: 484
-# File: module/Application/view/application/transfers/search3.phtml, line: 543
-# File: module/Application/view/application/transfers/search3.phtml, line: 566
-msgid "Pickup date"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1333
-# File: module/Application/view/application/index/index.phtml, line: 1152
-# File: module/Application/view/application/index/index.phtml, line: 1219
-# File: module/Application/view/application/transfers/index.phtml, line: 95
-# File: module/Application/view/application/transfers/index.phtml, line: 162
-# File: module/Application/view/application/transfers/index2.phtml, line: 222
-# File: module/Application/view/application/transfers/index2.phtml, line: 225
-# File: module/Application/view/application/transfers/index2.phtml, line: 298
-# File: module/Application/view/application/transfers/index2.phtml, line: 301
-# File: module/Application/view/application/transfers/index3.phtml, line: 221
-# File: module/Application/view/application/transfers/index3.phtml, line: 223
-# File: module/Application/view/application/transfers/index3.phtml, line: 233
-# File: module/Application/view/application/transfers/search.phtml, line: 50
-# File: module/Application/view/application/transfers/search.phtml, line: 92
-# File: module/Application/view/application/transfers/search2.phtml, line: 468
-# File: module/Application/view/application/transfers/search2.phtml, line: 491
-# File: module/Application/view/application/transfers/search3.phtml, line: 550
-# File: module/Application/view/application/transfers/search3.phtml, line: 573
-msgid "Pickup time"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1352
-msgid "Find options"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1353
-msgid "Confirm change"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1363
-msgid "The operator has nothing for those details. Try another time, or cancel and book again."
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1364
-msgid "Checking with the operator..."
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1365
-msgid "Placing the change..."
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1366
-msgid "Choose an option to continue."
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1367
-msgid "No change in price"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1368
-msgid "extra to pay"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1369
-msgid "refund due"
-msgstr ""
-#
-# File: module/Application/view/application/booking/details2.phtml, line: 1370
-msgid "That did not work. Please try again or contact us."
 msgstr ""
 #
 # File: module/Application/view/application/booking/managereservation.phtml, line: 6
@@ -28500,6 +28222,16 @@ msgstr ""
 msgid "Copy booking number"
 msgstr ""
 #
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1114
+# File: module/Application/view/application/booking/details2.phtml, line: 776
+msgid "day to go"
+msgstr ""
+#
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1114
+# File: module/Application/view/application/booking/details2.phtml, line: 776
+msgid "days to go"
+msgstr ""
+#
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1120
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1547
 # File: module/Application/view/application/cart/partial/cart2-lib.php, line: 184
@@ -28635,6 +28367,24 @@ msgstr ""
 msgid "Nights"
 msgstr ""
 #
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1133
+# File: module/Application/view/application/booking/details2.phtml, line: 789
+msgid "Booked on"
+msgstr ""
+#
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1140
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1762
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1836
+# File: module/Application/view/application/booking/details2.phtml, line: 796
+# File: module/Application/view/application/booking/details2.phtml, line: 1258
+msgid "Amount due"
+msgstr ""
+#
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1148
+# File: module/Application/view/application/booking/details2.phtml, line: 806
+msgid "paid of"
+msgstr ""
+#
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1150
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1765
 msgid "Tickets issued"
@@ -28691,6 +28441,11 @@ msgstr ""
 msgid "services"
 msgstr ""
 #
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1511
+# File: module/Application/view/application/booking/details2.phtml, line: 839
+msgid "There are no active services in this reservation."
+msgstr ""
+#
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1601
 # File: module/Application/view/application/cruises/payment2.phtml, line: 660
 # File: module/Application/view/application/group-tours/checkout.phtml, line: 163
@@ -28709,10 +28464,20 @@ msgstr ""
 msgid "Affirm and MoneyGram pay the total of the reservation."
 msgstr ""
 #
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1694
+# File: module/Application/view/application/booking/details2.phtml, line: 1260
+msgid "Payment history"
+msgstr ""
+#
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1697
 # File: module/Application/view/application/trips/done.phtml, line: 126
 # File: module/Application/view/application/trips/done2.phtml, line: 376
 msgid "Amount"
+msgstr ""
+#
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1714
+# File: module/Application/view/application/booking/details2.phtml, line: 1272
+msgid "Documents"
 msgstr ""
 #
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1729
@@ -28734,6 +28499,16 @@ msgstr ""
 msgid "Deposit - Credit Card/Debit"
 msgstr ""
 #
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1768
+# File: module/Application/view/application/booking/details2.phtml, line: 804
+msgid "paid"
+msgstr ""
+#
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1774
+# File: module/Application/view/application/booking/details2.phtml, line: 1256
+msgid "Charged by the airline"
+msgstr ""
+#
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1787
 msgid "Choose how to pay, then continue to enter your details."
 msgstr ""
@@ -28752,6 +28527,11 @@ msgstr ""
 #
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1799
 msgid "View itinerary"
+msgstr ""
+#
+# File: module/Application/view/application/booking/paynow2.phtml, line: 1800
+# File: module/Application/view/application/booking/details2.phtml, line: 756
+msgid "Download itinerary"
 msgstr ""
 #
 # File: module/Application/view/application/booking/paynow2.phtml, line: 1880
@@ -28792,6 +28572,226 @@ msgstr ""
 #
 # File: module/Application/view/application/booking/paynowitem.phtml, line: 56
 msgid "For this reservation, you’re about to be charged:"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 207
+# File: module/Application/view/application/cars/index.phtml, line: 81
+# File: module/Application/view/application/cars/index.phtml, line: 123
+# File: module/Application/view/application/cars/index2.phtml, line: 94
+# File: module/Application/view/application/cars/search2.phtml, line: 132
+# File: module/Application/view/application/cart/index.phtml, line: 257
+# File: module/Application/view/application/cart/index.phtml, line: 290
+# File: module/Application/view/application/index/index.phtml, line: 1156
+# File: module/Application/view/application/index/index.phtml, line: 1223
+# File: module/Application/view/application/index/index.phtml, line: 1411
+# File: module/Application/view/application/index/index.phtml, line: 1445
+# File: module/Application/view/application/transfers/index.phtml, line: 99
+# File: module/Application/view/application/transfers/index.phtml, line: 166
+# File: module/Application/view/application/transfers/index2.phtml, line: 90
+# File: module/Application/view/application/transfers/index3.phtml, line: 67
+# File: module/Application/view/application/transfers/search.phtml, line: 54
+# File: module/Application/view/application/transfers/search.phtml, line: 96
+# File: module/Application/view/application/transfers/search2.phtml, line: 108
+# File: module/Application/view/application/transfers/search3.phtml, line: 118
+msgid "Midnight"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 209
+# File: module/Application/view/application/cars/index.phtml, line: 92
+# File: module/Application/view/application/cars/index.phtml, line: 134
+# File: module/Application/view/application/cars/index2.phtml, line: 96
+# File: module/Application/view/application/cars/search2.phtml, line: 134
+# File: module/Application/view/application/cart/index.phtml, line: 268
+# File: module/Application/view/application/cart/index.phtml, line: 301
+# File: module/Application/view/application/index/index.phtml, line: 1167
+# File: module/Application/view/application/index/index.phtml, line: 1234
+# File: module/Application/view/application/index/index.phtml, line: 1422
+# File: module/Application/view/application/index/index.phtml, line: 1456
+# File: module/Application/view/application/transfers/index.phtml, line: 110
+# File: module/Application/view/application/transfers/index.phtml, line: 177
+# File: module/Application/view/application/transfers/index2.phtml, line: 92
+# File: module/Application/view/application/transfers/index3.phtml, line: 69
+# File: module/Application/view/application/transfers/search.phtml, line: 65
+# File: module/Application/view/application/transfers/search.phtml, line: 107
+# File: module/Application/view/application/transfers/search2.phtml, line: 110
+# File: module/Application/view/application/transfers/search3.phtml, line: 120
+msgid "Noon"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 750
+# File: module/Application/view/application/login/partial/acc2-top.phtml, line: 111
+# File: module/Application/view/application/login/coupons.phtml, line: 58
+# File: module/Application/view/application/login/pointscalculator.phtml, line: 80
+# File: module/Application/view/application/login/reservations2.phtml, line: 211
+# File: module/Application/view/application/login/rewards.phtml, line: 100
+# File: module/Application/view/application/login/termsandconditions.phtml, line: 42
+msgid "My Trips"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 804
+msgid "charged by the airline"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 927
+msgid "segments"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 938
+msgid "Locator"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1190
+# File: module/Application/view/application/destinations/lasvegas2.phtml, line: 317
+# File: module/Application/view/application/trips/detail2.phtml, line: 797
+# File: module/Application/view/application/trips/detail2.phtml, line: 1107
+# File: module/Application/view/application/trips/detail2.phtml, line: 1334
+# File: module/Application/view/application/trips/detail3.phtml, line: 623
+# File: module/Application/view/application/trips/detail3.phtml, line: 1037
+# File: module/Application/view/application/trips/detail4.phtml, line: 638
+# File: module/Application/view/application/trips/detail4.phtml, line: 1055
+# File: module/Application/view/application/trips/detail5.phtml, line: 780
+# File: module/Application/view/application/trips/detail5.phtml, line: 1040
+# File: module/Application/view/application/trips/detail5.phtml, line: 1267
+# File: module/Application/view/application/trips/detail6.phtml, line: 780
+# File: module/Application/view/application/trips/detail6.phtml, line: 1040
+# File: module/Application/view/application/trips/detail6.phtml, line: 1267
+msgid "Photos"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1193
+msgid "Swipe for more"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1197
+# File: module/Application/view/application/cart/confirm2.phtml, line: 283
+# File: module/Application/view/application/cart/index2.phtml, line: 163
+# File: module/Application/view/application/cart/summary2.phtml, line: 302
+# File: module/Application/view/application/catalog/destination2.phtml, line: 555
+# File: module/Application/view/application/catalog/destination2.phtml, line: 630
+# File: module/Application/view/application/content/pages2.phtml, line: 332
+# File: module/Application/view/application/content/pages2.phtml, line: 456
+# File: module/Application/view/application/destinations/peru2.phtml, line: 114
+# File: module/Application/view/application/destinations/disneysearch.phtml, line: 239
+# File: module/Application/view/application/destinations/disneysearch.phtml, line: 240
+# File: module/Application/view/application/destinations/disneysearch.phtml, line: 241
+# File: module/Application/view/application/destinations/disneysearch.phtml, line: 242
+# File: module/Application/view/application/destinations/disneysearch.phtml, line: 243
+# File: module/Application/view/application/destinations/disneysearch.phtml, line: 244
+# File: module/Application/view/application/destinations/disneysearch.phtml, line: 245
+# File: module/Application/view/application/destinations/disneysearch.phtml, line: 246
+# File: module/Application/view/application/hotels/brands2.phtml, line: 359
+# File: module/Application/view/application/hotels/brands2.phtml, line: 670
+# File: module/Application/view/application/hotels/summary2.phtml, line: 410
+# File: module/Application/view/application/hotels/search.phtml, line: 294
+# File: module/Application/view/application/hotels/search.phtml, line: 295
+# File: module/Application/view/application/hotels/search.phtml, line: 296
+# File: module/Application/view/application/hotels/search.phtml, line: 297
+# File: module/Application/view/application/hotels/search.phtml, line: 298
+# File: module/Application/view/application/hotels/search.phtml, line: 299
+# File: module/Application/view/application/hotels/search.phtml, line: 300
+# File: module/Application/view/application/hotels/search.phtml, line: 301
+# File: module/Application/view/application/packages/search.phtml, line: 189
+# File: module/Application/view/application/packages/search2.phtml, line: 195
+# File: module/Application/view/application/packages/search2.phtml, line: 568
+# File: module/Application/view/application/packages/view2.phtml, line: 241
+# File: module/Application/view/application/sales/index.phtml, line: 401
+# File: module/Application/view/application/sales/index2.phtml, line: 318
+# File: module/Application/view/application/trips/index2.phtml, line: 540
+# File: module/Application/view/offers/lastminute/index.phtml, line: 1652
+# File: module/Application/view/offers/travelers-choice/index.phtml, line: 587
+# File: module/Application/view/offers/travelers-choice/index.phtml, line: 714
+# File: translate-dummy.php, line: 84
+msgid "stars"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1252
+# File: module/Application/view/application/cart/confirm2.phtml, line: 417
+msgid "Payment summary"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1275
+msgid "opens in a new tab"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1325
+msgid "Change your transfer"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1329
+# File: module/Application/view/application/index/index.phtml, line: 1149
+# File: module/Application/view/application/index/index.phtml, line: 1216
+# File: module/Application/view/application/transfers/index.phtml, line: 92
+# File: module/Application/view/application/transfers/index.phtml, line: 159
+# File: module/Application/view/application/transfers/index2.phtml, line: 213
+# File: module/Application/view/application/transfers/index3.phtml, line: 216
+# File: module/Application/view/application/transfers/search.phtml, line: 42
+# File: module/Application/view/application/transfers/search.phtml, line: 89
+# File: module/Application/view/application/transfers/search2.phtml, line: 461
+# File: module/Application/view/application/transfers/search2.phtml, line: 484
+# File: module/Application/view/application/transfers/search3.phtml, line: 543
+# File: module/Application/view/application/transfers/search3.phtml, line: 566
+msgid "Pickup date"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1334
+# File: module/Application/view/application/index/index.phtml, line: 1152
+# File: module/Application/view/application/index/index.phtml, line: 1219
+# File: module/Application/view/application/transfers/index.phtml, line: 95
+# File: module/Application/view/application/transfers/index.phtml, line: 162
+# File: module/Application/view/application/transfers/index2.phtml, line: 222
+# File: module/Application/view/application/transfers/index2.phtml, line: 225
+# File: module/Application/view/application/transfers/index2.phtml, line: 298
+# File: module/Application/view/application/transfers/index2.phtml, line: 301
+# File: module/Application/view/application/transfers/index3.phtml, line: 221
+# File: module/Application/view/application/transfers/index3.phtml, line: 223
+# File: module/Application/view/application/transfers/index3.phtml, line: 233
+# File: module/Application/view/application/transfers/search.phtml, line: 50
+# File: module/Application/view/application/transfers/search.phtml, line: 92
+# File: module/Application/view/application/transfers/search2.phtml, line: 468
+# File: module/Application/view/application/transfers/search2.phtml, line: 491
+# File: module/Application/view/application/transfers/search3.phtml, line: 550
+# File: module/Application/view/application/transfers/search3.phtml, line: 573
+msgid "Pickup time"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1353
+msgid "Find options"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1354
+msgid "Confirm change"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1364
+msgid "The operator has nothing for those details. Try another time, or cancel and book again."
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1365
+msgid "Checking with the operator..."
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1366
+msgid "Placing the change..."
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1367
+msgid "Choose an option to continue."
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1368
+msgid "No change in price"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1369
+msgid "extra to pay"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1370
+msgid "refund due"
+msgstr ""
+#
+# File: module/Application/view/application/booking/details2.phtml, line: 1371
+msgid "That did not work. Please try again or contact us."
 msgstr ""
 #
 # File: module/Application/view/application/bus/card.phtml, line: 43
