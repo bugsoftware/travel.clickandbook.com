@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 13:04-0500\n"
+"POT-Creation-Date: 2026-12-17 13:17-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17513,7 +17513,7 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/summary.phtml, line: 94
 # File: module/Application/view/application/trip-planner/summary.phtml, line: 187
 # File: module/Application/view/application/hourly/search.phtml, line: 379
-# File: module/Application/view/application/daytrips/index.phtml, line: 156
+# File: module/Application/view/application/daytrips/index.phtml, line: 221
 msgid "Free cancellation"
 msgstr ""
 #
@@ -22974,6 +22974,7 @@ msgstr ""
 # File: module/Application/view/application/packages/search.phtml, line: 83
 # File: module/Application/view/application/packages/search2.phtml, line: 541
 # File: module/Application/view/application/trips/index2.phtml, line: 481
+# File: module/Application/view/application/daytrips/index.phtml, line: 181
 msgid "All destinations"
 msgstr ""
 #
@@ -54040,92 +54041,111 @@ msgstr ""
 msgid "Book another ride"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 83
+# File: module/Application/view/application/daytrips/index.phtml, line: 126
 # File: module/Application/view/application/daytrips/city.phtml, line: 59
 msgid "Private day trips"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 84
+# File: module/Application/view/application/daytrips/index.phtml, line: 127
+#, php-format
+msgid "Day trips in %s"
+msgstr ""
+#
+# File: module/Application/view/application/daytrips/index.phtml, line: 127
 msgid "See more in a day"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 85
+# File: module/Application/view/application/daytrips/index.phtml, line: 128
 msgid "Your own car and English-speaking driver, from your hotel to the places worth the trip and back again"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 90
+# File: module/Application/view/application/daytrips/index.phtml, line: 133
 # File: module/Application/view/application/daytrips/city.phtml, line: 58
 # File: module/Application/view/application/daytrips/trip.phtml, line: 161
 msgid "Day trips"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 94
+# File: module/Application/view/application/daytrips/index.phtml, line: 137
 msgid "Start from"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 97
+# File: module/Application/view/application/daytrips/index.phtml, line: 140
 msgid "Pick a city"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 103
+# File: module/Application/view/application/daytrips/index.phtml, line: 146
 msgid "Need inspiration? Try"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 115
+# File: module/Application/view/application/daytrips/index.phtml, line: 159
 msgid "Get inspired around the world"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 116
+# File: module/Application/view/application/daytrips/index.phtml, line: 160
 msgid "Handpicked day trips with a private car and a local, English-speaking driver."
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 124
+# File: module/Application/view/application/daytrips/index.phtml, line: 168
 msgid "Day trips from"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 124
+# File: module/Application/view/application/daytrips/index.phtml, line: 168
 msgid "and more"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 135
+# File: module/Application/view/application/daytrips/index.phtml, line: 182
+#, php-format
+msgid "Departure cities in %s"
+msgstr ""
+#
+# File: module/Application/view/application/daytrips/index.phtml, line: 184
+msgid "Popular departure cities"
+msgstr ""
+#
+# File: module/Application/view/application/daytrips/index.phtml, line: 184
 msgid "All departure cities"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 136
+# File: module/Application/view/application/daytrips/index.phtml, line: 186
 msgid "Pick where you are staying - the driver picks you up there."
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 142
+# File: module/Application/view/application/daytrips/index.phtml, line: 192
 # File: module/Application/view/application/daytrips/city.phtml, line: 67
 msgid "day trip"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 142
+# File: module/Application/view/application/daytrips/index.phtml, line: 192
 # File: module/Application/view/application/daytrips/city.phtml, line: 67
 msgid "day trips"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 154
+# File: module/Application/view/application/daytrips/index.phtml, line: 200
+#, php-format
+msgid "Show all destinations (%d cities in %d countries)"
+msgstr ""
+#
+# File: module/Application/view/application/daytrips/index.phtml, line: 219
 msgid "From your door"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 154
+# File: module/Application/view/application/daytrips/index.phtml, line: 219
 msgid "Picked up at your hotel and brought back at the end of the day - no meeting points, no buses."
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 155
+# File: module/Application/view/application/daytrips/index.phtml, line: 220
 msgid "Only your group"
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 155
+# File: module/Application/view/application/daytrips/index.phtml, line: 220
 msgid "A private car with a local driver who knows the way, the stops and the best time to see them."
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 156
+# File: module/Application/view/application/daytrips/index.phtml, line: 221
 msgid "Cancel for free up to 24 hours before departure."
 msgstr ""
 #
-# File: module/Application/view/application/daytrips/index.phtml, line: 166
+# File: module/Application/view/application/daytrips/index.phtml, line: 238
 msgid "No day trips from a city with that name yet"
 msgstr ""
 #
