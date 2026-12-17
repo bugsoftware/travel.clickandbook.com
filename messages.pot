@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 06:56-0500\n"
+"POT-Creation-Date: 2026-12-17 10:24-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -412,6 +412,8 @@ msgstr ""
 # File: module/Application/view/application/trips/done.phtml, line: 19
 # File: module/Application/view/application/trips/done2.phtml, line: 57
 # File: module/Application/view/application/trips/index2.phtml, line: 135
+# File: module/Application/view/application/hourly/payment.phtml, line: 563
+# File: module/Application/view/application/hourly/confirm.phtml, line: 492
 # File: module/Application/view/application2/hotels/info.phtml, line: 198
 # File: module/Application/view/application2/hotels/payment.phtml, line: 52
 # File: module/Application/view/application2/hotels/summary.phtml, line: 240
@@ -1163,6 +1165,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 747
 # File: module/Application/view/application/trip-planner/payment.phtml, line: 97
 # File: module/Application/view/application/trips/done2.phtml, line: 86
+# File: module/Application/view/application/hourly/passengers.phtml, line: 744
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1709
 # File: _backup/dec16-3ds.escorted-tours-payment2.phtml, line: 159
 # File: _backup/dec16-3ds.escorted-tours-payment3.phtml, line: 131
@@ -1233,6 +1236,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 716
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 758
 # File: module/Application/view/application/trip-planner/payment.phtml, line: 104
+# File: module/Application/view/application/hourly/passengers.phtml, line: 755
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1742
 # File: _backup/dec16-3ds.cart-payment2.phtml, line: 317
 msgid "Start online and pay with cash, credit card or debit card at Walmart, CVS Pharmacy or any MoneyGram agent location"
@@ -1311,6 +1315,11 @@ msgstr ""
 # File: module/Application/view/application/trips/done.phtml, line: 130
 # File: module/Application/view/application/trips/done2.phtml, line: 89
 # File: module/Application/view/application/trips/done2.phtml, line: 384
+# File: module/Application/view/application/hourly/payment.phtml, line: 442
+# File: module/Application/view/application/hourly/payment.phtml, line: 443
+# File: module/Application/view/application/hourly/passengers.phtml, line: 766
+# File: module/Application/view/application/hourly/passengers.phtml, line: 767
+# File: module/Application/view/application/hourly/confirm.phtml, line: 399
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 402
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 567
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 568
@@ -1597,6 +1606,9 @@ msgstr ""
 # File: module/Application/view/application/transfers/partial/v3-loader.phtml, line: 35
 # File: module/Application/view/application/transfers/search3.phtml, line: 266
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 336
+# File: module/Application/view/application/hourly/search.phtml, line: 143
+# File: module/Application/view/application/hourly/index.phtml, line: 322
+# File: module/Application/view/application/hourly/confirm.phtml, line: 344
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 328
 msgid "Almost there..."
 msgstr ""
@@ -2268,6 +2280,12 @@ msgstr ""
 # File: module/Application/view/application/trips/detail6.phtml, line: 1145
 # File: module/Application/view/application/trips/detail6.phtml, line: 1146
 # File: module/Application/view/application/trips/checkout2.phtml, line: 192
+# File: module/Application/view/application/hourly/summary.phtml, line: 423
+# File: module/Application/view/application/hourly/summary.phtml, line: 460
+# File: module/Application/view/application/hourly/payment.phtml, line: 614
+# File: module/Application/view/application/hourly/index.phtml, line: 170
+# File: module/Application/view/application/hourly/passengers.phtml, line: 798
+# File: module/Application/view/application/hourly/confirm.phtml, line: 525
 # File: module/Application/view/application2/hotels/confirm.phtml, line: 34
 # File: module/Application/view/application2/hotels/payment.phtml, line: 71
 # File: module/Application/view/application2/hotels/summary.phtml, line: 256
@@ -2975,6 +2993,12 @@ msgstr ""
 # File: module/Application/view/application/trips/detail6.phtml, line: 1149
 # File: module/Application/view/application/trips/detail6.phtml, line: 1150
 # File: module/Application/view/application/trips/checkout2.phtml, line: 192
+# File: module/Application/view/application/hourly/summary.phtml, line: 423
+# File: module/Application/view/application/hourly/summary.phtml, line: 463
+# File: module/Application/view/application/hourly/payment.phtml, line: 617
+# File: module/Application/view/application/hourly/index.phtml, line: 180
+# File: module/Application/view/application/hourly/passengers.phtml, line: 801
+# File: module/Application/view/application/hourly/confirm.phtml, line: 528
 # File: module/Application/view/application2/hotels/confirm.phtml, line: 34
 # File: module/Application/view/application2/hotels/payment.phtml, line: 71
 # File: module/Application/view/application2/hotels/summary.phtml, line: 256
@@ -3164,6 +3188,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/search3.phtml, line: 734
 # File: module/Application/view/application/trip-planner/select.old.phtml, line: 661
 # File: module/Application/view/application/trip-planner/select.phtml, line: 692
+# File: module/Application/view/application/hourly/passengers.phtml, line: 987
 # File: module/Application/view/application2/agent/login.phtml, line: 58
 # File: module/Application/view/application2/hotels/info.phtml, line: 644
 # File: module/Application/view/application2/hotels/summary.phtml, line: 416
@@ -3266,6 +3291,9 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/passengers.phtml, line: 93
 # File: module/Application/view/application/trip-planner/shared-head.phtml, line: 17
 # File: module/Application/view/application/trip-planner/transport.old.phtml, line: 10
+# File: module/Application/view/application/hourly/summary.phtml, line: 343
+# File: module/Application/view/application/hourly/payment.phtml, line: 295
+# File: module/Application/view/application/hourly/passengers.phtml, line: 366
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1110
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 408
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 191
@@ -3596,6 +3624,9 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/shared-head.phtml, line: 19
 # File: module/Application/view/application/trip-planner/transport.old.phtml, line: 14
 # File: module/Application/view/application/trip-planner/payment.phtml, line: 67
+# File: module/Application/view/application/hourly/summary.phtml, line: 347
+# File: module/Application/view/application/hourly/payment.phtml, line: 299
+# File: module/Application/view/application/hourly/passengers.phtml, line: 370
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1112
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1843
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 412
@@ -3703,6 +3734,7 @@ msgstr ""
 # File: module/Application/view/application/trips/done2.phtml, line: 278
 # File: module/Application/view/application/trips/done2.phtml, line: 321
 # File: module/Application/view/application/trips/checkout2.phtml, line: 434
+# File: module/Application/view/application/hourly/confirm.phtml, line: 352
 # File: module/Application/view/application2/hotels/confirm.phtml, line: 4
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 359
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 735
@@ -3786,6 +3818,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm.phtml, line: 193
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 341
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 428
+# File: module/Application/view/application/hourly/confirm.phtml, line: 436
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 335
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 420
 msgid "Duration:"
@@ -3946,6 +3979,11 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 807
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 523
 # File: module/Application/view/application/trip-planner/index.phtml, line: 274
+# File: module/Application/view/application/hourly/summary.phtml, line: 423
+# File: module/Application/view/application/hourly/summary.phtml, line: 466
+# File: module/Application/view/application/hourly/payment.phtml, line: 620
+# File: module/Application/view/application/hourly/passengers.phtml, line: 804
+# File: module/Application/view/application/hourly/confirm.phtml, line: 531
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1144
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1772
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 623
@@ -4112,6 +4150,10 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary3.phtml, line: 460
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 809
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 525
+# File: module/Application/view/application/hourly/summary.phtml, line: 468
+# File: module/Application/view/application/hourly/payment.phtml, line: 622
+# File: module/Application/view/application/hourly/passengers.phtml, line: 806
+# File: module/Application/view/application/hourly/confirm.phtml, line: 533
 # File: module/Application/view/application2/hotels/summary.phtml, line: 276
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 549
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 575
@@ -4208,6 +4250,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment2.phtml, line: 589
 # File: module/Application/view/application/transfers/payment3.phtml, line: 628
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 828
+# File: module/Application/view/application/hourly/payment.phtml, line: 636
+# File: module/Application/view/application/hourly/passengers.phtml, line: 825
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 865
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 589
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 626
@@ -4601,6 +4645,11 @@ msgstr ""
 # File: module/Application/view/application/trips/done2.phtml, line: 518
 # File: module/Application/view/application/trips/checkout2.phtml, line: 757
 # File: module/Application/view/application/trips/checkout2.phtml, line: 788
+# File: module/Application/view/application/hourly/summary.phtml, line: 471
+# File: module/Application/view/application/hourly/summary.phtml, line: 536
+# File: module/Application/view/application/hourly/payment.phtml, line: 638
+# File: module/Application/view/application/hourly/passengers.phtml, line: 827
+# File: module/Application/view/application/hourly/confirm.phtml, line: 520
 # File: module/Application/view/application2/hotels/confirm.phtml, line: 42
 # File: module/Application/view/application2/hotels/confirm.phtml, line: 52
 # File: module/Application/view/application2/hotels/confirm.phtml, line: 58
@@ -4666,6 +4715,7 @@ msgstr ""
 # File: module/Application/view/application/trips/done.phtml, line: 112
 # File: module/Application/view/application/trips/done2.phtml, line: 361
 # File: module/Application/view/application/trips/done2.phtml, line: 427
+# File: module/Application/view/application/hourly/confirm.phtml, line: 369
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 373
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 268
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 353
@@ -4701,6 +4751,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 366
 # File: module/Application/view/application/trips/done.phtml, line: 116
 # File: module/Application/view/application/trips/done2.phtml, line: 366
+# File: module/Application/view/application/hourly/confirm.phtml, line: 374
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1370
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 378
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 273
@@ -4736,6 +4787,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 367
 # File: module/Application/view/application/trips/done.phtml, line: 117
 # File: module/Application/view/application/trips/done2.phtml, line: 367
+# File: module/Application/view/application/hourly/confirm.phtml, line: 375
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1371
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 379
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 274
@@ -4771,6 +4823,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 368
 # File: module/Application/view/application/trips/done.phtml, line: 118
 # File: module/Application/view/application/trips/done2.phtml, line: 368
+# File: module/Application/view/application/hourly/confirm.phtml, line: 376
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1372
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 380
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 275
@@ -4806,6 +4859,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 369
 # File: module/Application/view/application/trips/done.phtml, line: 119
 # File: module/Application/view/application/trips/done2.phtml, line: 369
+# File: module/Application/view/application/hourly/confirm.phtml, line: 377
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1373
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 381
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 276
@@ -4841,6 +4895,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 377
 # File: module/Application/view/application/trips/done.phtml, line: 124
 # File: module/Application/view/application/trips/done2.phtml, line: 374
+# File: module/Application/view/application/hourly/confirm.phtml, line: 385
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1356
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 389
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 284
@@ -4876,6 +4931,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 381
 # File: module/Application/view/application/trips/done.phtml, line: 125
 # File: module/Application/view/application/trips/done2.phtml, line: 375
+# File: module/Application/view/application/hourly/confirm.phtml, line: 389
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1363
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 393
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 288
@@ -4913,6 +4969,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 372
 # File: module/Application/view/application/trips/done.phtml, line: 121
 # File: module/Application/view/application/trips/done2.phtml, line: 371
+# File: module/Application/view/application/hourly/confirm.phtml, line: 380
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1376
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 384
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 228
@@ -4996,6 +5053,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary.phtml, line: 526
 # File: module/Application/view/application/transfers/summary2.phtml, line: 398
 # File: module/Application/view/application/transfers/summary3.phtml, line: 431
+# File: module/Application/view/application/hourly/summary.phtml, line: 439
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 701
 msgid "Cancellation Policies"
 msgstr ""
@@ -5056,6 +5114,7 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/passengers.phtml, line: 94
 # File: module/Application/view/application/trip-planner/summary.phtml, line: 238
 # File: module/Application/view/application/trip-planner/transport.old.phtml, line: 515
+# File: module/Application/view/application/hourly/confirm.phtml, line: 536
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 661
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 431
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 519
@@ -5100,6 +5159,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 458
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 552
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 556
+# File: module/Application/view/application/hourly/confirm.phtml, line: 560
+# File: module/Application/view/application/hourly/confirm.phtml, line: 564
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1945
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 678
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 682
@@ -5327,6 +5388,10 @@ msgstr ""
 # File: module/Application/view/application/trips/index2.phtml, line: 412
 # File: module/Application/view/application/trips/index2.phtml, line: 458
 # File: module/Application/view/application/trips/checkout2.phtml, line: 811
+# File: module/Application/view/application/hourly/payment.phtml, line: 659
+# File: module/Application/view/application/hourly/passengers.phtml, line: 859
+# File: module/Application/view/application/hourly/passengers.phtml, line: 902
+# File: module/Application/view/application/hourly/confirm.phtml, line: 561
 # File: module/Application/view/application2/agent/reservations.phtml, line: 350
 # File: module/Application/view/application2/hotels/info.phtml, line: 499
 # File: module/Application/view/application2/hotels/search.phtml, line: 514
@@ -5476,6 +5541,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm.phtml, line: 317
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 479
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 581
+# File: module/Application/view/application/hourly/confirm.phtml, line: 589
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 737
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 473
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 572
@@ -5508,6 +5574,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 479
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 581
 # File: module/Application/view/application/trips/done2.phtml, line: 431
+# File: module/Application/view/application/hourly/confirm.phtml, line: 589
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 737
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 473
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 572
@@ -5627,6 +5694,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 308
 # File: module/Application/view/application/trips/done.phtml, line: 105
 # File: module/Application/view/application/trips/done2.phtml, line: 289
+# File: module/Application/view/application/hourly/confirm.phtml, line: 316
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 337
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 186
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 206
@@ -5660,6 +5728,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail5.phtml, line: 1261
 # File: module/Application/view/application/trips/detail6.phtml, line: 1261
 # File: module/Application/view/application/trips/done2.phtml, line: 292
+# File: module/Application/view/application/hourly/confirm.phtml, line: 319
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 340
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 425
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 189
@@ -5684,6 +5753,9 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 660
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 938
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 324
+# File: module/Application/view/application/hourly/payment.phtml, line: 668
+# File: module/Application/view/application/hourly/passengers.phtml, line: 935
+# File: module/Application/view/application/hourly/confirm.phtml, line: 332
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 688
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 658
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 201
@@ -5697,6 +5769,7 @@ msgstr ""
 # File: module/Application/view/application/activities/confirm3.phtml, line: 228
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 254
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 325
+# File: module/Application/view/application/hourly/confirm.phtml, line: 333
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 202
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 222
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 248
@@ -5773,6 +5846,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 393
 # File: module/Application/view/application/trips/done.phtml, line: 131
 # File: module/Application/view/application/trips/done2.phtml, line: 384
+# File: module/Application/view/application/hourly/confirm.phtml, line: 401
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 404
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 249
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 269
@@ -5825,6 +5899,10 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 602
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 798
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 420
+# File: module/Application/view/application/hourly/payment.phtml, line: 610
+# File: module/Application/view/application/hourly/index.phtml, line: 132
+# File: module/Application/view/application/hourly/passengers.phtml, line: 795
+# File: module/Application/view/application/hourly/confirm.phtml, line: 428
 # File: module/Application/view/offers/cruises/index.phtml, line: 161
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1784
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 599
@@ -5852,6 +5930,7 @@ msgstr ""
 # File: module/Application/view/application/activities/passengers3.phtml, line: 639
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 338
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 425
+# File: module/Application/view/application/hourly/confirm.phtml, line: 433
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 601
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 616
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 270
@@ -6090,6 +6169,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 445
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 536
 # File: module/Application/view/application/trips/done2.phtml, line: 434
+# File: module/Application/view/application/hourly/confirm.phtml, line: 544
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1889
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 669
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 347
@@ -6129,6 +6209,7 @@ msgstr ""
 # File: module/Application/view/application/cruises/bookconfirmedcruises2.phtml, line: 51
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 476
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 577
+# File: module/Application/view/application/hourly/confirm.phtml, line: 585
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 377
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 397
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 470
@@ -6142,6 +6223,7 @@ msgstr ""
 # File: module/Application/view/application/hotels/confirm2.phtml, line: 743
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 477
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 578
+# File: module/Application/view/application/hourly/confirm.phtml, line: 586
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 733
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 378
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 398
@@ -6158,6 +6240,7 @@ msgstr ""
 # File: module/Application/view/application/hotels/confirm2.phtml, line: 746
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 478
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 579
+# File: module/Application/view/application/hourly/confirm.phtml, line: 587
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 736
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 379
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 399
@@ -6181,6 +6264,7 @@ msgstr ""
 # File: module/Application/view/application/insurances/confirm2.phtml, line: 467
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 480
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 582
+# File: module/Application/view/application/hourly/confirm.phtml, line: 590
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 381
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 401
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 474
@@ -6196,6 +6280,7 @@ msgstr ""
 # File: module/Application/view/application/insurances/confirm2.phtml, line: 468
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 481
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 583
+# File: module/Application/view/application/hourly/confirm.phtml, line: 591
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 382
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 402
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 475
@@ -6208,6 +6293,7 @@ msgstr ""
 # File: module/Application/view/application/activities/confirm3.phtml, line: 409
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 482
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 584
+# File: module/Application/view/application/hourly/confirm.phtml, line: 592
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 383
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 403
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 476
@@ -6221,6 +6307,7 @@ msgstr ""
 # File: module/Application/view/application/disney-tickets/confirm2.phtml, line: 237
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 483
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 585
+# File: module/Application/view/application/hourly/confirm.phtml, line: 593
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 384
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 404
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 477
@@ -6236,6 +6323,7 @@ msgstr ""
 # File: module/Application/view/application/insurances/confirm2.phtml, line: 471
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 484
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 586
+# File: module/Application/view/application/hourly/confirm.phtml, line: 594
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 385
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 405
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 478
@@ -6251,6 +6339,7 @@ msgstr ""
 # File: module/Application/view/application/insurances/confirm2.phtml, line: 472
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 485
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 587
+# File: module/Application/view/application/hourly/confirm.phtml, line: 595
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 386
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 406
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 479
@@ -6265,7 +6354,8 @@ msgstr ""
 # File: module/Application/view/application/disney-tickets/confirm2.phtml, line: 240
 # File: module/Application/view/application/insurances/confirm2.phtml, line: 473
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 486
-# File: module/Application/view/application/transfers/confirm3.phtml, line: 588
+# File: module/Application/view/application/transfers/confirm3.phtml, line: 590
+# File: module/Application/view/application/hourly/confirm.phtml, line: 598
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 387
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 407
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 480
@@ -6280,7 +6370,8 @@ msgstr ""
 # File: module/Application/view/application/disney-tickets/confirm2.phtml, line: 241
 # File: module/Application/view/application/hotels/confirm2.phtml, line: 766
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 487
-# File: module/Application/view/application/transfers/confirm3.phtml, line: 589
+# File: module/Application/view/application/transfers/confirm3.phtml, line: 591
+# File: module/Application/view/application/hourly/confirm.phtml, line: 599
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 756
 # File: _backup/dec16-3ds.activities-confirm2.phtml, line: 388
 # File: _backup/dec16-3ds.activities-confirm3.phtml, line: 408
@@ -6822,6 +6913,8 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/payment.phtml, line: 131
 # File: module/Application/view/application/trips/checkout.phtml, line: 261
 # File: module/Application/view/application/trips/checkout2.phtml, line: 656
+# File: module/Application/view/application/hourly/payment.phtml, line: 504
+# File: module/Application/view/application/hourly/passengers.phtml, line: 519
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1536
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 642
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 424
@@ -7320,6 +7413,7 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/index.old.phtml, line: 86
 # File: module/Application/view/application/trip-planner/index.phtml, line: 215
 # File: module/Application/view/application/trips/index2.phtml, line: 609
+# File: module/Application/view/application/hourly/index.phtml, line: 194
 # File: module/Application/view/application2/index/index.phtml, line: 691
 # File: _backup/dec16-3ds.escorted-tours-payment3.phtml, line: 303
 # File: _backup/dec16-3ds.escorted-tours-confirm3.phtml, line: 296
@@ -7446,6 +7540,9 @@ msgstr ""
 # File: module/Application/view/application/trips/detail6.phtml, line: 1349
 # File: module/Application/view/application/trips/index2.phtml, line: 407
 # File: module/Application/view/application/trips/checkout2.phtml, line: 953
+# File: module/Application/view/application/hourly/index.phtml, line: 27
+# File: module/Application/view/application/hourly/passengers.phtml, line: 446
+# File: module/Application/view/application/hourly/passengers.phtml, line: 991
 # File: module/Application/view/application2/hotels/info.phtml, line: 601
 # File: module/Application/view/application2/hotels/search.phtml, line: 611
 msgid "Clear"
@@ -7558,6 +7655,8 @@ msgstr ""
 # File: module/Application/view/application/trips/detail5.phtml, line: 1349
 # File: module/Application/view/application/trips/detail6.phtml, line: 1349
 # File: module/Application/view/application/trips/checkout2.phtml, line: 954
+# File: module/Application/view/application/hourly/index.phtml, line: 28
+# File: module/Application/view/application/hourly/passengers.phtml, line: 990
 # File: module/Application/view/application2/hotels/info.phtml, line: 602
 # File: module/Application/view/application2/hotels/search.phtml, line: 612
 msgid "Apply"
@@ -7716,6 +7815,11 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/select.phtml, line: 878
 # File: module/Application/view/application/trip-planner/transport.old.phtml, line: 200
 # File: module/Application/view/application/trips/index2.phtml, line: 381
+# File: module/Application/view/application/hourly/payment.phtml, line: 607
+# File: module/Application/view/application/hourly/passengers.phtml, line: 793
+# File: module/Application/view/application/hourly/passengers.phtml, line: 992
+# File: module/Application/view/application/hourly/confirm.phtml, line: 336
+# File: module/Application/view/application/hourly/confirm.phtml, line: 424
 # File: module/Application/view/application2/hotels/info.phtml, line: 603
 # File: module/Application/view/application2/hotels/search.phtml, line: 613
 # File: module/Application/view/offers/cb2/index.phtml, line: 121
@@ -7846,6 +7950,11 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 417
 # File: module/Application/view/application/trip-planner/select.old.phtml, line: 833
 # File: module/Application/view/application/trip-planner/select.phtml, line: 879
+# File: module/Application/view/application/hourly/payment.phtml, line: 608
+# File: module/Application/view/application/hourly/passengers.phtml, line: 794
+# File: module/Application/view/application/hourly/passengers.phtml, line: 993
+# File: module/Application/view/application/hourly/confirm.phtml, line: 338
+# File: module/Application/view/application/hourly/confirm.phtml, line: 425
 # File: module/Application/view/application2/hotels/info.phtml, line: 604
 # File: module/Application/view/application2/hotels/search.phtml, line: 614
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 561
@@ -7937,6 +8046,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1115
 # File: module/Application/view/application/trips/detail5.phtml, line: 1350
 # File: module/Application/view/application/trips/detail6.phtml, line: 1350
+# File: module/Application/view/application/hourly/passengers.phtml, line: 994
 # File: module/Application/view/application2/hotels/info.phtml, line: 605
 # File: module/Application/view/application2/hotels/search.phtml, line: 615
 msgid "Su"
@@ -8023,6 +8133,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1115
 # File: module/Application/view/application/trips/detail5.phtml, line: 1350
 # File: module/Application/view/application/trips/detail6.phtml, line: 1350
+# File: module/Application/view/application/hourly/passengers.phtml, line: 994
 # File: module/Application/view/application2/hotels/info.phtml, line: 606
 # File: module/Application/view/application2/hotels/search.phtml, line: 616
 msgid "Mo"
@@ -8109,6 +8220,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1115
 # File: module/Application/view/application/trips/detail5.phtml, line: 1350
 # File: module/Application/view/application/trips/detail6.phtml, line: 1350
+# File: module/Application/view/application/hourly/passengers.phtml, line: 994
 # File: module/Application/view/application2/hotels/info.phtml, line: 607
 # File: module/Application/view/application2/hotels/search.phtml, line: 617
 msgid "Tu"
@@ -8195,6 +8307,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1115
 # File: module/Application/view/application/trips/detail5.phtml, line: 1350
 # File: module/Application/view/application/trips/detail6.phtml, line: 1350
+# File: module/Application/view/application/hourly/passengers.phtml, line: 994
 # File: module/Application/view/application2/hotels/info.phtml, line: 608
 # File: module/Application/view/application2/hotels/search.phtml, line: 618
 msgid "We"
@@ -8281,6 +8394,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1115
 # File: module/Application/view/application/trips/detail5.phtml, line: 1350
 # File: module/Application/view/application/trips/detail6.phtml, line: 1350
+# File: module/Application/view/application/hourly/passengers.phtml, line: 994
 # File: module/Application/view/application2/hotels/info.phtml, line: 609
 # File: module/Application/view/application2/hotels/search.phtml, line: 619
 msgid "Th"
@@ -8367,6 +8481,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1115
 # File: module/Application/view/application/trips/detail5.phtml, line: 1350
 # File: module/Application/view/application/trips/detail6.phtml, line: 1350
+# File: module/Application/view/application/hourly/passengers.phtml, line: 994
 # File: module/Application/view/application2/hotels/info.phtml, line: 610
 # File: module/Application/view/application2/hotels/search.phtml, line: 620
 msgid "Fr"
@@ -8453,6 +8568,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1115
 # File: module/Application/view/application/trips/detail5.phtml, line: 1350
 # File: module/Application/view/application/trips/detail6.phtml, line: 1350
+# File: module/Application/view/application/hourly/passengers.phtml, line: 994
 # File: module/Application/view/application2/hotels/info.phtml, line: 611
 # File: module/Application/view/application2/hotels/search.phtml, line: 621
 msgid "Sa"
@@ -8546,6 +8662,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1111
 # File: module/Application/view/application/trips/detail5.phtml, line: 1346
 # File: module/Application/view/application/trips/detail6.phtml, line: 1346
+# File: module/Application/view/application/hourly/passengers.phtml, line: 995
 # File: module/Application/view/application2/hotels/info.phtml, line: 612
 # File: module/Application/view/application2/hotels/search.phtml, line: 622
 msgid "January"
@@ -8639,6 +8756,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1111
 # File: module/Application/view/application/trips/detail5.phtml, line: 1346
 # File: module/Application/view/application/trips/detail6.phtml, line: 1346
+# File: module/Application/view/application/hourly/passengers.phtml, line: 995
 # File: module/Application/view/application2/hotels/info.phtml, line: 613
 # File: module/Application/view/application2/hotels/search.phtml, line: 623
 msgid "February"
@@ -8732,6 +8850,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1111
 # File: module/Application/view/application/trips/detail5.phtml, line: 1346
 # File: module/Application/view/application/trips/detail6.phtml, line: 1346
+# File: module/Application/view/application/hourly/passengers.phtml, line: 995
 # File: module/Application/view/application2/hotels/info.phtml, line: 614
 # File: module/Application/view/application2/hotels/search.phtml, line: 624
 msgid "March"
@@ -8825,6 +8944,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1111
 # File: module/Application/view/application/trips/detail5.phtml, line: 1346
 # File: module/Application/view/application/trips/detail6.phtml, line: 1346
+# File: module/Application/view/application/hourly/passengers.phtml, line: 995
 # File: module/Application/view/application2/hotels/info.phtml, line: 615
 # File: module/Application/view/application2/hotels/search.phtml, line: 625
 msgid "April"
@@ -8918,6 +9038,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1111
 # File: module/Application/view/application/trips/detail5.phtml, line: 1346
 # File: module/Application/view/application/trips/detail6.phtml, line: 1346
+# File: module/Application/view/application/hourly/passengers.phtml, line: 995
 # File: module/Application/view/application2/hotels/info.phtml, line: 616
 # File: module/Application/view/application2/hotels/search.phtml, line: 626
 msgid "May"
@@ -9011,6 +9132,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1111
 # File: module/Application/view/application/trips/detail5.phtml, line: 1346
 # File: module/Application/view/application/trips/detail6.phtml, line: 1346
+# File: module/Application/view/application/hourly/passengers.phtml, line: 995
 # File: module/Application/view/application2/hotels/info.phtml, line: 617
 # File: module/Application/view/application2/hotels/search.phtml, line: 627
 msgid "June"
@@ -9104,6 +9226,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1111
 # File: module/Application/view/application/trips/detail5.phtml, line: 1346
 # File: module/Application/view/application/trips/detail6.phtml, line: 1346
+# File: module/Application/view/application/hourly/passengers.phtml, line: 995
 # File: module/Application/view/application2/hotels/info.phtml, line: 618
 # File: module/Application/view/application2/hotels/search.phtml, line: 628
 msgid "July"
@@ -9197,6 +9320,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1111
 # File: module/Application/view/application/trips/detail5.phtml, line: 1346
 # File: module/Application/view/application/trips/detail6.phtml, line: 1346
+# File: module/Application/view/application/hourly/passengers.phtml, line: 995
 # File: module/Application/view/application2/hotels/info.phtml, line: 619
 # File: module/Application/view/application2/hotels/search.phtml, line: 629
 msgid "August"
@@ -9290,6 +9414,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1111
 # File: module/Application/view/application/trips/detail5.phtml, line: 1346
 # File: module/Application/view/application/trips/detail6.phtml, line: 1346
+# File: module/Application/view/application/hourly/passengers.phtml, line: 995
 # File: module/Application/view/application2/hotels/info.phtml, line: 620
 # File: module/Application/view/application2/hotels/search.phtml, line: 630
 msgid "September"
@@ -9383,6 +9508,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1111
 # File: module/Application/view/application/trips/detail5.phtml, line: 1346
 # File: module/Application/view/application/trips/detail6.phtml, line: 1346
+# File: module/Application/view/application/hourly/passengers.phtml, line: 995
 # File: module/Application/view/application2/hotels/info.phtml, line: 621
 # File: module/Application/view/application2/hotels/search.phtml, line: 631
 msgid "October"
@@ -9476,6 +9602,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1111
 # File: module/Application/view/application/trips/detail5.phtml, line: 1346
 # File: module/Application/view/application/trips/detail6.phtml, line: 1346
+# File: module/Application/view/application/hourly/passengers.phtml, line: 995
 # File: module/Application/view/application2/hotels/info.phtml, line: 622
 # File: module/Application/view/application2/hotels/search.phtml, line: 632
 msgid "November"
@@ -9569,6 +9696,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1111
 # File: module/Application/view/application/trips/detail5.phtml, line: 1346
 # File: module/Application/view/application/trips/detail6.phtml, line: 1346
+# File: module/Application/view/application/hourly/passengers.phtml, line: 995
 # File: module/Application/view/application2/hotels/info.phtml, line: 623
 # File: module/Application/view/application2/hotels/search.phtml, line: 633
 msgid "December"
@@ -9864,6 +9992,8 @@ msgstr ""
 # File: module/Application/view/application/trips/detail6.phtml, line: 1236
 # File: module/Application/view/application/trips/index2.phtml, line: 379
 # File: module/Application/view/application/trips/index2.phtml, line: 594
+# File: module/Application/view/application/hourly/payment.phtml, line: 290
+# File: module/Application/view/application/hourly/index.phtml, line: 198
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1966
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 202
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 280
@@ -9888,6 +10018,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/index2.phtml, line: 316
 # File: module/Application/view/application/transfers/index3.phtml, line: 98
 # File: module/Application/view/application/trip-planner/index.phtml, line: 221
+# File: module/Application/view/application/hourly/index.phtml, line: 200
 msgid "Talk to a travel consultant"
 msgstr ""
 #
@@ -10091,6 +10222,11 @@ msgstr ""
 # File: module/Application/view/application/hotels/info.phtml, line: 283
 # File: module/Application/view/application/quotes/air.phtml, line: 150
 # File: module/Application/view/application/quotes/cart.phtml, line: 273
+# File: module/Application/view/application/hourly/search.phtml, line: 63
+# File: module/Application/view/application/hourly/search.phtml, line: 98
+# File: module/Application/view/application/hourly/search.phtml, line: 155
+# File: module/Application/view/application/hourly/index.phtml, line: 162
+# File: module/Application/view/application/hourly/index.phtml, line: 255
 msgid "hours"
 msgstr ""
 #
@@ -10139,6 +10275,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary.phtml, line: 229
 # File: module/Application/view/application/transfers/summary2.phtml, line: 380
 # File: module/Application/view/application/transfers/summary3.phtml, line: 413
+# File: module/Application/view/application/hourly/summary.phtml, line: 421
 # File: _backup/dec16-3ds.escorted-tours-confirm2.phtml, line: 117
 # File: _backup/dec16-3ds.escorted-tours-confirm3.phtml, line: 435
 msgid "DURATION"
@@ -10198,6 +10335,7 @@ msgstr ""
 # File: module/Application/view/application/packages/info2.phtml, line: 921
 # File: module/Application/view/application/packages/info2.phtml, line: 923
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 935
+# File: module/Application/view/application/hourly/passengers.phtml, line: 932
 # File: module/Application/view/application2/hotels/info.phtml, line: 143
 msgid "BOOK NOW"
 msgstr ""
@@ -10657,6 +10795,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/search.phtml, line: 457
 # File: module/Application/view/application/transfers/search2.phtml, line: 237
 # File: module/Application/view/application/transfers/search3.phtml, line: 249
+# File: module/Application/view/application/hourly/summary.phtml, line: 587
+# File: module/Application/view/application/hourly/payment.phtml, line: 695
 # File: module/Application/view/application2/hotels/info.phtml, line: 681
 # File: module/Application/view/application2/hotels/info.phtml, line: 721
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1982
@@ -10992,6 +11132,7 @@ msgstr ""
 # File: module/Application/view/application/trips/index2.phtml, line: 381
 # File: module/Application/view/application/trips/index2.phtml, line: 555
 # File: module/Application/view/application/trips/checkout2.phtml, line: 726
+# File: module/Application/view/application/hourly/summary.phtml, line: 539
 msgid "per person"
 msgstr ""
 #
@@ -11047,6 +11188,7 @@ msgstr ""
 # File: module/Application/view/application/insurances/summary2.phtml, line: 404
 # File: module/Application/view/application/transfers/summary2.phtml, line: 507
 # File: module/Application/view/application/transfers/summary3.phtml, line: 540
+# File: module/Application/view/application/hourly/summary.phtml, line: 548
 msgid "You will review everything before paying."
 msgstr ""
 #
@@ -11084,6 +11226,7 @@ msgstr ""
 # File: module/Application/view/application/activities/info3.phtml, line: 742
 # File: module/Application/view/application/activities/summary3.phtml, line: 399
 # File: module/Application/view/application/transfers/summary3.phtml, line: 571
+# File: module/Application/view/application/hourly/summary.phtml, line: 579
 msgid "Locking in your price"
 msgstr ""
 #
@@ -11254,6 +11397,13 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 452
 # File: module/Application/view/application/trip-planner/index.phtml, line: 258
 # File: module/Application/view/application/trip-planner/transport.old.phtml, line: 12
+# File: module/Application/view/application/hourly/summary.phtml, line: 345
+# File: module/Application/view/application/hourly/summary.phtml, line: 388
+# File: module/Application/view/application/hourly/payment.phtml, line: 297
+# File: module/Application/view/application/hourly/payment.phtml, line: 595
+# File: module/Application/view/application/hourly/passengers.phtml, line: 368
+# File: module/Application/view/application/hourly/passengers.phtml, line: 783
+# File: module/Application/view/application/hourly/confirm.phtml, line: 460
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 410
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 193
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 208
@@ -11394,6 +11544,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/search2.phtml, line: 329
 # File: module/Application/view/application/transfers/search3.phtml, line: 356
 # File: module/Application/view/application/transfers/search3.phtml, line: 357
+# File: module/Application/view/application/hourly/passengers.phtml, line: 376
+# File: module/Application/view/application/hourly/passengers.phtml, line: 378
 # File: module/Application/view/application2/hotels/info.phtml, line: 481
 # File: module/Application/view/application2/hotels/summary.phtml, line: 29
 # File: module/Application/view/application2/hotels/summary.phtml, line: 50
@@ -11443,6 +11595,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary2.phtml, line: 317
 # File: module/Application/view/application/transfers/summary3.phtml, line: 349
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 361
+# File: module/Application/view/application/hourly/summary.phtml, line: 357
+# File: module/Application/view/application/hourly/passengers.phtml, line: 380
 # File: module/Application/view/application2/hotels/summary.phtml, line: 52
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 343
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 428
@@ -11475,6 +11629,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 34
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 330
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 370
+# File: module/Application/view/application/hourly/passengers.phtml, line: 389
 msgid "Send me a link to this trip by email or WhatsApp in case I don't finish booking"
 msgstr ""
 #
@@ -11488,6 +11643,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 80
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 377
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 417
+# File: module/Application/view/application/hourly/passengers.phtml, line: 436
 msgid "Customer information/Who are you selling to?"
 msgstr ""
 #
@@ -11501,6 +11657,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 83
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 384
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 424
+# File: module/Application/view/application/hourly/passengers.phtml, line: 443
 msgid "Search my customers..."
 msgstr ""
 #
@@ -11613,6 +11770,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 89
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 397
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 437
+# File: module/Application/view/application/hourly/passengers.phtml, line: 456
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 386
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 401
 # File: _backup/dec16-3ds.air-confirm2.phtml, line: 388
@@ -11644,6 +11802,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 89
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 398
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 438
+# File: module/Application/view/application/hourly/passengers.phtml, line: 457
 msgid "Primary contact"
 msgstr ""
 #
@@ -11710,6 +11869,8 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/passengers.phtml, line: 69
 # File: module/Application/view/application/trips/checkout.phtml, line: 156
 # File: module/Application/view/application/trips/checkout2.phtml, line: 505
+# File: module/Application/view/application/hourly/passengers.phtml, line: 463
+# File: module/Application/view/application/hourly/passengers.phtml, line: 686
 # File: module/Application/view/application2/hotels/summary.phtml, line: 94
 # File: module/Application/view/application2/hotels/summary.phtml, line: 170
 msgid "Title"
@@ -11767,6 +11928,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 406
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 445
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 446
+# File: module/Application/view/application/hourly/passengers.phtml, line: 464
+# File: module/Application/view/application/hourly/passengers.phtml, line: 465
 msgid "Select Title"
 msgstr ""
 #
@@ -11828,6 +11991,8 @@ msgstr ""
 # File: module/Application/view/application/trips/checkout.phtml, line: 157
 # File: module/Application/view/application/trips/detail.phtml, line: 374
 # File: module/Application/view/application/trips/checkout2.phtml, line: 506
+# File: module/Application/view/application/hourly/passengers.phtml, line: 466
+# File: module/Application/view/application/hourly/passengers.phtml, line: 688
 # File: module/Application/view/application2/hotels/summary.phtml, line: 91
 # File: module/Application/view/application2/hotels/summary.phtml, line: 167
 # File: _backup/dec16-3ds.cart-payment2.phtml, line: 180
@@ -11889,6 +12054,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 601
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 448
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 643
+# File: module/Application/view/application/hourly/passengers.phtml, line: 467
+# File: module/Application/view/application/hourly/passengers.phtml, line: 689
 # File: module/Application/view/application2/hotels/summary.phtml, line: 92
 # File: module/Application/view/application2/hotels/summary.phtml, line: 168
 # File: _backup/dec16-3ds.cart-payment2.phtml, line: 180
@@ -11967,6 +12134,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 607
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 454
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 649
+# File: module/Application/view/application/hourly/passengers.phtml, line: 473
+# File: module/Application/view/application/hourly/passengers.phtml, line: 695
 # File: module/Application/view/application2/content/registeragent.phtml, line: 78
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 395
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 410
@@ -12016,6 +12185,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 93
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 415
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 455
+# File: module/Application/view/application/hourly/passengers.phtml, line: 474
 # File: module/Application/view/application2/content/registeragent.phtml, line: 78
 msgid "Please enter your First Name"
 msgstr ""
@@ -12092,6 +12262,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 613
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 460
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 655
+# File: module/Application/view/application/hourly/passengers.phtml, line: 479
+# File: module/Application/view/application/hourly/passengers.phtml, line: 701
 # File: module/Application/view/application2/content/registeragent.phtml, line: 79
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 401
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 416
@@ -12141,6 +12313,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 94
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 421
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 461
+# File: module/Application/view/application/hourly/passengers.phtml, line: 480
 # File: module/Application/view/application2/content/registeragent.phtml, line: 79
 msgid "Please enter your Last Name"
 msgstr ""
@@ -12256,6 +12429,9 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 667
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 872
 # File: module/Application/view/application/trips/done2.phtml, line: 523
+# File: module/Application/view/application/hourly/passengers.phtml, line: 485
+# File: module/Application/view/application/hourly/passengers.phtml, line: 713
+# File: module/Application/view/application/hourly/passengers.phtml, line: 869
 # File: module/Application/view/application2/content/registeragent.phtml, line: 101
 # File: module/Application/view/layout/layout.phtml, line: 361
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 442
@@ -12303,6 +12479,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 95
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 427
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 467
+# File: module/Application/view/application/hourly/passengers.phtml, line: 486
 # File: module/Application/view/application2/content/registeragent.phtml, line: 101
 msgid "Please enter your Email"
 msgstr ""
@@ -12396,6 +12573,9 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 661
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 873
 # File: module/Application/view/application/trip-planner/passengers.phtml, line: 85
+# File: module/Application/view/application/hourly/passengers.phtml, line: 491
+# File: module/Application/view/application/hourly/passengers.phtml, line: 707
+# File: module/Application/view/application/hourly/passengers.phtml, line: 870
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 448
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 463
 # File: _backup/dec16-3ds.cars-confirm2.phtml, line: 394
@@ -12439,6 +12619,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 96
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 433
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 473
+# File: module/Application/view/application/hourly/passengers.phtml, line: 492
 msgid "Please enter your Phone"
 msgstr ""
 #
@@ -12538,6 +12719,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 440
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 479
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 480
+# File: module/Application/view/application/hourly/passengers.phtml, line: 498
+# File: module/Application/view/application/hourly/passengers.phtml, line: 499
 # File: module/Application/view/application2/content/registeragent.phtml, line: 85
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 409
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 424
@@ -12609,6 +12792,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 451
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 490
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 491
+# File: module/Application/view/application/hourly/passengers.phtml, line: 509
+# File: module/Application/view/application/hourly/passengers.phtml, line: 510
 # File: module/Application/view/application2/content/registeragent.phtml, line: 90
 msgid "Select your state"
 msgstr ""
@@ -12684,6 +12869,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 463
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 502
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 503
+# File: module/Application/view/application/hourly/passengers.phtml, line: 521
+# File: module/Application/view/application/hourly/passengers.phtml, line: 522
 # File: module/Application/view/application2/content/registeragent.phtml, line: 94
 msgid "Select your city"
 msgstr ""
@@ -12742,6 +12929,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 469
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 509
 # File: module/Application/view/application/trip-planner/payment.phtml, line: 130
+# File: module/Application/view/application/hourly/passengers.phtml, line: 528
 # File: module/Application/view/application2/content/registeragent.phtml, line: 80
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 418
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 433
@@ -12772,6 +12960,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 101
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 470
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 510
+# File: module/Application/view/application/hourly/passengers.phtml, line: 529
 # File: module/Application/view/application2/content/registeragent.phtml, line: 80
 msgid "Please enter your Address"
 msgstr ""
@@ -12812,6 +13001,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 102
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 475
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 515
+# File: module/Application/view/application/hourly/passengers.phtml, line: 534
 # File: module/Application/view/application2/content/registeragent.phtml, line: 99
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 436
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 451
@@ -12836,6 +13026,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 102
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 476
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 516
+# File: module/Application/view/application/hourly/passengers.phtml, line: 535
 # File: module/Application/view/application2/content/registeragent.phtml, line: 99
 msgid "Please enter your Zip Code/Postal Code"
 msgstr ""
@@ -12878,6 +13069,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 528
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 673
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 675
+# File: module/Application/view/application/hourly/passengers.phtml, line: 547
 msgid "Document Type"
 msgstr ""
 #
@@ -12914,6 +13106,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 488
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 529
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 530
+# File: module/Application/view/application/hourly/passengers.phtml, line: 548
+# File: module/Application/view/application/hourly/passengers.phtml, line: 549
 msgid "Select document type"
 msgstr ""
 #
@@ -12948,6 +13142,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 634
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 531
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 676
+# File: module/Application/view/application/hourly/passengers.phtml, line: 550
 msgid "International passport"
 msgstr ""
 #
@@ -12982,6 +13177,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 635
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 532
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 677
+# File: module/Application/view/application/hourly/passengers.phtml, line: 551
 msgid "National identification number"
 msgstr ""
 #
@@ -13026,6 +13222,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 538
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 539
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 683
+# File: module/Application/view/application/hourly/passengers.phtml, line: 557
+# File: module/Application/view/application/hourly/passengers.phtml, line: 558
 msgid "Document Number"
 msgstr ""
 #
@@ -13072,6 +13270,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 108
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 502
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 544
+# File: module/Application/view/application/hourly/passengers.phtml, line: 563
 # File: _backup/dec16-3ds.air-payment2.phtml, line: 465
 msgid "Date of Birth"
 msgstr ""
@@ -13111,6 +13310,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 527
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 545
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 569
+# File: module/Application/view/application/hourly/passengers.phtml, line: 564
+# File: module/Application/view/application/hourly/passengers.phtml, line: 588
 msgid "MM-DD-YYYY"
 msgstr ""
 #
@@ -13143,6 +13344,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 112
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 508
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 550
+# File: module/Application/view/application/hourly/passengers.phtml, line: 569
 msgid "Issuing country"
 msgstr ""
 #
@@ -13182,6 +13384,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 510
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 551
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 552
+# File: module/Application/view/application/hourly/passengers.phtml, line: 570
+# File: module/Application/view/application/hourly/passengers.phtml, line: 571
 msgid "Select issuing country"
 msgstr ""
 #
@@ -13242,6 +13446,7 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/passengers.phtml, line: 86
 # File: module/Application/view/application/trips/checkout.phtml, line: 172
 # File: module/Application/view/application/trips/checkout2.phtml, line: 524
+# File: module/Application/view/application/hourly/passengers.phtml, line: 578
 msgid "Nationality"
 msgstr ""
 #
@@ -13281,6 +13486,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 113
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 518
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 560
+# File: module/Application/view/application/hourly/passengers.phtml, line: 579
 msgid "Select nationality"
 msgstr ""
 #
@@ -13321,6 +13527,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 561
 # File: module/Application/view/application/trip-planner/index.old.phtml, line: 61
 # File: module/Application/view/application/trip-planner/index.phtml, line: 201
+# File: module/Application/view/application/hourly/passengers.phtml, line: 580
 msgid "Select your nationality"
 msgstr ""
 #
@@ -13403,6 +13610,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 568
 # File: module/Application/view/application/trips/checkout.phtml, line: 229
 # File: module/Application/view/application/trips/checkout2.phtml, line: 602
+# File: module/Application/view/application/hourly/payment.phtml, line: 408
+# File: module/Application/view/application/hourly/passengers.phtml, line: 587
 # File: module/Application/view/application2/hotels/summary.phtml, line: 203
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1458
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 522
@@ -13542,6 +13751,7 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/payment.phtml, line: 93
 # File: module/Application/view/application/trips/checkout.phtml, line: 184
 # File: module/Application/view/application/trips/checkout2.phtml, line: 543
+# File: module/Application/view/application/hourly/passengers.phtml, line: 740
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1678
 msgid "Select payment options:"
 msgstr ""
@@ -13636,6 +13846,7 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/select.old.phtml, line: 639
 # File: module/Application/view/application/trip-planner/select.phtml, line: 669
 # File: module/Application/view/application/trip-planner/transport.old.phtml, line: 518
+# File: module/Application/view/application/hourly/passengers.phtml, line: 830
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1308
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1873
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1915
@@ -13657,6 +13868,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 738
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 819
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 861
+# File: module/Application/view/application/hourly/passengers.phtml, line: 858
 msgid "Customer Search"
 msgstr ""
 #
@@ -13670,6 +13882,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 745
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 823
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 865
+# File: module/Application/view/application/hourly/passengers.phtml, line: 862
 msgid "Search customers..."
 msgstr ""
 #
@@ -13683,6 +13896,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 754
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 828
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 870
+# File: module/Application/view/application/hourly/passengers.phtml, line: 867
 msgid "Customer Id"
 msgstr ""
 #
@@ -13703,6 +13917,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 755
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 829
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 871
+# File: module/Application/view/application/hourly/passengers.phtml, line: 868
 msgid "Name"
 msgstr ""
 #
@@ -13717,6 +13932,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 758
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 832
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 874
+# File: module/Application/view/application/hourly/passengers.phtml, line: 871
 msgid "Rewards Points"
 msgstr ""
 #
@@ -13730,6 +13946,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 759
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 833
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 875
+# File: module/Application/view/application/hourly/passengers.phtml, line: 872
 msgid "Rewards Amount"
 msgstr ""
 #
@@ -13766,6 +13983,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 913
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 878
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 951
+# File: module/Application/view/application/hourly/passengers.phtml, line: 967
 msgid "Title is required! Please select title."
 msgstr ""
 #
@@ -13812,6 +14030,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 920
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 879
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 952
+# File: module/Application/view/application/hourly/passengers.phtml, line: 968
 # File: module/Application/view/application2/content/registeragent.phtml, line: 182
 msgid "First name is required! Please input first name."
 msgstr ""
@@ -13859,6 +14078,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 928
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 880
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 953
+# File: module/Application/view/application/hourly/passengers.phtml, line: 969
 # File: module/Application/view/application2/content/registeragent.phtml, line: 190
 msgid "Last name is required! Please input last name."
 msgstr ""
@@ -13903,6 +14123,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 936
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 881
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 954
+# File: module/Application/view/application/hourly/passengers.phtml, line: 970
 # File: module/Application/view/application2/content/registeragent.phtml, line: 198
 msgid "Email is required! Please input email."
 msgstr ""
@@ -13939,6 +14160,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 1010
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 882
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 955
+# File: module/Application/view/application/hourly/passengers.phtml, line: 971
 # File: module/Application/view/layout/layout.phtml, line: 1664
 msgid "Please enter a valid email address."
 msgstr ""
@@ -13983,6 +14205,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 949
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 883
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 956
+# File: module/Application/view/application/hourly/passengers.phtml, line: 972
 # File: module/Application/view/application2/content/registeragent.phtml, line: 206
 msgid "Phone number is required! Please input phone number."
 msgstr ""
@@ -14066,6 +14289,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 965
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 884
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 957
+# File: module/Application/view/application/hourly/passengers.phtml, line: 973
 # File: module/Application/view/application2/content/registeragent.phtml, line: 214
 # File: module/Application/view/application2/content/registeragent.phtml, line: 222
 msgid "Country is required! Please select country."
@@ -14095,6 +14319,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 973
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 885
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 958
+# File: module/Application/view/application/hourly/passengers.phtml, line: 974
 msgid "Date of birth is required! Please input date of birth."
 msgstr ""
 #
@@ -14126,6 +14351,7 @@ msgstr ""
 # File: module/Application/view/application/customers/pointsprofileupdate.phtml, line: 124
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 376
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 416
+# File: module/Application/view/application/hourly/passengers.phtml, line: 435
 msgid "Agent"
 msgstr ""
 #
@@ -14139,6 +14365,7 @@ msgstr ""
 # File: module/Application/view/application/quote/partials/sendquote.phtml, line: 231
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 383
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 423
+# File: module/Application/view/application/hourly/passengers.phtml, line: 442
 msgid "Customer"
 msgstr ""
 #
@@ -14194,6 +14421,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 438
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 478
 # File: module/Application/view/application/trip-planner/payment.phtml, line: 134
+# File: module/Application/view/application/hourly/passengers.phtml, line: 497
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 407
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 422
 msgid "Country"
@@ -14255,6 +14483,8 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/payment.phtml, line: 132
 # File: module/Application/view/application/trips/checkout.phtml, line: 262
 # File: module/Application/view/application/trips/checkout2.phtml, line: 660
+# File: module/Application/view/application/hourly/payment.phtml, line: 510
+# File: module/Application/view/application/hourly/passengers.phtml, line: 508
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 648
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 430
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 445
@@ -14282,6 +14512,7 @@ msgstr ""
 # File: module/Application/view/application/river-cruises/passengers2.phtml, line: 237
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 482
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 523
+# File: module/Application/view/application/hourly/passengers.phtml, line: 542
 msgid "Travel document"
 msgstr ""
 #
@@ -14337,6 +14568,8 @@ msgstr ""
 # File: module/Application/view/application/trips/done2.phtml, line: 348
 # File: module/Application/view/application/trips/done2.phtml, line: 520
 # File: module/Application/view/application/trips/checkout2.phtml, line: 761
+# File: module/Application/view/application/hourly/payment.phtml, line: 427
+# File: module/Application/view/application/hourly/payment.phtml, line: 439
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1472
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1842
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 541
@@ -14392,6 +14625,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 634
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 834
 # File: module/Application/view/application/trip-planner/select-v2.phtml, line: 133
+# File: module/Application/view/application/hourly/payment.phtml, line: 642
+# File: module/Application/view/application/hourly/passengers.phtml, line: 831
 # File: module/Application/view/application2/layout/layout.phtml, line: 68
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1877
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 888
@@ -14415,6 +14650,7 @@ msgstr ""
 # File: module/Application/view/application/packages/passengers2.phtml, line: 522
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 793
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 835
+# File: module/Application/view/application/hourly/passengers.phtml, line: 832
 msgid "Card details are entered on the next step."
 msgstr ""
 #
@@ -14577,6 +14813,7 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/payment.phtml, line: 120
 # File: module/Application/view/application/trips/checkout.phtml, line: 221
 # File: module/Application/view/application/trips/checkout2.phtml, line: 594
+# File: module/Application/view/application/hourly/payment.phtml, line: 395
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1449
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 509
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 323
@@ -14629,6 +14866,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 393
 # File: module/Application/view/application/trips/checkout.phtml, line: 225
 # File: module/Application/view/application/trips/checkout2.phtml, line: 598
+# File: module/Application/view/application/hourly/payment.phtml, line: 401
 # File: module/Application/view/application2/hotels/summary.phtml, line: 201
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1453
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 515
@@ -14683,6 +14921,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 407
 # File: module/Application/view/application/trips/checkout.phtml, line: 233
 # File: module/Application/view/application/trips/checkout2.phtml, line: 606
+# File: module/Application/view/application/hourly/payment.phtml, line: 415
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1462
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 529
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 343
@@ -14754,6 +14993,9 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 624
 # File: module/Application/view/application/trips/checkout.phtml, line: 249
 # File: module/Application/view/application/trips/checkout2.phtml, line: 632
+# File: module/Application/view/application/hourly/payment.phtml, line: 461
+# File: module/Application/view/application/hourly/payment.phtml, line: 467
+# File: module/Application/view/application/hourly/passengers.phtml, line: 670
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1491
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1494
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 601
@@ -14806,6 +15048,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment2.phtml, line: 416
 # File: module/Application/view/application/transfers/payment3.phtml, line: 454
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 625
+# File: module/Application/view/application/hourly/payment.phtml, line: 462
+# File: module/Application/view/application/hourly/passengers.phtml, line: 671
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1492
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 602
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 384
@@ -14861,6 +15105,7 @@ msgstr ""
 # File: module/Application/view/application/trips/checkout.phtml, line: 245
 # File: module/Application/view/application/trips/done2.phtml, line: 491
 # File: module/Application/view/application/trips/checkout2.phtml, line: 631
+# File: module/Application/view/application/hourly/payment.phtml, line: 460
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1489
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 599
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 414
@@ -14909,6 +15154,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 467
 # File: module/Application/view/application/trips/checkout.phtml, line: 252
 # File: module/Application/view/application/trips/checkout2.phtml, line: 637
+# File: module/Application/view/application/hourly/payment.phtml, line: 475
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1502
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 613
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 429
@@ -14956,6 +15202,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 473
 # File: module/Application/view/application/trips/checkout.phtml, line: 253
 # File: module/Application/view/application/trips/checkout2.phtml, line: 641
+# File: module/Application/view/application/hourly/payment.phtml, line: 481
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1506
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 619
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 435
@@ -15006,6 +15253,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 479
 # File: module/Application/view/application/trips/checkout.phtml, line: 254
 # File: module/Application/view/application/trips/checkout2.phtml, line: 645
+# File: module/Application/view/application/hourly/payment.phtml, line: 487
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1515
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 625
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 441
@@ -15053,6 +15301,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 481
 # File: module/Application/view/application/trips/checkout.phtml, line: 256
 # File: module/Application/view/application/trips/checkout2.phtml, line: 647
+# File: module/Application/view/application/hourly/payment.phtml, line: 489
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1518
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 627
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 443
@@ -15103,6 +15352,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 490
 # File: module/Application/view/application/trips/checkout.phtml, line: 260
 # File: module/Application/view/application/trips/checkout2.phtml, line: 652
+# File: module/Application/view/application/hourly/payment.phtml, line: 498
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1511
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 636
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 452
@@ -15150,6 +15400,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 508
 # File: module/Application/view/application/trips/checkout.phtml, line: 263
 # File: module/Application/view/application/trips/checkout2.phtml, line: 664
+# File: module/Application/view/application/hourly/payment.phtml, line: 516
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1540
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 654
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 470
@@ -15197,6 +15448,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 514
 # File: module/Application/view/application/trips/checkout.phtml, line: 264
 # File: module/Application/view/application/trips/checkout2.phtml, line: 668
+# File: module/Application/view/application/hourly/payment.phtml, line: 522
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1544
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 660
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 476
@@ -15244,6 +15496,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 520
 # File: module/Application/view/application/trips/checkout.phtml, line: 265
 # File: module/Application/view/application/trips/checkout2.phtml, line: 672
+# File: module/Application/view/application/hourly/payment.phtml, line: 528
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1548
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 666
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 482
@@ -15541,6 +15794,8 @@ msgstr ""
 # File: module/Application/view/application/trips/checkout.phtml, line: 271
 # File: module/Application/view/application/trips/checkout2.phtml, line: 686
 # File: module/Application/view/application/trips/checkout2.phtml, line: 689
+# File: module/Application/view/application/hourly/payment.phtml, line: 572
+# File: module/Application/view/application/hourly/confirm.phtml, line: 501
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 676
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 570
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 585
@@ -15584,6 +15839,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment.phtml, line: 112
 # File: module/Application/view/application/transfers/payment2.phtml, line: 594
 # File: module/Application/view/application/transfers/payment3.phtml, line: 633
+# File: module/Application/view/application/hourly/payment.phtml, line: 641
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 791
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 887
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 581
@@ -15646,6 +15902,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment2.phtml, line: 611
 # File: module/Application/view/application/transfers/payment3.phtml, line: 650
 # File: module/Application/view/application/trips/checkout2.phtml, line: 810
+# File: module/Application/view/application/hourly/payment.phtml, line: 658
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1933
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 918
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 611
@@ -15692,6 +15949,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment.phtml, line: 386
 # File: module/Application/view/application/transfers/payment2.phtml, line: 626
 # File: module/Application/view/application/transfers/payment3.phtml, line: 682
+# File: module/Application/view/application/hourly/payment.phtml, line: 690
 # File: module/Application/view/application2/hotels/summary.phtml, line: 306
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1986
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 933
@@ -15742,6 +16000,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment.phtml, line: 387
 # File: module/Application/view/application/transfers/payment2.phtml, line: 627
 # File: module/Application/view/application/transfers/payment3.phtml, line: 683
+# File: module/Application/view/application/hourly/payment.phtml, line: 691
 # File: module/Application/view/application2/hotels/summary.phtml, line: 307
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1987
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 934
@@ -15790,6 +16049,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment.phtml, line: 388
 # File: module/Application/view/application/transfers/payment2.phtml, line: 629
 # File: module/Application/view/application/transfers/payment3.phtml, line: 685
+# File: module/Application/view/application/hourly/payment.phtml, line: 693
 # File: module/Application/view/application2/hotels/summary.phtml, line: 308
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1988
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 936
@@ -15833,6 +16093,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment.phtml, line: 389
 # File: module/Application/view/application/transfers/payment2.phtml, line: 629
 # File: module/Application/view/application/transfers/payment3.phtml, line: 685
+# File: module/Application/view/application/hourly/payment.phtml, line: 693
 # File: module/Application/view/application2/hotels/summary.phtml, line: 309
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1989
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 936
@@ -15883,6 +16144,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment.phtml, line: 390
 # File: module/Application/view/application/transfers/payment2.phtml, line: 628
 # File: module/Application/view/application/transfers/payment3.phtml, line: 684
+# File: module/Application/view/application/hourly/payment.phtml, line: 692
 # File: module/Application/view/application2/hotels/summary.phtml, line: 310
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1990
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 935
@@ -15927,6 +16189,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 358
 # File: module/Application/view/application/trips/checkout.phtml, line: 204
 # File: module/Application/view/application/trips/checkout2.phtml, line: 576
+# File: module/Application/view/application/hourly/payment.phtml, line: 366
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1425
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 480
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 294
@@ -15969,6 +16232,7 @@ msgstr ""
 # File: module/Application/view/application/trips/done2.phtml, line: 523
 # File: module/Application/view/application/trips/checkout2.phtml, line: 544
 # File: module/Application/view/application/trips/checkout2.phtml, line: 577
+# File: module/Application/view/application/hourly/payment.phtml, line: 367
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1426
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1679
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 481
@@ -15996,6 +16260,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 373
 # File: module/Application/view/application/trips/checkout.phtml, line: 213
 # File: module/Application/view/application/trips/checkout2.phtml, line: 586
+# File: module/Application/view/application/hourly/payment.phtml, line: 381
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1436
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 495
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 309
@@ -16033,6 +16298,8 @@ msgstr ""
 # File: module/Application/view/application/trips/checkout.phtml, line: 395
 # File: module/Application/view/application/trips/checkout2.phtml, line: 586
 # File: module/Application/view/application/trips/checkout2.phtml, line: 835
+# File: module/Application/view/application/hourly/payment.phtml, line: 382
+# File: module/Application/view/application/hourly/payment.phtml, line: 694
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 496
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 937
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 310
@@ -16074,6 +16341,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 377
 # File: module/Application/view/application/trips/checkout.phtml, line: 214
 # File: module/Application/view/application/trips/checkout2.phtml, line: 587
+# File: module/Application/view/application/hourly/payment.phtml, line: 385
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1437
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 499
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 313
@@ -16119,6 +16387,7 @@ msgstr ""
 # File: module/Application/view/application/packages/payment2.phtml, line: 525
 # File: module/Application/view/application/transfers/payment2.phtml, line: 405
 # File: module/Application/view/application/transfers/payment3.phtml, line: 437
+# File: module/Application/view/application/hourly/payment.phtml, line: 445
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 570
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 373
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 388
@@ -16183,6 +16452,7 @@ msgstr ""
 # File: module/Application/view/application/packages/passengers2.phtml, line: 585
 # File: module/Application/view/application/transfers/payment2.phtml, line: 597
 # File: module/Application/view/application/transfers/payment3.phtml, line: 636
+# File: module/Application/view/application/hourly/payment.phtml, line: 644
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 890
 # File: _backup/dec16-3ds.activities-payment2.phtml, line: 651
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 666
@@ -16300,6 +16570,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/payment2.phtml, line: 1149
 # File: module/Application/view/application/transfers/payment3.phtml, line: 661
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 939
+# File: module/Application/view/application/hourly/payment.phtml, line: 669
+# File: module/Application/view/application/hourly/passengers.phtml, line: 936
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 1135
 # File: _backup/dec16-3ds.activities-payment3.phtml, line: 689
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 659
@@ -17609,6 +17881,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary.phtml, line: 237
 # File: module/Application/view/application/transfers/summary2.phtml, line: 382
 # File: module/Application/view/application/transfers/summary3.phtml, line: 415
+# File: module/Application/view/application/hourly/summary.phtml, line: 423
 msgid "TRAVELERS"
 msgstr ""
 #
@@ -17653,6 +17926,9 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary3.phtml, line: 487
 # File: module/Application/view/application/transfers/summary3.phtml, line: 496
 # File: module/Application/view/application/transfers/summary3.phtml, line: 511
+# File: module/Application/view/application/hourly/summary.phtml, line: 495
+# File: module/Application/view/application/hourly/summary.phtml, line: 504
+# File: module/Application/view/application/hourly/summary.phtml, line: 519
 msgid "Your Commission"
 msgstr ""
 #
@@ -17726,6 +18002,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary.phtml, line: 382
 # File: module/Application/view/application/transfers/summary2.phtml, line: 465
 # File: module/Application/view/application/transfers/summary3.phtml, line: 498
+# File: module/Application/view/application/hourly/summary.phtml, line: 506
 msgid "Exclusive earnings from this booking"
 msgstr ""
 #
@@ -17740,6 +18017,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary.phtml, line: 346
 # File: module/Application/view/application/transfers/summary2.phtml, line: 456
 # File: module/Application/view/application/transfers/summary3.phtml, line: 489
+# File: module/Application/view/application/hourly/summary.phtml, line: 497
 msgid "Commission is credited to your account after the guest checks out."
 msgstr ""
 #
@@ -17779,6 +18057,9 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary3.phtml, line: 490
 # File: module/Application/view/application/transfers/summary3.phtml, line: 499
 # File: module/Application/view/application/transfers/summary3.phtml, line: 516
+# File: module/Application/view/application/hourly/summary.phtml, line: 498
+# File: module/Application/view/application/hourly/summary.phtml, line: 507
+# File: module/Application/view/application/hourly/summary.phtml, line: 524
 msgid "Final commission amounts are subject to adjustment in the event of booking amendments, cancellations, rate revisions, promotional changes, or any other modifications affecting the total value of the reservation."
 msgstr ""
 #
@@ -17794,6 +18075,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary.phtml, line: 387
 # File: module/Application/view/application/transfers/summary2.phtml, line: 480
 # File: module/Application/view/application/transfers/summary3.phtml, line: 513
+# File: module/Application/view/application/hourly/summary.phtml, line: 521
 msgid "Gross Margin"
 msgstr ""
 #
@@ -17805,6 +18087,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary.phtml, line: 392
 # File: module/Application/view/application/transfers/summary2.phtml, line: 481
 # File: module/Application/view/application/transfers/summary3.phtml, line: 514
+# File: module/Application/view/application/hourly/summary.phtml, line: 522
 msgid "Merchant Fee"
 msgstr ""
 #
@@ -17820,6 +18103,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary.phtml, line: 397
 # File: module/Application/view/application/transfers/summary2.phtml, line: 482
 # File: module/Application/view/application/transfers/summary3.phtml, line: 515
+# File: module/Application/view/application/hourly/summary.phtml, line: 523
 msgid "Net Margin"
 msgstr ""
 #
@@ -17901,6 +18185,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary.phtml, line: 539
 # File: module/Application/view/application/transfers/summary2.phtml, line: 500
 # File: module/Application/view/application/transfers/summary3.phtml, line: 533
+# File: module/Application/view/application/hourly/summary.phtml, line: 541
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1876
 # File: _backup/dec14-3ds.paynow2.phtml, line: 1917
 # File: _backup/dec16-3ds.cars-payment2.phtml, line: 514
@@ -17942,6 +18227,7 @@ msgstr ""
 # File: module/Application/view/application/packages/summary2.phtml, line: 491
 # File: module/Application/view/application/transfers/summary2.phtml, line: 502
 # File: module/Application/view/application/transfers/summary3.phtml, line: 535
+# File: module/Application/view/application/hourly/summary.phtml, line: 543
 msgid "SEND QUOTE"
 msgstr ""
 #
@@ -18260,6 +18546,7 @@ msgstr ""
 # File: module/Application/view/application/insurances/summary2.phtml, line: 341
 # File: module/Application/view/application/transfers/summary2.phtml, line: 414
 # File: module/Application/view/application/transfers/summary3.phtml, line: 447
+# File: module/Application/view/application/hourly/summary.phtml, line: 455
 msgid "Price summary"
 msgstr ""
 #
@@ -18333,6 +18620,7 @@ msgstr ""
 #
 # File: module/Application/view/application/activities/summary3.phtml, line: 392
 # File: module/Application/view/application/transfers/summary3.phtml, line: 564
+# File: module/Application/view/application/hourly/summary.phtml, line: 572
 msgid "Getting your booking ready"
 msgstr ""
 #
@@ -18348,6 +18636,7 @@ msgstr ""
 # File: module/Application/view/application/packages/payment2.phtml, line: 1026
 # File: module/Application/view/application/packages/summary2.phtml, line: 656
 # File: module/Application/view/application/transfers/summary3.phtml, line: 570
+# File: module/Application/view/application/hourly/summary.phtml, line: 578
 # File: _backup/dec16-3ds.cars-payment2.phtml, line: 745
 msgid "Confirming availability"
 msgstr ""
@@ -18384,6 +18673,7 @@ msgstr ""
 # File: module/Application/view/application/hotels/passengers2.phtml, line: 1065
 # File: module/Application/view/application/insurances/passengers2.phtml, line: 836
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 923
+# File: module/Application/view/application/hourly/passengers.phtml, line: 920
 msgid "Preparing secure payment"
 msgstr ""
 #
@@ -19515,6 +19805,7 @@ msgstr ""
 # File: module/Application/view/application/trips/done.phtml, line: 19
 # File: module/Application/view/application/trips/done2.phtml, line: 57
 # File: module/Application/view/application/trips/index2.phtml, line: 136
+# File: module/Application/view/application/hourly/payment.phtml, line: 631
 # File: module/Application/view/layout/layout.phtml, line: 410
 # File: module/Application/view/layout/layout.phtml, line: 1413
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 584
@@ -20873,6 +21164,10 @@ msgstr ""
 # File: module/Application/view/application/transfers/search3.phtml, line: 529
 # File: module/Application/view/application/transfers/search3.phtml, line: 580
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 287
+# File: module/Application/view/application/hourly/summary.phtml, line: 334
+# File: module/Application/view/application/hourly/payment.phtml, line: 286
+# File: module/Application/view/application/hourly/passengers.phtml, line: 357
+# File: module/Application/view/application/hourly/confirm.phtml, line: 295
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 276
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 285
 msgid "Roundtrip"
@@ -21586,7 +21881,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary3.phtml, line: 212
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 180
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 140
-# File: module/Application/view/application/transfers/confirm3.phtml, line: 591
+# File: module/Application/view/application/transfers/confirm3.phtml, line: 593
 # File: module/Application/view/application/trip-planner/shared-v2.phtml, line: 205
 # File: module/Application/view/application/trip-planner/transport.phtml, line: 61
 # File: module/Application/view/application/trips/detail.phtml, line: 370
@@ -21597,6 +21892,11 @@ msgstr ""
 # File: module/Application/view/application/trips/detail6.phtml, line: 1313
 # File: module/Application/view/application/trips/done2.phtml, line: 450
 # File: module/Application/view/application/trips/checkout2.phtml, line: 721
+# File: module/Application/view/application/hourly/summary.phtml, line: 220
+# File: module/Application/view/application/hourly/payment.phtml, line: 178
+# File: module/Application/view/application/hourly/passengers.phtml, line: 188
+# File: module/Application/view/application/hourly/confirm.phtml, line: 148
+# File: module/Application/view/application/hourly/confirm.phtml, line: 601
 # File: module/Application/view/offers/cb2/index.phtml, line: 148
 # File: module/Application/view/offers/cruises/index.phtml, line: 164
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 153
@@ -21859,6 +22159,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1095
 # File: module/Application/view/application/trips/detail5.phtml, line: 1307
 # File: module/Application/view/application/trips/detail6.phtml, line: 1307
+# File: module/Application/view/application/hourly/search.phtml, line: 120
 msgid "Select"
 msgstr ""
 #
@@ -22844,6 +23145,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary2.phtml, line: 505
 # File: module/Application/view/application/transfers/summary3.phtml, line: 367
 # File: module/Application/view/application/transfers/summary3.phtml, line: 538
+# File: module/Application/view/application/hourly/summary.phtml, line: 375
+# File: module/Application/view/application/hourly/summary.phtml, line: 546
 msgid "Modify"
 msgstr ""
 #
@@ -25446,6 +25749,9 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 625
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 825
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 499
+# File: module/Application/view/application/hourly/payment.phtml, line: 633
+# File: module/Application/view/application/hourly/passengers.phtml, line: 822
+# File: module/Application/view/application/hourly/confirm.phtml, line: 507
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 652
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 862
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 586
@@ -26278,6 +26584,7 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1099
 # File: module/Application/view/application/trips/detail5.phtml, line: 1311
 # File: module/Application/view/application/trips/detail6.phtml, line: 1311
+# File: module/Application/view/application/hourly/summary.phtml, line: 395
 msgid "Operated by"
 msgstr ""
 #
@@ -27256,6 +27563,7 @@ msgstr ""
 # File: module/Application/view/application/bus/confirm2.phtml, line: 365
 # File: module/Application/view/application/bus/processing2.phtml, line: 383
 # File: module/Application/view/application/bus/summary.phtml, line: 64
+# File: module/Application/view/application/hourly/search.phtml, line: 64
 msgid "passenger"
 msgstr ""
 #
@@ -27900,6 +28208,7 @@ msgstr ""
 # File: module/Application/view/application/cruises/summary2.phtml, line: 857
 # File: module/Application/view/application/escorted-tours/summary3.phtml, line: 586
 # File: module/Application/view/application/hotels/summary2.phtml, line: 830
+# File: module/Application/view/application/hourly/search.phtml, line: 138
 msgid "Preparing your booking"
 msgstr ""
 #
@@ -28306,13 +28615,18 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary3.phtml, line: 209
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 178
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 137
-# File: module/Application/view/application/transfers/confirm3.phtml, line: 590
+# File: module/Application/view/application/transfers/confirm3.phtml, line: 592
 # File: module/Application/view/application/trips/detail.phtml, line: 370
 # File: module/Application/view/application/trips/detail2.phtml, line: 1380
 # File: module/Application/view/application/trips/detail3.phtml, line: 1070
 # File: module/Application/view/application/trips/detail4.phtml, line: 1101
 # File: module/Application/view/application/trips/detail5.phtml, line: 1313
 # File: module/Application/view/application/trips/detail6.phtml, line: 1313
+# File: module/Application/view/application/hourly/summary.phtml, line: 217
+# File: module/Application/view/application/hourly/payment.phtml, line: 175
+# File: module/Application/view/application/hourly/passengers.phtml, line: 186
+# File: module/Application/view/application/hourly/confirm.phtml, line: 145
+# File: module/Application/view/application/hourly/confirm.phtml, line: 600
 # File: module/Application/view/offers/cruises/index.phtml, line: 163
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 150
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 165
@@ -28613,11 +28927,13 @@ msgstr ""
 # File: module/Application/view/application/hotels/passengers2.phtml, line: 1057
 # File: module/Application/view/application/insurances/passengers2.phtml, line: 834
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 915
+# File: module/Application/view/application/hourly/passengers.phtml, line: 912
 msgid "Saving your details"
 msgstr ""
 #
 # File: module/Application/view/application/air/passengers2.phtml, line: 1592
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 921
+# File: module/Application/view/application/hourly/passengers.phtml, line: 918
 msgid "Saving passenger details"
 msgstr ""
 #
@@ -29247,6 +29563,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 319
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 406
 # File: module/Application/view/application/trip-planner/confirm.phtml, line: 43
+# File: module/Application/view/application/hourly/confirm.phtml, line: 414
 # File: module/Application/view/application2/index/index.phtml, line: 48
 # File: module/Application/view/layout/layout.phtml, line: 570
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 313
@@ -29293,6 +29610,10 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 472
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 479
 # File: module/Application/view/application/trip-planner/confirm.phtml, line: 37
+# File: module/Application/view/application/hourly/payment.phtml, line: 551
+# File: module/Application/view/application/hourly/payment.phtml, line: 558
+# File: module/Application/view/application/hourly/confirm.phtml, line: 480
+# File: module/Application/view/application/hourly/confirm.phtml, line: 487
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 504
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 511
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 541
@@ -30870,6 +31191,7 @@ msgstr ""
 # File: module/Application/view/application/trip-planner/hotels.phtml, line: 60
 # File: module/Application/view/application/trip-planner/transfers.phtml, line: 51
 # File: module/Application/view/application/trip-planner/transport.phtml, line: 45
+# File: module/Application/view/application/hourly/payment.phtml, line: 312
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 272
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 302
 # File: _backup/dec16-3ds.cars-payment2.phtml, line: 234
@@ -31441,6 +31763,9 @@ msgstr ""
 # File: module/Application/view/application/bus/search.phtml, line: 88
 # File: module/Application/view/application/bus/search2.phtml, line: 628
 # File: module/Application/view/application/disney-tickets/search2.phtml, line: 461
+# File: module/Application/view/application/hourly/search.phtml, line: 65
+# File: module/Application/view/application/hourly/search.phtml, line: 74
+# File: module/Application/view/application/hourly/search.phtml, line: 80
 msgid "Change search"
 msgstr ""
 #
@@ -31537,6 +31862,8 @@ msgstr ""
 # File: module/Application/view/application/sales/index2.phtml, line: 465
 # File: module/Application/view/application/transfers/search2.phtml, line: 243
 # File: module/Application/view/application/transfers/search3.phtml, line: 256
+# File: module/Application/view/application/hourly/search.phtml, line: 100
+# File: module/Application/view/application/hourly/index.phtml, line: 257
 msgid "Up to"
 msgstr ""
 #
@@ -31730,6 +32057,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/search.phtml, line: 376
 # File: module/Application/view/application/transfers/search2.phtml, line: 289
 # File: module/Application/view/application/transfers/search3.phtml, line: 309
+# File: module/Application/view/application/hourly/summary.phtml, line: 412
 # File: _backup/dec16-3ds.cars-payment2.phtml, line: 479
 msgid "Drop off location:"
 msgstr ""
@@ -31893,6 +32221,7 @@ msgstr ""
 # File: module/Application/view/application/hotels/confirm2.phtml, line: 450
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 312
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 399
+# File: module/Application/view/application/hourly/confirm.phtml, line: 407
 # File: _backup/dec16-3ds.hotels-confirm2.phtml, line: 441
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 306
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 391
@@ -32351,6 +32680,7 @@ msgstr ""
 # File: module/Application/view/application/packages/payment2.phtml, line: 521
 # File: module/Application/view/application/transfers/payment2.phtml, line: 394
 # File: module/Application/view/application/transfers/payment3.phtml, line: 426
+# File: module/Application/view/application/hourly/payment.phtml, line: 434
 # File: _backup/dec16-3ds.hotels-payment2.phtml, line: 559
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 394
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 424
@@ -32455,6 +32785,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/search.phtml, line: 389
 # File: module/Application/view/application/transfers/search2.phtml, line: 305
 # File: module/Application/view/application/transfers/search3.phtml, line: 330
+# File: module/Application/view/application/hourly/summary.phtml, line: 428
+# File: module/Application/view/application/hourly/search.phtml, line: 108
 msgid "More info"
 msgstr ""
 #
@@ -32778,6 +33110,9 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary2.phtml, line: 400
 # File: module/Application/view/application/transfers/summary3.phtml, line: 433
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 813
+# File: module/Application/view/application/hourly/summary.phtml, line: 441
+# File: module/Application/view/application/hourly/payment.phtml, line: 625
+# File: module/Application/view/application/hourly/passengers.phtml, line: 810
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 578
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 615
 # File: _backup/dec16-3ds.cart-confirm2.phtml, line: 290
@@ -32891,6 +33226,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm.phtml, line: 192
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 353
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 441
+# File: module/Application/view/application/hourly/confirm.phtml, line: 449
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 347
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 432
 msgid "Bags:"
@@ -32916,6 +33252,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/search2.phtml, line: 300
 # File: module/Application/view/application/transfers/search3.phtml, line: 325
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 441
+# File: module/Application/view/application/hourly/summary.phtml, line: 422
+# File: module/Application/view/application/hourly/confirm.phtml, line: 449
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 347
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 432
 # File: _backup/dec16-3ds.cart-confirm2.phtml, line: 336
@@ -32941,6 +33279,10 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary3.phtml, line: 413
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 731
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 429
+# File: module/Application/view/application/hourly/summary.phtml, line: 420
+# File: module/Application/view/application/hourly/summary.phtml, line: 421
+# File: module/Application/view/application/hourly/passengers.phtml, line: 729
+# File: module/Application/view/application/hourly/confirm.phtml, line: 437
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 336
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 421
 # File: _backup/dec16-3ds.cart-confirm2.phtml, line: 337
@@ -33380,6 +33722,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 367
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 682
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 724
+# File: module/Application/view/application/hourly/passengers.phtml, line: 722
 msgid "Your pickup time is at"
 msgstr ""
 #
@@ -33433,6 +33776,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary2.phtml, line: 417
 # File: module/Application/view/application/transfers/summary3.phtml, line: 450
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 799
+# File: module/Application/view/application/hourly/summary.phtml, line: 458
+# File: module/Application/view/application/hourly/passengers.phtml, line: 796
 msgid "Cost per pax:"
 msgstr ""
 #
@@ -33610,6 +33955,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary.phtml, line: 233
 # File: module/Application/view/application/transfers/summary2.phtml, line: 381
 # File: module/Application/view/application/transfers/summary3.phtml, line: 414
+# File: module/Application/view/application/hourly/summary.phtml, line: 422
 msgid "BAGS"
 msgstr ""
 #
@@ -34337,6 +34683,7 @@ msgstr ""
 # File: module/Application/view/application/group-tours/index.phtml, line: 392
 # File: module/Application/view/application/transfers/index3.phtml, line: 303
 # File: module/Application/view/application/trips/index2.phtml, line: 581
+# File: module/Application/view/application/hourly/index.phtml, line: 278
 msgid "How it works"
 msgstr ""
 #
@@ -41264,6 +41611,7 @@ msgstr ""
 # File: module/Application/view/application/disney-tickets/select.phtml, line: 307
 # File: module/Application/view/application/disney-tickets/select2.phtml, line: 678
 # File: module/Application/view/application/escorted-tours/partials/cancel-deadline.phtml, line: 26
+# File: module/Application/view/application/hourly/search.phtml, line: 104
 msgid "Free cancellation until"
 msgstr ""
 #
@@ -43103,6 +43451,7 @@ msgstr ""
 # File: module/Application/view/application/insurances/summary2.phtml, line: 454
 # File: module/Application/view/application/insurances/passengers2.phtml, line: 836
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 922
+# File: module/Application/view/application/hourly/passengers.phtml, line: 919
 msgid "Checking your trip details"
 msgstr ""
 #
@@ -43139,6 +43488,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment2.phtml, line: 502
 # File: module/Application/view/application/transfers/payment3.phtml, line: 541
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 470
+# File: module/Application/view/application/hourly/payment.phtml, line: 549
+# File: module/Application/view/application/hourly/confirm.phtml, line: 478
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 502
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 539
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 376
@@ -43155,6 +43506,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment2.phtml, line: 509
 # File: module/Application/view/application/transfers/payment3.phtml, line: 548
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 477
+# File: module/Application/view/application/hourly/payment.phtml, line: 556
+# File: module/Application/view/application/hourly/confirm.phtml, line: 485
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 509
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 546
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 383
@@ -43181,6 +43534,7 @@ msgstr ""
 # File: module/Application/view/application/escorted-tours/passengers3.phtml, line: 1071
 # File: module/Application/view/application/hotels/passengers2.phtml, line: 1058
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 916
+# File: module/Application/view/application/hourly/passengers.phtml, line: 913
 msgid "Taking you to secure payment"
 msgstr ""
 #
@@ -49549,6 +49903,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm.phtml, line: 40
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 125
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 137
+# File: module/Application/view/application/hourly/confirm.phtml, line: 145
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 125
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 135
 msgid "from Airport to hotel"
@@ -49558,6 +49913,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm.phtml, line: 185
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 345
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 433
+# File: module/Application/view/application/hourly/confirm.phtml, line: 441
 # File: module/Application/view/offers/cruises/index.phtml, line: 139
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 339
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 424
@@ -49568,6 +49924,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm.phtml, line: 189
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 349
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 437
+# File: module/Application/view/application/hourly/confirm.phtml, line: 445
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 343
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 428
 msgid "Service:"
@@ -49592,6 +49949,10 @@ msgstr ""
 # File: module/Application/view/application/transfers/search3.phtml, line: 284
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 437
 # File: module/Application/view/application/trip-planner/transfers.phtml, line: 83
+# File: module/Application/view/application/hourly/summary.phtml, line: 401
+# File: module/Application/view/application/hourly/payment.phtml, line: 603
+# File: module/Application/view/application/hourly/passengers.phtml, line: 791
+# File: module/Application/view/application/hourly/confirm.phtml, line: 445
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 556
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 593
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 343
@@ -49606,6 +49967,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm.phtml, line: 166
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 128
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 140
+# File: module/Application/view/application/hourly/confirm.phtml, line: 148
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 128
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 138
 msgid "from Hotel to airport"
@@ -49613,6 +49975,7 @@ msgstr ""
 #
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 239
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 309
+# File: module/Application/view/application/hourly/confirm.phtml, line: 317
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 233
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 301
 msgid "We did not receive a booking reference for this transfer. Please try again, or contact us and we will complete it for you."
@@ -49620,6 +49983,7 @@ msgstr ""
 #
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 244
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 314
+# File: module/Application/view/application/hourly/confirm.phtml, line: 322
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 238
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 306
 msgid "Back to transfers"
@@ -49629,6 +49993,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment2.phtml, line: 497
 # File: module/Application/view/application/transfers/payment3.phtml, line: 536
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 465
+# File: module/Application/view/application/hourly/payment.phtml, line: 544
+# File: module/Application/view/application/hourly/confirm.phtml, line: 473
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 497
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 534
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 371
@@ -49639,6 +50005,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 412
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 500
 # File: module/Application/view/application/trip-planner/summary.phtml, line: 212
+# File: module/Application/view/application/hourly/confirm.phtml, line: 508
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 406
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 491
 msgid "Requested"
@@ -49646,6 +50013,7 @@ msgstr ""
 #
 # File: module/Application/view/application/transfers/confirm2.phtml, line: 446
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 537
+# File: module/Application/view/application/hourly/confirm.phtml, line: 545
 # File: _backup/dec16-3ds.transfers-confirm2.phtml, line: 440
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 528
 msgid "Book another transfer"
@@ -49853,6 +50221,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment2.phtml, line: 418
 # File: module/Application/view/application/transfers/payment3.phtml, line: 456
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 626
+# File: module/Application/view/application/hourly/payment.phtml, line: 464
+# File: module/Application/view/application/hourly/passengers.phtml, line: 672
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 418
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 454
 msgid "Copy information from primary contact"
@@ -49861,6 +50231,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 279
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 586
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 628
+# File: module/Application/view/application/hourly/passengers.phtml, line: 674
 msgid "Copy information from first journey"
 msgstr ""
 #
@@ -49873,6 +50244,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 591
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 790
 # File: module/Application/view/application/trip-planner/transfers.phtml, line: 85
+# File: module/Application/view/application/hourly/payment.phtml, line: 599
+# File: module/Application/view/application/hourly/passengers.phtml, line: 787
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 552
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 589
 msgid "bags"
@@ -49881,24 +50254,28 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 981
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 886
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 959
+# File: module/Application/view/application/hourly/passengers.phtml, line: 975
 msgid "First name is required! Please input first name for Journey 1."
 msgstr ""
 #
 # File: module/Application/view/application/transfers/passengers.phtml, line: 989
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 887
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 960
+# File: module/Application/view/application/hourly/passengers.phtml, line: 976
 msgid "Last name is required! Please input last name for Journey 1."
 msgstr ""
 #
 # File: module/Application/view/application/transfers/passengers.phtml, line: 997
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 888
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 961
+# File: module/Application/view/application/hourly/passengers.phtml, line: 977
 msgid "Phone is required! Please input phone number for Journey 1."
 msgstr ""
 #
 # File: module/Application/view/application/transfers/passengers.phtml, line: 1005
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 889
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 962
+# File: module/Application/view/application/hourly/passengers.phtml, line: 978
 msgid "Email is required! Please input email address for Journey 1."
 msgstr ""
 #
@@ -49906,6 +50283,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 1070
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 893
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 966
+# File: module/Application/view/application/hourly/passengers.phtml, line: 982
 msgid "Departure airport code is required! Please enter Departure airport code."
 msgstr ""
 #
@@ -49913,6 +50291,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 1078
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 894
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 967
+# File: module/Application/view/application/hourly/passengers.phtml, line: 983
 msgid "Airline name is required! Please select Airline name."
 msgstr ""
 #
@@ -49920,24 +50299,28 @@ msgstr ""
 # File: module/Application/view/application/transfers/passengers.phtml, line: 1086
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 895
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 968
+# File: module/Application/view/application/hourly/passengers.phtml, line: 984
 msgid "Flight number is required! Please input Flight number."
 msgstr ""
 #
 # File: module/Application/view/application/transfers/passengers.phtml, line: 1046
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 890
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 963
+# File: module/Application/view/application/hourly/passengers.phtml, line: 979
 msgid "First name is required! Please input first name for Journey 2."
 msgstr ""
 #
 # File: module/Application/view/application/transfers/passengers.phtml, line: 1054
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 891
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 964
+# File: module/Application/view/application/hourly/passengers.phtml, line: 980
 msgid "Last name is required! Please input last name for Journey 2."
 msgstr ""
 #
 # File: module/Application/view/application/transfers/passengers.phtml, line: 1062
 # File: module/Application/view/application/transfers/passengers2.phtml, line: 892
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 965
+# File: module/Application/view/application/hourly/passengers.phtml, line: 981
 msgid "Phone is required! Please input phone number for Journey 2."
 msgstr ""
 #
@@ -49951,6 +50334,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/search2.phtml, line: 542
 # File: module/Application/view/application/transfers/search3.phtml, line: 548
 # File: module/Application/view/application/transfers/search3.phtml, line: 634
+# File: module/Application/view/application/hourly/summary.phtml, line: 359
+# File: module/Application/view/application/hourly/passengers.phtml, line: 381
 msgid "New Transfer Search"
 msgstr ""
 #
@@ -49958,6 +50343,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary2.phtml, line: 402
 # File: module/Application/view/application/transfers/summary3.phtml, line: 435
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 815
+# File: module/Application/view/application/hourly/summary.phtml, line: 443
+# File: module/Application/view/application/hourly/passengers.phtml, line: 812
 msgid "No free cancellation"
 msgstr ""
 #
@@ -49965,6 +50352,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 300
 # File: module/Application/view/application/transfers/summary2.phtml, line: 315
 # File: module/Application/view/application/transfers/summary3.phtml, line: 347
+# File: module/Application/view/application/hourly/summary.phtml, line: 355
+# File: module/Application/view/application/hourly/payment.phtml, line: 308
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 268
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 298
 msgid "This transfer is no longer available"
@@ -49972,6 +50361,7 @@ msgstr ""
 #
 # File: module/Application/view/application/transfers/payment2.phtml, line: 270
 # File: module/Application/view/application/transfers/payment3.phtml, line: 302
+# File: module/Application/view/application/hourly/payment.phtml, line: 310
 # File: _backup/dec16-3ds.transfers-payment2.phtml, line: 270
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 300
 msgid "We could not load the price for this transfer. Nothing has been charged."
@@ -49981,6 +50371,9 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary3.phtml, line: 379
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 786
 # File: module/Application/view/application/transfers/search3.phtml, line: 317
+# File: module/Application/view/application/hourly/summary.phtml, line: 387
+# File: module/Application/view/application/hourly/payment.phtml, line: 595
+# File: module/Application/view/application/hourly/passengers.phtml, line: 783
 msgid "vehicles"
 msgstr ""
 #
@@ -49988,10 +50381,14 @@ msgstr ""
 # File: module/Application/view/application/transfers/summary3.phtml, line: 380
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 786
 # File: module/Application/view/application/transfers/search3.phtml, line: 318
+# File: module/Application/view/application/hourly/summary.phtml, line: 388
+# File: module/Application/view/application/hourly/payment.phtml, line: 595
+# File: module/Application/view/application/hourly/passengers.phtml, line: 783
 msgid "Passengers per vehicle"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/payment3.phtml, line: 666
+# File: module/Application/view/application/hourly/payment.phtml, line: 674
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 664
 msgid "Securing your payment"
 msgstr ""
@@ -50000,6 +50397,10 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 671
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 942
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 334
+# File: module/Application/view/application/hourly/payment.phtml, line: 675
+# File: module/Application/view/application/hourly/payment.phtml, line: 679
+# File: module/Application/view/application/hourly/passengers.phtml, line: 939
+# File: module/Application/view/application/hourly/confirm.phtml, line: 342
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 665
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 669
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 326
@@ -50009,6 +50410,9 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 668
 # File: module/Application/view/application/transfers/payment3.phtml, line: 672
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 943
+# File: module/Application/view/application/hourly/payment.phtml, line: 676
+# File: module/Application/view/application/hourly/payment.phtml, line: 680
+# File: module/Application/view/application/hourly/passengers.phtml, line: 940
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 666
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 670
 msgid "Issuing your voucher"
@@ -50016,6 +50420,8 @@ msgstr ""
 #
 # File: module/Application/view/application/transfers/payment3.phtml, line: 670
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 941
+# File: module/Application/view/application/hourly/payment.phtml, line: 678
+# File: module/Application/view/application/hourly/passengers.phtml, line: 938
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 668
 msgid "Creating your reservation"
 msgstr ""
@@ -50035,35 +50441,43 @@ msgstr ""
 # File: module/Application/view/application/transfers/search.phtml, line: 375
 # File: module/Application/view/application/transfers/search2.phtml, line: 288
 # File: module/Application/view/application/transfers/search3.phtml, line: 308
+# File: module/Application/view/application/hourly/summary.phtml, line: 408
 msgid "Pickup location:"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/summary2.phtml, line: 379
 # File: module/Application/view/application/transfers/summary3.phtml, line: 412
+# File: module/Application/view/application/hourly/summary.phtml, line: 420
 msgid "Pickup"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/summary3.phtml, line: 330
+# File: module/Application/view/application/hourly/summary.phtml, line: 338
 msgid "Review your ride"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/summary3.phtml, line: 565
+# File: module/Application/view/application/hourly/summary.phtml, line: 573
 msgid "Holding your ride while we prepare the passenger details"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/summary3.phtml, line: 572
+# File: module/Application/view/application/hourly/summary.phtml, line: 580
 msgid "Preparing passenger details"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 342
+# File: module/Application/view/application/hourly/passengers.phtml, line: 361
 msgid "Who's travelling?"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 524
+# File: module/Application/view/application/hourly/passengers.phtml, line: 543
 msgid "Add travel document (optional)"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 936
+# File: module/Application/view/application/hourly/passengers.phtml, line: 933
 msgid "No card needed - your booking is created right away."
 msgstr ""
 #
@@ -50171,41 +50585,59 @@ msgid "Your transfer booking"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 323
+# File: module/Application/view/application/hourly/confirm.phtml, line: 331
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 315
 msgid "Live status"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 333
+# File: module/Application/view/application/hourly/confirm.phtml, line: 341
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 325
 msgid "Reservation received"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 335
+# File: module/Application/view/application/hourly/confirm.phtml, line: 343
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 327
 msgid "Waiting for your confirmation code"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 432
+# File: module/Application/view/application/hourly/confirm.phtml, line: 440
 msgid "Vehicles:"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 433
+# File: module/Application/view/application/hourly/confirm.phtml, line: 441
 msgid "Passengers per vehicle:"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 540
+# File: module/Application/view/application/hourly/confirm.phtml, line: 548
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 531
 msgid "Need help?"
 msgstr ""
 #
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 541
+# File: module/Application/view/application/hourly/confirm.phtml, line: 549
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 532
 msgid "Keep your confirmation number handy when you contact us."
 msgstr ""
 #
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 580
+# File: module/Application/view/application/hourly/confirm.phtml, line: 588
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 571
 msgid "Booking details"
+msgstr ""
+#
+# File: module/Application/view/application/transfers/confirm3.phtml, line: 588
+# File: module/Application/view/application/hourly/confirm.phtml, line: 596
+msgid "Payment under review"
+msgstr ""
+#
+# File: module/Application/view/application/transfers/confirm3.phtml, line: 589
+# File: module/Application/view/application/hourly/confirm.phtml, line: 597
+msgid "Payment not completed"
 msgstr ""
 #
 # File: module/Application/view/application/trip-planner/activities.phtml, line: 19
@@ -52341,6 +52773,10 @@ msgstr ""
 # File: module/Application/view/application/trips/detail4.phtml, line: 1101
 # File: module/Application/view/application/trips/detail5.phtml, line: 1313
 # File: module/Application/view/application/trips/detail6.phtml, line: 1313
+# File: module/Application/view/application/hourly/search.phtml, line: 136
+# File: module/Application/view/application/hourly/index.phtml, line: 116
+# File: module/Application/view/application/hourly/index.phtml, line: 219
+# File: module/Application/view/application/hourly/index.phtml, line: 315
 msgid "Pick-up"
 msgstr ""
 #
@@ -52752,6 +53188,351 @@ msgstr ""
 #
 # File: module/Application/view/application/trips/checkout2.phtml, line: 830
 msgid "Please check the date of birth (MM-DD-YYYY) - it does not match the traveller type or age."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/summary.phtml, line: 338
+# File: module/Application/view/application/hourly/payment.phtml, line: 290
+# File: module/Application/view/application/hourly/search.phtml, line: 59
+# File: module/Application/view/application/hourly/search.phtml, line: 137
+# File: module/Application/view/application/hourly/index.phtml, line: 314
+# File: module/Application/view/application/hourly/passengers.phtml, line: 361
+# File: module/Application/view/application/hourly/confirm.phtml, line: 299
+msgid "Car with driver by the hour"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/search.phtml, line: 60
+msgid "Your pick-up"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/search.phtml, line: 78
+msgid "No cars available for this pick-up, date and time."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/search.phtml, line: 79
+msgid "Try another time, fewer passengers, or book at least two days ahead."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/search.phtml, line: 96
+msgid "English-speaking driver"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/search.phtml, line: 96
+msgid "Local driver - may not speak English"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/search.phtml, line: 99
+# File: module/Application/view/application/hourly/index.phtml, line: 257
+msgid "included"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/search.phtml, line: 119
+msgid "total for the car"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/search.phtml, line: 139
+msgid "Holding your car and driver"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/search.phtml, line: 141
+msgid "Confirming price and availability"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/search.phtml, line: 142
+msgid "Loading your booking details"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 101
+msgid "Car with driver"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 102
+msgid "A private driver, by the hour"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 103
+msgid "Your own car and driver for as long as you need, starting and ending where you choose"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 109
+msgid "By the hour"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 119
+msgid "City, airport or hotel"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 144
+msgid "Pick-up time"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 157
+msgid "Hours"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 186
+msgid "Under 12 - child seats included"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 190
+msgid "Choose the pick-up city, airport or hotel from the list."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 199
+msgid "Free cancellation up to 24 hours before"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 219
+msgid "Airport, hotel or any address"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 220
+msgid "First stop"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 220
+msgid "Your driver waits while you visit"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 221
+msgid "Lunch"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 221
+msgid "Bags stay safe in the car"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 222
+msgid "Change of plan"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 222
+msgid "Add a stop on the way, no fuss"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 223
+msgid "Drop-off"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 223
+msgid "Wherever your day ends"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 231
+msgid "Why by the hour"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 232
+msgid "Your day, at your pace"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 233
+msgid "One car and one driver for the whole stretch. No booking ride after ride, no waiting for the next one."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 237
+msgid "As many stops as you like"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 238
+msgid "Meetings, sights, shops, a long lunch. Go from one to the next without planning a route."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 242
+msgid "A professional driver who waits"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 243
+msgid "Your private car and driver stay with you, and your things stay in the car between stops."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 247
+msgid "Simple, upfront price"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 248
+#, php-format
+msgid "From 2 to %d hours, with kilometres included, child seats for children under 12 and free cancellation up to 24 hours before."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 254
+msgid "A day by the hour"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 268
+msgid "Driving"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 268
+msgid "Driver waits"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 279
+msgid "Three steps to your own driver"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 284
+msgid "Choose city, date and hours"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 285
+msgid "Tell us where to pick you up and how long you need the car. The rest you decide on the day."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 289
+msgid "Pick your car and book"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 290
+msgid "Compare cars by seats and luggage, pay securely and get your confirmation by email."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 294
+msgid "Meet your driver and go"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 295
+msgid "Your driver meets you at the pick-up and stays with you until the last stop."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 299
+msgid "Business meetings"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 300
+msgid "City sightseeing"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 301
+msgid "Shopping day"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 302
+msgid "Countryside and wineries"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 303
+msgid "Weddings and events"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 304
+msgid "Long layovers"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 316
+msgid "Finding your driver"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 317
+msgid "Searching cars by the hour"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 319
+msgid "Checking drivers available at your pick-up"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 320
+msgid "Comparing cars, seats and luggage space"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 321
+msgid "Adding the kilometres included"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/index.phtml, line: 386
+msgid "No matching city, airport or hotel"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 601
+msgid "Pick-up and drop-off"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 603
+msgid "Same city or local area"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 603
+msgid "Your ride starts and ends in the same city or local area. Add as many stops as you like in between."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 609
+msgid "Pick-up point"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 611
+msgid "area"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 615
+#, php-format
+msgid "Search your hotel, an airport or a place in %s"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 615
+msgid "Search your hotel, an airport or a place"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 619
+msgid "Pick your hotel from the list so the driver is booked to the exact place."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 625
+msgid "Extra details for the driver (optional)"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 627
+msgid "Room, entrance, meeting spot"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 632
+msgid "Drop-off point (optional)"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 633
+msgid "Where the ride ends - same city or local area"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 645
+msgid "I have special requirements"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 650
+msgid "Note to your driver"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 651
+msgid "Stops you already have in mind, luggage, accessibility needs..."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 668
+msgid "Lead traveller"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 669
+msgid "Who the driver will meet"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 961
+msgid "From this pick-up point the price is"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 962
+msgid "Press Continue again to accept it."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 963
+msgid "No matching hotel, airport or place in this area"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 985
+msgid "Please tell us the exact pick-up point (hotel or address)."
+msgstr ""
+#
+# File: module/Application/view/application/hourly/passengers.phtml, line: 986
+msgid "Drop-off:"
+msgstr ""
+#
+# File: module/Application/view/application/hourly/confirm.phtml, line: 299
+msgid "Your hourly ride"
 msgstr ""
 #
 # File: module/Application/view/application2/agent/index.phtml, line: 1
