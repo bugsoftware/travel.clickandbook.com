@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 13:17-0500\n"
+"POT-Creation-Date: 2026-12-17 13:35-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -50788,12 +50788,6 @@ msgstr ""
 # File: module/Application/view/application/transfers/payment3.phtml, line: 671
 # File: module/Application/view/application/transfers/passengers3.phtml, line: 942
 # File: module/Application/view/application/transfers/confirm3.phtml, line: 334
-# File: module/Application/view/application/hourly/payment.phtml, line: 675
-# File: module/Application/view/application/hourly/payment.phtml, line: 679
-# File: module/Application/view/application/hourly/passengers.phtml, line: 939
-# File: module/Application/view/application/daytrips/payment.phtml, line: 675
-# File: module/Application/view/application/daytrips/payment.phtml, line: 679
-# File: module/Application/view/application/daytrips/passengers.phtml, line: 935
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 665
 # File: _backup/dec16-3ds.transfers-payment3.phtml, line: 669
 # File: _backup/dec16-3ds.transfers-confirm3.phtml, line: 326
@@ -53627,6 +53621,15 @@ msgstr ""
 msgid "Car with driver by the hour"
 msgstr ""
 #
+# File: module/Application/view/application/hourly/payment.phtml, line: 675
+# File: module/Application/view/application/hourly/payment.phtml, line: 679
+# File: module/Application/view/application/hourly/passengers.phtml, line: 939
+# File: module/Application/view/application/daytrips/payment.phtml, line: 675
+# File: module/Application/view/application/daytrips/payment.phtml, line: 679
+# File: module/Application/view/application/daytrips/passengers.phtml, line: 935
+msgid "Confirming with the local driver company"
+msgstr ""
+#
 # File: module/Application/view/application/hourly/index.phtml, line: 101
 # File: module/Application/view/application/hourly/confirm.phtml, line: 414
 # File: module/Application/view/application/hourly/confirm.phtml, line: 525
@@ -53848,7 +53851,6 @@ msgid "No matching city, airport or hotel"
 msgstr ""
 #
 # File: module/Application/view/application/hourly/passengers.phtml, line: 601
-# File: module/Application/view/application/daytrips/passengers.phtml, line: 601
 msgid "Pick-up and drop-off"
 msgstr ""
 #
@@ -53956,6 +53958,7 @@ msgid "Drop-off:"
 msgstr ""
 #
 # File: module/Application/view/application/hourly/search.phtml, line: 82
+# File: module/Application/view/application/daytrips/passengers.phtml, line: 601
 msgid "Your pick-up"
 msgstr ""
 #
