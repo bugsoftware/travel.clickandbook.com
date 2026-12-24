@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 05:34-0500\n"
+"POT-Creation-Date: 2026-12-24 08:59-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -325,8 +325,8 @@ msgid "Check your travel package quote for"
 msgstr ""
 #
 # File: module/Application/src/Controller/CartController.php, line: 222
-# File: module/Application/src/Controller/HotelsController.php, line: 243
 # File: module/Application/src/Controller/ActivitiesController.php, line: 234
+# File: module/Application/src/Controller/HotelsController.php, line: 243
 # File: module/Application/view/application/activities/summary.phtml, line: 369
 # File: module/Application/view/application/cart/summary.phtml, line: 1653
 # File: module/Application/view/application/hotels/summary.phtml, line: 795
@@ -357,12 +357,14 @@ msgstr ""
 # File: module/Application/view/application/content/cyberweek.phtml, line: 42
 # File: module/Application/view/application/content/cyberweek2.phtml, line: 104
 # File: module/Application/view/application/content/groups.phtml, line: 64
-# File: module/Application/view/application/content/pages2.phtml, line: 275
-# File: module/Application/view/application/content/pages2.phtml, line: 419
 # File: module/Application/view/application/content/pricematch.phtml, line: 139
 # File: module/Application/view/application/content/weddings.phtml, line: 66
+# File: module/Application/view/application/content/pages2.phtml, line: 356
+# File: module/Application/view/application/content/pages2.phtml, line: 531
+# File: module/Application/view/application/content/pages2.phtml, line: 627
 # File: module/Application/view/application/escorted-tours/info2.phtml, line: 626
 # File: module/Application/view/application/escorted-tours/info3.phtml, line: 701
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 25
 # File: module/Application/view/application/hotels/brands2.phtml, line: 605
 # File: module/Application/view/application/hotels/confirm.phtml, line: 37
 # File: module/Application/view/application/hotels/confirm2.phtml, line: 491
@@ -539,8 +541,8 @@ msgstr ""
 # File: module/Application/view/application/cart/payment.phtml, line: 311
 # File: module/Application/view/application/cart/summary.phtml, line: 1161
 # File: module/Application/view/application/cart/summary.phtml, line: 1172
-# File: module/Application/view/application/content/pages2.phtml, line: 278
-# File: module/Application/view/application/content/pages2.phtml, line: 364
+# File: module/Application/view/application/content/pages2.phtml, line: 359
+# File: module/Application/view/application/content/pages2.phtml, line: 445
 # File: module/Application/view/application/destinations/index.phtml, line: 1183
 # File: module/Application/view/application/destinations/peru.phtml, line: 684
 # File: module/Application/view/application/destinations/peru2.phtml, line: 559
@@ -548,8 +550,8 @@ msgstr ""
 # File: module/Application/view/application/destinations/peru2.phtml, line: 1031
 # File: module/Application/view/application/hotels/index.phtml, line: 1278
 # File: module/Application/view/application/hotels/index2.phtml, line: 907
-# File: module/Application/view/application/hotels/info2.phtml, line: 1984
 # File: module/Application/view/application/hotels/info.phtml, line: 1405
+# File: module/Application/view/application/hotels/info2.phtml, line: 1990
 # File: module/Application/view/application/index/index.phtml, line: 2992
 # File: module/Application/view/application/login/reservations2.phtml, line: 134
 # File: module/Application/view/application/login/reservations2.phtml, line: 136
@@ -884,43 +886,6 @@ msgstr ""
 #
 # File: module/Application/src/Controller/GroupToursController.php, line: 360
 msgid "Please complete the details of every traveler."
-msgstr ""
-#
-# File: module/Application/src/Controller/HotelsController.php, line: 235
-# File: module/Application/view/application/hotels/summary.phtml, line: 791
-# File: _backup/dec16-3ds.HotelsController.php, line: 235
-msgid "Your Customized Hotel Quote – Ready for Your Review!"
-msgstr ""
-#
-# File: module/Application/src/Controller/HotelsController.php, line: 237
-# File: module/Application/view/application/hotels/summary.phtml, line: 792
-# File: _backup/dec16-3ds.HotelsController.php, line: 237
-msgid "Hotel Quote for You – Finalized and Ready!"
-msgstr ""
-#
-# File: module/Application/src/Controller/HotelsController.php, line: 239
-# File: module/Application/view/application/hotels/summary.phtml, line: 793
-# File: _backup/dec16-3ds.HotelsController.php, line: 239
-msgid "We have the perfect package for your next adventure – Click to discover it!"
-msgstr ""
-#
-# File: module/Application/src/Controller/HotelsController.php, line: 243
-# File: module/Application/view/application/hotels/summary.phtml, line: 795
-# File: _backup/dec16-3ds.HotelsController.php, line: 243
-msgid "Check your quote for"
-msgstr ""
-#
-# File: module/Application/src/Controller/HotelsController.php, line: 245
-# File: module/Application/view/application/hotels/summary.phtml, line: 796
-# File: _backup/dec16-3ds.HotelsController.php, line: 245
-msgid "Your Hotel Quote Is Ready – Review & Confirm Now!"
-msgstr ""
-#
-# File: module/Application/src/Controller/HotelsController.php, line: 7550
-# File: module/Application/view/application/trips/checkout.phtml, line: 187
-# File: module/Application/view/application/trips/checkout2.phtml, line: 548
-# File: _backup/dec16-3ds.HotelsController.php, line: 7505
-msgid "It seems that no payment methods have been configured. Please reach out to your account executive or our support team for assistance."
 msgstr ""
 #
 # File: module/Application/src/Controller/JSONController.php, line: 7077
@@ -1515,6 +1480,43 @@ msgstr ""
 msgid "Your Activity Quote Is Ready – Review & Confirm Now!"
 msgstr ""
 #
+# File: module/Application/src/Controller/HotelsController.php, line: 235
+# File: module/Application/view/application/hotels/summary.phtml, line: 791
+# File: _backup/dec16-3ds.HotelsController.php, line: 235
+msgid "Your Customized Hotel Quote – Ready for Your Review!"
+msgstr ""
+#
+# File: module/Application/src/Controller/HotelsController.php, line: 237
+# File: module/Application/view/application/hotels/summary.phtml, line: 792
+# File: _backup/dec16-3ds.HotelsController.php, line: 237
+msgid "Hotel Quote for You – Finalized and Ready!"
+msgstr ""
+#
+# File: module/Application/src/Controller/HotelsController.php, line: 239
+# File: module/Application/view/application/hotels/summary.phtml, line: 793
+# File: _backup/dec16-3ds.HotelsController.php, line: 239
+msgid "We have the perfect package for your next adventure – Click to discover it!"
+msgstr ""
+#
+# File: module/Application/src/Controller/HotelsController.php, line: 243
+# File: module/Application/view/application/hotels/summary.phtml, line: 795
+# File: _backup/dec16-3ds.HotelsController.php, line: 243
+msgid "Check your quote for"
+msgstr ""
+#
+# File: module/Application/src/Controller/HotelsController.php, line: 245
+# File: module/Application/view/application/hotels/summary.phtml, line: 796
+# File: _backup/dec16-3ds.HotelsController.php, line: 245
+msgid "Your Hotel Quote Is Ready – Review & Confirm Now!"
+msgstr ""
+#
+# File: module/Application/src/Controller/HotelsController.php, line: 7559
+# File: module/Application/view/application/trips/checkout.phtml, line: 187
+# File: module/Application/view/application/trips/checkout2.phtml, line: 548
+# File: _backup/dec16-3ds.HotelsController.php, line: 7505
+msgid "It seems that no payment methods have been configured. Please reach out to your account executive or our support team for assistance."
+msgstr ""
+#
 # File: module/Application/view/application/activities/partial/commission-card.phtml, line: 39
 # File: module/Application/view/application/activities/summary2.phtml, line: 318
 # File: module/Application/view/application/activities/summary2.phtml, line: 326
@@ -1606,7 +1608,7 @@ msgstr ""
 # File: module/Application/view/application/escorted-tours/partial/et3-loader.phtml, line: 41
 # File: module/Application/view/application/escorted-tours/select3.phtml, line: 1273
 # File: module/Application/view/application/hotels/partial/h2-loader.phtml, line: 52
-# File: module/Application/view/application/hotels/info2.phtml, line: 2699
+# File: module/Application/view/application/hotels/info2.phtml, line: 2705
 # File: module/Application/view/application/insurances/partial/in-loader.phtml, line: 32
 # File: module/Application/view/application/packages/index2.phtml, line: 704
 # File: module/Application/view/application/packages/info2.phtml, line: 1394
@@ -1805,10 +1807,10 @@ msgstr ""
 # File: module/Application/view/application/hotels/search2.phtml, line: 350
 # File: module/Application/view/application/hotels/search2.phtml, line: 834
 # File: module/Application/view/application/hotels/search2.phtml, line: 1176
-# File: module/Application/view/application/hotels/info2.phtml, line: 601
-# File: module/Application/view/application/hotels/info2.phtml, line: 1982
 # File: module/Application/view/application/hotels/info.phtml, line: 257
 # File: module/Application/view/application/hotels/info.phtml, line: 1408
+# File: module/Application/view/application/hotels/info2.phtml, line: 603
+# File: module/Application/view/application/hotels/info2.phtml, line: 1988
 # File: module/Application/view/application/index/index.phtml, line: 830
 # File: module/Application/view/application/index/index.phtml, line: 2983
 # File: module/Application/view/application/insurances/confirm.phtml, line: 41
@@ -2148,9 +2150,6 @@ msgstr ""
 # File: module/Application/view/application/hotels/search2.phtml, line: 880
 # File: module/Application/view/application/hotels/search2.phtml, line: 915
 # File: module/Application/view/application/hotels/search2.phtml, line: 1177
-# File: module/Application/view/application/hotels/info2.phtml, line: 589
-# File: module/Application/view/application/hotels/info2.phtml, line: 601
-# File: module/Application/view/application/hotels/info2.phtml, line: 1983
 # File: module/Application/view/application/hotels/info.phtml, line: 257
 # File: module/Application/view/application/hotels/info.phtml, line: 498
 # File: module/Application/view/application/hotels/info.phtml, line: 505
@@ -2161,6 +2160,9 @@ msgstr ""
 # File: module/Application/view/application/hotels/info.phtml, line: 1407
 # File: module/Application/view/application/hotels/info.phtml, line: 1739
 # File: module/Application/view/application/hotels/info.phtml, line: 1962
+# File: module/Application/view/application/hotels/info2.phtml, line: 591
+# File: module/Application/view/application/hotels/info2.phtml, line: 603
+# File: module/Application/view/application/hotels/info2.phtml, line: 1989
 # File: module/Application/view/application/index/index.phtml, line: 533
 # File: module/Application/view/application/index/index.phtml, line: 540
 # File: module/Application/view/application/index/index.phtml, line: 597
@@ -2527,9 +2529,6 @@ msgstr ""
 # File: module/Application/view/application/hotels/search2.phtml, line: 350
 # File: module/Application/view/application/hotels/search2.phtml, line: 834
 # File: module/Application/view/application/hotels/search2.phtml, line: 1174
-# File: module/Application/view/application/hotels/info2.phtml, line: 591
-# File: module/Application/view/application/hotels/info2.phtml, line: 602
-# File: module/Application/view/application/hotels/info2.phtml, line: 1980
 # File: module/Application/view/application/hotels/info.phtml, line: 498
 # File: module/Application/view/application/hotels/info.phtml, line: 513
 # File: module/Application/view/application/hotels/info.phtml, line: 553
@@ -2537,6 +2536,9 @@ msgstr ""
 # File: module/Application/view/application/hotels/info.phtml, line: 1404
 # File: module/Application/view/application/hotels/info.phtml, line: 1765
 # File: module/Application/view/application/hotels/info.phtml, line: 1836
+# File: module/Application/view/application/hotels/info2.phtml, line: 593
+# File: module/Application/view/application/hotels/info2.phtml, line: 604
+# File: module/Application/view/application/hotels/info2.phtml, line: 1986
 # File: module/Application/view/application/index/index.phtml, line: 830
 # File: module/Application/view/application/index/index.phtml, line: 2981
 # File: module/Application/view/application/index/index.phtml, line: 3627
@@ -2877,9 +2879,6 @@ msgstr ""
 # File: module/Application/view/application/hotels/search2.phtml, line: 885
 # File: module/Application/view/application/hotels/search2.phtml, line: 917
 # File: module/Application/view/application/hotels/search2.phtml, line: 1175
-# File: module/Application/view/application/hotels/info2.phtml, line: 590
-# File: module/Application/view/application/hotels/info2.phtml, line: 602
-# File: module/Application/view/application/hotels/info2.phtml, line: 1981
 # File: module/Application/view/application/hotels/info.phtml, line: 498
 # File: module/Application/view/application/hotels/info.phtml, line: 507
 # File: module/Application/view/application/hotels/info.phtml, line: 518
@@ -2888,6 +2887,9 @@ msgstr ""
 # File: module/Application/view/application/hotels/info.phtml, line: 573
 # File: module/Application/view/application/hotels/info.phtml, line: 1409
 # File: module/Application/view/application/hotels/info.phtml, line: 1740
+# File: module/Application/view/application/hotels/info2.phtml, line: 592
+# File: module/Application/view/application/hotels/info2.phtml, line: 604
+# File: module/Application/view/application/hotels/info2.phtml, line: 1987
 # File: module/Application/view/application/index/index.phtml, line: 544
 # File: module/Application/view/application/index/index.phtml, line: 608
 # File: module/Application/view/application/index/index.phtml, line: 703
@@ -3161,9 +3163,9 @@ msgstr ""
 # File: module/Application/view/application/hotels/passengers2.phtml, line: 859
 # File: module/Application/view/application/hotels/search.phtml, line: 736
 # File: module/Application/view/application/hotels/search.phtml, line: 1075
-# File: module/Application/view/application/hotels/info2.phtml, line: 573
 # File: module/Application/view/application/hotels/info.phtml, line: 1427
 # File: module/Application/view/application/hotels/info.phtml, line: 1507
+# File: module/Application/view/application/hotels/info2.phtml, line: 575
 # File: module/Application/view/application/insurances/partial/in-loader.phtml, line: 76
 # File: module/Application/view/application/insurances/partial/terms-accept.phtml, line: 71
 # File: module/Application/view/application/login/partial/acc2-companion-form.phtml, line: 162
@@ -7163,12 +7165,12 @@ msgstr ""
 # File: module/Application/view/application/hotels/search2.phtml, line: 900
 # File: module/Application/view/application/hotels/search2.phtml, line: 921
 # File: module/Application/view/application/hotels/search2.phtml, line: 1170
-# File: module/Application/view/application/hotels/info2.phtml, line: 1976
 # File: module/Application/view/application/hotels/info.phtml, line: 513
 # File: module/Application/view/application/hotels/info.phtml, line: 522
 # File: module/Application/view/application/hotels/info.phtml, line: 568
 # File: module/Application/view/application/hotels/info.phtml, line: 577
 # File: module/Application/view/application/hotels/info.phtml, line: 1400
+# File: module/Application/view/application/hotels/info2.phtml, line: 1982
 # File: module/Application/view/application/index/index.phtml, line: 2976
 # File: module/Application/view/application/insurances/index.phtml, line: 503
 # File: module/Application/view/application/insurances/index2.phtml, line: 166
@@ -7274,13 +7276,13 @@ msgstr ""
 # File: module/Application/view/application/hotels/search2.phtml, line: 900
 # File: module/Application/view/application/hotels/search2.phtml, line: 921
 # File: module/Application/view/application/hotels/search2.phtml, line: 1171
-# File: module/Application/view/application/hotels/info2.phtml, line: 592
-# File: module/Application/view/application/hotels/info2.phtml, line: 1977
 # File: module/Application/view/application/hotels/info.phtml, line: 522
 # File: module/Application/view/application/hotels/info.phtml, line: 577
 # File: module/Application/view/application/hotels/info.phtml, line: 1401
 # File: module/Application/view/application/hotels/info.phtml, line: 1765
 # File: module/Application/view/application/hotels/info.phtml, line: 1836
+# File: module/Application/view/application/hotels/info2.phtml, line: 594
+# File: module/Application/view/application/hotels/info2.phtml, line: 1983
 # File: module/Application/view/application/index/index.phtml, line: 2978
 # File: module/Application/view/application/index/index.phtml, line: 3627
 # File: module/Application/view/application/insurances/index.phtml, line: 504
@@ -7417,9 +7419,9 @@ msgstr ""
 # File: module/Application/view/application/cars/index.phtml, line: 306
 # File: module/Application/view/application/cars/index2.phtml, line: 234
 # File: module/Application/view/application/cars/search2.phtml, line: 664
-# File: module/Application/view/application/content/pages2.phtml, line: 304
-# File: module/Application/view/application/content/pages2.phtml, line: 393
-# File: module/Application/view/application/content/pages2.phtml, line: 422
+# File: module/Application/view/application/content/pages2.phtml, line: 385
+# File: module/Application/view/application/content/pages2.phtml, line: 474
+# File: module/Application/view/application/content/pages2.phtml, line: 637
 # File: module/Application/view/application/cruises/confirm2.phtml, line: 583
 # File: module/Application/view/application/cruises/index.phtml, line: 63
 # File: module/Application/view/application/cruises/index2.phtml, line: 232
@@ -7573,8 +7575,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/search.phtml, line: 807
 # File: module/Application/view/application/hotels/search2.phtml, line: 1133
 # File: module/Application/view/application/hotels/search2.phtml, line: 1146
-# File: module/Application/view/application/hotels/info2.phtml, line: 1970
 # File: module/Application/view/application/hotels/info.phtml, line: 1377
+# File: module/Application/view/application/hotels/info2.phtml, line: 1976
 # File: module/Application/view/application/index/index.phtml, line: 2953
 # File: module/Application/view/application/insurances/index.phtml, line: 480
 # File: module/Application/view/application/insurances/index2.phtml, line: 237
@@ -7698,8 +7700,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/list.phtml, line: 582
 # File: module/Application/view/application/hotels/search.phtml, line: 808
 # File: module/Application/view/application/hotels/search2.phtml, line: 1147
-# File: module/Application/view/application/hotels/info2.phtml, line: 1971
 # File: module/Application/view/application/hotels/info.phtml, line: 1378
+# File: module/Application/view/application/hotels/info2.phtml, line: 1977
 # File: module/Application/view/application/index/index.phtml, line: 2954
 # File: module/Application/view/application/insurances/index.phtml, line: 481
 # File: module/Application/view/application/insurances/index2.phtml, line: 238
@@ -7838,8 +7840,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/list.phtml, line: 583
 # File: module/Application/view/application/hotels/search.phtml, line: 809
 # File: module/Application/view/application/hotels/search2.phtml, line: 1149
-# File: module/Application/view/application/hotels/info2.phtml, line: 1972
 # File: module/Application/view/application/hotels/info.phtml, line: 1379
+# File: module/Application/view/application/hotels/info2.phtml, line: 1978
 # File: module/Application/view/application/index/index.phtml, line: 1040
 # File: module/Application/view/application/index/index.phtml, line: 2955
 # File: module/Application/view/application/insurances/partial/in-loader.phtml, line: 77
@@ -7986,8 +7988,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/list.phtml, line: 584
 # File: module/Application/view/application/hotels/search.phtml, line: 810
 # File: module/Application/view/application/hotels/search2.phtml, line: 1150
-# File: module/Application/view/application/hotels/info2.phtml, line: 1973
 # File: module/Application/view/application/hotels/info.phtml, line: 1380
+# File: module/Application/view/application/hotels/info2.phtml, line: 1979
 # File: module/Application/view/application/index/index.phtml, line: 1041
 # File: module/Application/view/application/index/index.phtml, line: 2956
 # File: module/Application/view/application/insurances/partial/in-loader.phtml, line: 78
@@ -8104,8 +8106,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/list.phtml, line: 585
 # File: module/Application/view/application/hotels/search.phtml, line: 811
 # File: module/Application/view/application/hotels/search2.phtml, line: 1151
-# File: module/Application/view/application/hotels/info2.phtml, line: 1974
 # File: module/Application/view/application/hotels/info.phtml, line: 1381
+# File: module/Application/view/application/hotels/info2.phtml, line: 1980
 # File: module/Application/view/application/index/index.phtml, line: 2957
 # File: module/Application/view/application/insurances/index.phtml, line: 484
 # File: module/Application/view/application/insurances/index2.phtml, line: 241
@@ -8192,8 +8194,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/list.phtml, line: 586
 # File: module/Application/view/application/hotels/search.phtml, line: 812
 # File: module/Application/view/application/hotels/search2.phtml, line: 1152
-# File: module/Application/view/application/hotels/info2.phtml, line: 1974
 # File: module/Application/view/application/hotels/info.phtml, line: 1382
+# File: module/Application/view/application/hotels/info2.phtml, line: 1980
 # File: module/Application/view/application/index/index.phtml, line: 2958
 # File: module/Application/view/application/insurances/index.phtml, line: 485
 # File: module/Application/view/application/insurances/index2.phtml, line: 242
@@ -8280,8 +8282,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/list.phtml, line: 587
 # File: module/Application/view/application/hotels/search.phtml, line: 813
 # File: module/Application/view/application/hotels/search2.phtml, line: 1153
-# File: module/Application/view/application/hotels/info2.phtml, line: 1974
 # File: module/Application/view/application/hotels/info.phtml, line: 1383
+# File: module/Application/view/application/hotels/info2.phtml, line: 1980
 # File: module/Application/view/application/index/index.phtml, line: 2959
 # File: module/Application/view/application/insurances/index.phtml, line: 486
 # File: module/Application/view/application/insurances/index2.phtml, line: 243
@@ -8368,8 +8370,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/list.phtml, line: 588
 # File: module/Application/view/application/hotels/search.phtml, line: 814
 # File: module/Application/view/application/hotels/search2.phtml, line: 1154
-# File: module/Application/view/application/hotels/info2.phtml, line: 1974
 # File: module/Application/view/application/hotels/info.phtml, line: 1384
+# File: module/Application/view/application/hotels/info2.phtml, line: 1980
 # File: module/Application/view/application/index/index.phtml, line: 2960
 # File: module/Application/view/application/insurances/index.phtml, line: 487
 # File: module/Application/view/application/insurances/index2.phtml, line: 244
@@ -8456,8 +8458,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/list.phtml, line: 589
 # File: module/Application/view/application/hotels/search.phtml, line: 815
 # File: module/Application/view/application/hotels/search2.phtml, line: 1155
-# File: module/Application/view/application/hotels/info2.phtml, line: 1974
 # File: module/Application/view/application/hotels/info.phtml, line: 1385
+# File: module/Application/view/application/hotels/info2.phtml, line: 1980
 # File: module/Application/view/application/index/index.phtml, line: 2961
 # File: module/Application/view/application/insurances/index.phtml, line: 488
 # File: module/Application/view/application/insurances/index2.phtml, line: 245
@@ -8544,8 +8546,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/list.phtml, line: 590
 # File: module/Application/view/application/hotels/search.phtml, line: 816
 # File: module/Application/view/application/hotels/search2.phtml, line: 1156
-# File: module/Application/view/application/hotels/info2.phtml, line: 1974
 # File: module/Application/view/application/hotels/info.phtml, line: 1386
+# File: module/Application/view/application/hotels/info2.phtml, line: 1980
 # File: module/Application/view/application/index/index.phtml, line: 2962
 # File: module/Application/view/application/insurances/index.phtml, line: 489
 # File: module/Application/view/application/insurances/index2.phtml, line: 246
@@ -8632,8 +8634,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/list.phtml, line: 591
 # File: module/Application/view/application/hotels/search.phtml, line: 817
 # File: module/Application/view/application/hotels/search2.phtml, line: 1157
-# File: module/Application/view/application/hotels/info2.phtml, line: 1974
 # File: module/Application/view/application/hotels/info.phtml, line: 1387
+# File: module/Application/view/application/hotels/info2.phtml, line: 1980
 # File: module/Application/view/application/index/index.phtml, line: 2963
 # File: module/Application/view/application/insurances/index.phtml, line: 490
 # File: module/Application/view/application/insurances/index2.phtml, line: 247
@@ -9888,9 +9890,6 @@ msgstr ""
 # File: module/Application/view/application/hotels/search2.phtml, line: 834
 # File: module/Application/view/application/hotels/search2.phtml, line: 914
 # File: module/Application/view/application/hotels/search2.phtml, line: 1172
-# File: module/Application/view/application/hotels/info2.phtml, line: 588
-# File: module/Application/view/application/hotels/info2.phtml, line: 603
-# File: module/Application/view/application/hotels/info2.phtml, line: 1978
 # File: module/Application/view/application/hotels/info.phtml, line: 148
 # File: module/Application/view/application/hotels/info.phtml, line: 498
 # File: module/Application/view/application/hotels/info.phtml, line: 518
@@ -9898,6 +9897,9 @@ msgstr ""
 # File: module/Application/view/application/hotels/info.phtml, line: 573
 # File: module/Application/view/application/hotels/info.phtml, line: 1402
 # File: module/Application/view/application/hotels/info.phtml, line: 1738
+# File: module/Application/view/application/hotels/info2.phtml, line: 590
+# File: module/Application/view/application/hotels/info2.phtml, line: 605
+# File: module/Application/view/application/hotels/info2.phtml, line: 1984
 # File: module/Application/view/application/index/index.phtml, line: 533
 # File: module/Application/view/application/index/index.phtml, line: 597
 # File: module/Application/view/application/index/index.phtml, line: 691
@@ -9939,6 +9941,7 @@ msgstr ""
 # File: module/Application/view/application/cars/index.phtml, line: 755
 # File: module/Application/view/application/cars/index2.phtml, line: 353
 # File: module/Application/view/application/cart/partial/cart2-lib.php, line: 208
+# File: module/Application/view/application/content/pages2.phtml, line: 525
 # File: module/Application/view/application/cruises/select.phtml, line: 40
 # File: module/Application/view/application/cruises/select2.phtml, line: 39
 # File: module/Application/view/application/cruises/select3.phtml, line: 40
@@ -9952,6 +9955,7 @@ msgstr ""
 # File: module/Application/view/application/escorted-tours/index3.phtml, line: 344
 # File: module/Application/view/application/escorted-tours/search.phtml, line: 501
 # File: module/Application/view/application/hotels/partial/h2-loader.phtml, line: 88
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 19
 # File: module/Application/view/application/hotels/confirm.phtml, line: 85
 # File: module/Application/view/application/hotels/confirm2.phtml, line: 530
 # File: module/Application/view/application/hotels/search2-nov-before-cardchanges-tripadvisor.phtml, line: 350
@@ -9984,12 +9988,12 @@ msgstr ""
 # File: module/Application/view/application/hotels/search2.phtml, line: 834
 # File: module/Application/view/application/hotels/search2.phtml, line: 875
 # File: module/Application/view/application/hotels/search2.phtml, line: 1173
-# File: module/Application/view/application/hotels/info2.phtml, line: 603
-# File: module/Application/view/application/hotels/info2.phtml, line: 1979
 # File: module/Application/view/application/hotels/info.phtml, line: 148
 # File: module/Application/view/application/hotels/info.phtml, line: 498
 # File: module/Application/view/application/hotels/info.phtml, line: 553
 # File: module/Application/view/application/hotels/info.phtml, line: 1403
+# File: module/Application/view/application/hotels/info2.phtml, line: 605
+# File: module/Application/view/application/hotels/info2.phtml, line: 1985
 # File: module/Application/view/application/index/index.phtml, line: 548
 # File: module/Application/view/application/index/index.phtml, line: 612
 # File: module/Application/view/application/index/index.phtml, line: 696
@@ -10200,13 +10204,14 @@ msgstr ""
 # File: module/Application/view/application/content/cyberweek2.phtml, line: 42
 # File: module/Application/view/application/content/cyberweek2.phtml, line: 100
 # File: module/Application/view/application/content/pages.phtml, line: 123
-# File: module/Application/view/application/content/pages2.phtml, line: 281
-# File: module/Application/view/application/content/pages2.phtml, line: 339
-# File: module/Application/view/application/content/pages2.phtml, line: 344
-# File: module/Application/view/application/content/pages2.phtml, line: 389
-# File: module/Application/view/application/content/pages2.phtml, line: 465
-# File: module/Application/view/application/content/pages2.phtml, line: 508
-# File: module/Application/view/application/content/pages2.phtml, line: 579
+# File: module/Application/view/application/content/pages2.phtml, line: 362
+# File: module/Application/view/application/content/pages2.phtml, line: 420
+# File: module/Application/view/application/content/pages2.phtml, line: 425
+# File: module/Application/view/application/content/pages2.phtml, line: 470
+# File: module/Application/view/application/content/pages2.phtml, line: 693
+# File: module/Application/view/application/content/pages2.phtml, line: 737
+# File: module/Application/view/application/content/pages2.phtml, line: 808
+# File: module/Application/view/application/content/pages2.phtml, line: 901
 # File: module/Application/view/application/cruises/confirmedcruises2.phtml, line: 53
 # File: module/Application/view/application/cruises/confirmedcruises2.phtml, line: 244
 # File: module/Application/view/application/cruises/index2.phtml, line: 279
@@ -10696,8 +10701,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/search.phtml, line: 333
 # File: module/Application/view/application/hotels/search.phtml, line: 540
 # File: module/Application/view/application/hotels/search.phtml, line: 1917
-# File: module/Application/view/application/hotels/info2.phtml, line: 224
 # File: module/Application/view/application/hotels/info.phtml, line: 805
+# File: module/Application/view/application/hotels/info2.phtml, line: 224
 # File: module/Application/view/application2/hotels/search.phtml, line: 451
 # File: module/Application/view/application2/hotels/search.phtml, line: 1231
 # File: module/Application/view/application2/hotels/info.phtml, line: 219
@@ -10713,8 +10718,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/search.phtml, line: 334
 # File: module/Application/view/application/hotels/search.phtml, line: 542
 # File: module/Application/view/application/hotels/search.phtml, line: 1919
-# File: module/Application/view/application/hotels/info2.phtml, line: 226
 # File: module/Application/view/application/hotels/info.phtml, line: 807
+# File: module/Application/view/application/hotels/info2.phtml, line: 226
 # File: module/Application/view/application2/hotels/search.phtml, line: 453
 # File: module/Application/view/application2/hotels/search.phtml, line: 1233
 # File: module/Application/view/application2/hotels/info.phtml, line: 221
@@ -10730,8 +10735,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/search.phtml, line: 335
 # File: module/Application/view/application/hotels/search.phtml, line: 544
 # File: module/Application/view/application/hotels/search.phtml, line: 1921
-# File: module/Application/view/application/hotels/info2.phtml, line: 228
 # File: module/Application/view/application/hotels/info.phtml, line: 809
+# File: module/Application/view/application/hotels/info2.phtml, line: 228
 # File: module/Application/view/application2/hotels/search.phtml, line: 455
 # File: module/Application/view/application2/hotels/search.phtml, line: 1235
 # File: module/Application/view/application2/hotels/info.phtml, line: 223
@@ -10747,8 +10752,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/search.phtml, line: 336
 # File: module/Application/view/application/hotels/search.phtml, line: 546
 # File: module/Application/view/application/hotels/search.phtml, line: 1923
-# File: module/Application/view/application/hotels/info2.phtml, line: 230
 # File: module/Application/view/application/hotels/info.phtml, line: 811
+# File: module/Application/view/application/hotels/info2.phtml, line: 230
 # File: module/Application/view/application/sales/index.phtml, line: 411
 # File: module/Application/view/application/sales/index.phtml, line: 440
 # File: module/Application/view/application/sales/index2.phtml, line: 133
@@ -10771,8 +10776,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/search.phtml, line: 337
 # File: module/Application/view/application/hotels/search.phtml, line: 548
 # File: module/Application/view/application/hotels/search.phtml, line: 1925
-# File: module/Application/view/application/hotels/info2.phtml, line: 232
 # File: module/Application/view/application/hotels/info.phtml, line: 813
+# File: module/Application/view/application/hotels/info2.phtml, line: 232
 # File: module/Application/view/application/index/index.phtml, line: 1711
 # File: module/Application/view/application2/hotels/search.phtml, line: 459
 # File: module/Application/view/application2/hotels/search.phtml, line: 1239
@@ -10787,8 +10792,8 @@ msgstr ""
 # File: module/Application/view/application/destinations/disneysearch.phtml, line: 495
 # File: module/Application/view/application/hotels/search.phtml, line: 550
 # File: module/Application/view/application/hotels/search.phtml, line: 1927
-# File: module/Application/view/application/hotels/info2.phtml, line: 234
 # File: module/Application/view/application/hotels/info.phtml, line: 815
+# File: module/Application/view/application/hotels/info2.phtml, line: 234
 # File: module/Application/view/application2/hotels/search.phtml, line: 461
 # File: module/Application/view/application2/hotels/search.phtml, line: 1241
 # File: module/Application/view/application2/hotels/info.phtml, line: 229
@@ -10802,8 +10807,8 @@ msgstr ""
 # File: module/Application/view/application/destinations/disneysearch.phtml, line: 497
 # File: module/Application/view/application/hotels/search.phtml, line: 552
 # File: module/Application/view/application/hotels/search.phtml, line: 1929
-# File: module/Application/view/application/hotels/info2.phtml, line: 236
 # File: module/Application/view/application/hotels/info.phtml, line: 817
+# File: module/Application/view/application/hotels/info2.phtml, line: 236
 # File: module/Application/view/application2/hotels/search.phtml, line: 463
 # File: module/Application/view/application2/hotels/search.phtml, line: 1243
 # File: module/Application/view/application2/hotels/info.phtml, line: 231
@@ -10879,9 +10884,9 @@ msgstr ""
 # File: module/Application/view/application/hotels/summary.phtml, line: 844
 # File: module/Application/view/application/hotels/summary.phtml, line: 972
 # File: module/Application/view/application/hotels/summary2.phtml, line: 709
-# File: module/Application/view/application/hotels/info2.phtml, line: 574
 # File: module/Application/view/application/hotels/info.phtml, line: 1581
 # File: module/Application/view/application/hotels/info.phtml, line: 1621
+# File: module/Application/view/application/hotels/info2.phtml, line: 576
 # File: module/Application/view/application/insurances/payment.phtml, line: 306
 # File: module/Application/view/application/insurances/payment2.phtml, line: 583
 # File: module/Application/view/application/login/profile.phtml, line: 302
@@ -16760,6 +16765,7 @@ msgstr ""
 # File: module/Application/view/application/content/blackfriday2.phtml, line: 95
 # File: module/Application/view/application/content/cyberweek.phtml, line: 28
 # File: module/Application/view/application/content/cyberweek2.phtml, line: 94
+# File: module/Application/view/application/content/pages2.phtml, line: 631
 # File: module/Application/view/application/cruises/checkoutconfirmedcruises.phtml, line: 40
 # File: module/Application/view/application/cruises/confirmedcruises.phtml, line: 50
 # File: module/Application/view/application/cruises/search.phtml, line: 346
@@ -16831,12 +16837,12 @@ msgstr ""
 # File: module/Application/view/application/content/cyberweek.phtml, line: 89
 # File: module/Application/view/application/content/cyberweek2.phtml, line: 123
 # File: module/Application/view/application/content/pages.phtml, line: 120
-# File: module/Application/view/application/content/pages2.phtml, line: 282
-# File: module/Application/view/application/content/pages2.phtml, line: 351
-# File: module/Application/view/application/content/pages2.phtml, line: 392
-# File: module/Application/view/application/content/pages2.phtml, line: 468
-# File: module/Application/view/application/content/pages2.phtml, line: 511
-# File: module/Application/view/application/content/pages2.phtml, line: 581
+# File: module/Application/view/application/content/pages2.phtml, line: 363
+# File: module/Application/view/application/content/pages2.phtml, line: 432
+# File: module/Application/view/application/content/pages2.phtml, line: 473
+# File: module/Application/view/application/content/pages2.phtml, line: 696
+# File: module/Application/view/application/content/pages2.phtml, line: 740
+# File: module/Application/view/application/content/pages2.phtml, line: 810
 # File: module/Application/view/application/cruises/confirm2.phtml, line: 666
 # File: module/Application/view/application/destinations/sales2.phtml, line: 285
 # File: module/Application/view/application/escorted-tours/confirm3.phtml, line: 375
@@ -17028,7 +17034,7 @@ msgstr ""
 # File: module/Application/view/application/catalog/index2.phtml, line: 145
 # File: module/Application/view/application/content/destinations2.phtml, line: 298
 # File: module/Application/view/application/hotels/brands2.phtml, line: 358
-# File: module/Application/view/application/hotels/info2.phtml, line: 584
+# File: module/Application/view/application/hotels/info2.phtml, line: 586
 # File: module/Application/view/application/packages/search2.phtml, line: 197
 # File: module/Application/view/application/river-cruises/search.phtml, line: 79
 # File: module/Application/view/application/river-cruises/search2.phtml, line: 129
@@ -17108,8 +17114,8 @@ msgstr ""
 # File: module/Application/view/application/cars/search2.phtml, line: 695
 # File: module/Application/view/application/catalog/destination2.phtml, line: 553
 # File: module/Application/view/application/content/destinations2.phtml, line: 552
-# File: module/Application/view/application/content/pages2.phtml, line: 306
-# File: module/Application/view/application/content/pages2.phtml, line: 424
+# File: module/Application/view/application/content/pages2.phtml, line: 387
+# File: module/Application/view/application/content/pages2.phtml, line: 639
 # File: module/Application/view/application/destinations/sales.phtml, line: 306
 # File: module/Application/view/application/destinations/sales2.phtml, line: 358
 # File: module/Application/view/application/destinations/sales2.phtml, line: 431
@@ -17259,7 +17265,7 @@ msgstr ""
 # File: module/Application/view/application/content/blackfriday2.phtml, line: 106
 # File: module/Application/view/application/content/cyberweek.phtml, line: 43
 # File: module/Application/view/application/content/cyberweek2.phtml, line: 105
-# File: module/Application/view/application/content/pages2.phtml, line: 500
+# File: module/Application/view/application/content/pages2.phtml, line: 729
 # File: module/Application/view/application/cruises/offer3.phtml, line: 626
 # File: module/Application/view/application/cruises/offer3.phtml, line: 708
 # File: module/Application/view/application/destinations/sales2.phtml, line: 258
@@ -17587,8 +17593,10 @@ msgstr ""
 # File: module/Application/view/application/cart/summary.phtml, line: 452
 # File: module/Application/view/application/cart/summary.phtml, line: 1015
 # File: module/Application/view/application/cart/summary2.phtml, line: 373
+# File: module/Application/view/application/content/pages2.phtml, line: 528
 # File: module/Application/view/application/disney-tickets/search2.phtml, line: 544
 # File: module/Application/view/application/disney-tickets/search2.phtml, line: 545
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 22
 # File: module/Application/view/application/hotels/search2-nov-before-cardchanges-tripadvisor.phtml, line: 975
 # File: module/Application/view/application/hotels/search2-nov-before-cardchanges-tripadvisor.phtml, line: 1050
 # File: module/Application/view/application/hotels/search2-nov11-before-cardchanges.phtml, line: 975
@@ -17643,10 +17651,11 @@ msgstr ""
 # File: module/Application/view/application/activities/search4.phtml, line: 436
 # File: module/Application/view/application/agent/reservations2.phtml, line: 282
 # File: module/Application/view/application/air/charters2.phtml, line: 293
-# File: module/Application/view/application/content/pages2.phtml, line: 352
-# File: module/Application/view/application/content/pages2.phtml, line: 469
-# File: module/Application/view/application/content/pages2.phtml, line: 512
-# File: module/Application/view/application/content/pages2.phtml, line: 537
+# File: module/Application/view/application/content/pages2.phtml, line: 433
+# File: module/Application/view/application/content/pages2.phtml, line: 697
+# File: module/Application/view/application/content/pages2.phtml, line: 741
+# File: module/Application/view/application/content/pages2.phtml, line: 766
+# File: module/Application/view/application/content/pages2.phtml, line: 901
 # File: module/Application/view/application/cruises/confirmedcruises2.phtml, line: 174
 # File: module/Application/view/application/cruises/search2.phtml, line: 1006
 # File: module/Application/view/application/disney-tickets/search2.phtml, line: 557
@@ -18564,7 +18573,7 @@ msgstr ""
 # File: module/Application/view/application/content/blackfriday2.phtml, line: 116
 # File: module/Application/view/application/content/cyberweek.phtml, line: 70
 # File: module/Application/view/application/content/cyberweek2.phtml, line: 115
-# File: module/Application/view/application/content/pages2.phtml, line: 347
+# File: module/Application/view/application/content/pages2.phtml, line: 428
 # File: module/Application/view/application/cruises/confirmedcruises.phtml, line: 59
 # File: module/Application/view/application/cruises/confirmedcruises2.phtml, line: 246
 # File: module/Application/view/application/cruises/offer3.phtml, line: 643
@@ -18805,7 +18814,7 @@ msgstr ""
 #
 # File: module/Application/view/application/activities/info2.phtml, line: 477
 # File: module/Application/view/application/activities/info3.phtml, line: 516
-# File: module/Application/view/application/hotels/info2.phtml, line: 1340
+# File: module/Application/view/application/hotels/info2.phtml, line: 1343
 # File: module/Application/view/application/trips/detail2.phtml, line: 1048
 msgid "Free cancellation available"
 msgstr ""
@@ -18980,7 +18989,7 @@ msgstr ""
 # File: module/Application/view/application/activities/info3.phtml, line: 760
 # File: module/Application/view/application/cart/index2.phtml, line: 355
 # File: module/Application/view/application/escorted-tours/select3.phtml, line: 1264
-# File: module/Application/view/application/hotels/info2.phtml, line: 2691
+# File: module/Application/view/application/hotels/info2.phtml, line: 2697
 msgid "Checking availability"
 msgstr ""
 #
@@ -19431,6 +19440,7 @@ msgstr ""
 # File: module/Application/view/application/air/airline2.phtml, line: 247
 # File: module/Application/view/application/catalog/index2.phtml, line: 359
 # File: module/Application/view/application/content/destinations2.phtml, line: 561
+# File: module/Application/view/application/content/pages2.phtml, line: 650
 # File: module/Application/view/application/cruises/select4.phtml, line: 232
 # File: module/Application/view/application/disney-tickets/search.phtml, line: 107
 # File: module/Application/view/application/hotels/brands2.phtml, line: 680
@@ -19530,7 +19540,7 @@ msgstr ""
 # File: module/Application/view/application/escorted-tours/select.phtml, line: 195
 # File: module/Application/view/application/escorted-tours/select2.phtml, line: 257
 # File: module/Application/view/application/escorted-tours/select3.phtml, line: 155
-# File: module/Application/view/application/hotels/info2.phtml, line: 580
+# File: module/Application/view/application/hotels/info2.phtml, line: 582
 # File: module/Application/view/application/insurances/search.phtml, line: 231
 # File: module/Application/view/application/insurances/search.phtml, line: 280
 # File: module/Application/view/application/insurances/search.phtml, line: 360
@@ -19920,7 +19930,6 @@ msgstr ""
 # File: module/Application/view/application/agent/markupsettings.phtml, line: 20
 # File: module/Application/view/application/agent/subagent.phtml, line: 69
 # File: module/Application/view/application/catalog/destination2.phtml, line: 521
-# File: module/Application/view/application/content/pages2.phtml, line: 419
 # File: module/Application/view/application/destinations/disney2.phtml, line: 576
 # File: module/Application/view/application/destinations/disney2.phtml, line: 642
 # File: module/Application/view/application/destinations/disney2.phtml, line: 798
@@ -20042,7 +20051,7 @@ msgstr ""
 # File: module/Application/view/application/agent/index2.phtml, line: 64
 # File: module/Application/view/application/agent/markupsettings.phtml, line: 75
 # File: module/Application/view/application/agent/subagent.phtml, line: 73
-# File: module/Application/view/application/content/pages2.phtml, line: 481
+# File: module/Application/view/application/content/pages2.phtml, line: 710
 # File: module/Application/view/application/escorted-tours/partial/et3-loader.phtml, line: 82
 # File: module/Application/view/application/escorted-tours/confirm3.phtml, line: 376
 # File: module/Application/view/application/escorted-tours/index.phtml, line: 141
@@ -20381,8 +20390,8 @@ msgstr ""
 #
 # File: module/Application/view/application/agent/markupsettings.phtml, line: 31
 # File: module/Application/view/application/agent/subagent.phtml, line: 76
-# File: module/Application/view/application/content/pages2.phtml, line: 280
-# File: module/Application/view/application/content/pages2.phtml, line: 523
+# File: module/Application/view/application/content/pages2.phtml, line: 361
+# File: module/Application/view/application/content/pages2.phtml, line: 752
 # File: module/Application/view/application/trip-planner/index.phtml, line: 249
 # File: module/Application/view/application/trip-planner/shared-head.phtml, line: 245
 # File: module/Application/view/application/trip-planner/transport.old.phtml, line: 8
@@ -20402,7 +20411,7 @@ msgstr ""
 # File: module/Application/view/application/air/summary2.phtml, line: 291
 # File: module/Application/view/application/air/ticketing2.phtml, line: 586
 # File: module/Application/view/application/air/index2.phtml, line: 465
-# File: module/Application/view/application/content/pages2.phtml, line: 364
+# File: module/Application/view/application/content/pages2.phtml, line: 445
 # File: module/Application/view/application/destinations/worldcup.old.phtml, line: 223
 # File: module/Application/view/application/packages/index.phtml, line: 46
 # File: module/Application/view/application/packages/index2.phtml, line: 52
@@ -21790,7 +21799,7 @@ msgstr ""
 # File: module/Application/view/application/content/destinations2.phtml, line: 472
 # File: module/Application/view/application/content/destinations2.phtml, line: 476
 # File: module/Application/view/application/content/destinations2.phtml, line: 482
-# File: module/Application/view/application/content/pages2.phtml, line: 404
+# File: module/Application/view/application/content/pages2.phtml, line: 485
 # File: module/Application/view/application/destinations/index.phtml, line: 248
 # File: module/Application/view/application/disney-tickets/index2.phtml, line: 229
 # File: module/Application/view/application/escorted-tours/search.phtml, line: 386
@@ -21925,8 +21934,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/index.phtml, line: 1279
 # File: module/Application/view/application/hotels/index2.phtml, line: 578
 # File: module/Application/view/application/hotels/index2.phtml, line: 908
-# File: module/Application/view/application/hotels/info2.phtml, line: 1985
 # File: module/Application/view/application/hotels/info.phtml, line: 1406
+# File: module/Application/view/application/hotels/info2.phtml, line: 1991
 # File: module/Application/view/application/index/index.phtml, line: 2993
 # File: module/Application/view/application/login/cards2.phtml, line: 96
 # File: module/Application/view/application/partial/giftcard.phtml, line: 115
@@ -22245,7 +22254,7 @@ msgstr ""
 # File: module/Application/view/application/bus/card.phtml, line: 76
 # File: module/Application/view/application/bus/search2.phtml, line: 315
 # File: module/Application/view/application/cruises/offer3.phtml, line: 340
-# File: module/Application/view/application/hotels/info2.phtml, line: 593
+# File: module/Application/view/application/hotels/info2.phtml, line: 595
 # File: module/Application/view/application/packages/view.phtml, line: 181
 # File: module/Application/view/application/packages/view2.phtml, line: 345
 # File: module/Application/view/application/transfers/search.phtml, line: 193
@@ -22468,7 +22477,7 @@ msgstr ""
 # File: module/Application/view/application/disney-tickets/search2.phtml, line: 243
 # File: module/Application/view/application/group-tours/detail.phtml, line: 254
 # File: module/Application/view/application/hotels/passengers2.phtml, line: 544
-# File: module/Application/view/application/hotels/info2.phtml, line: 594
+# File: module/Application/view/application/hotels/info2.phtml, line: 596
 # File: module/Application/view/application/login/cards2.phtml, line: 120
 # File: module/Application/view/application/packages/view.phtml, line: 181
 # File: module/Application/view/application/packages/view2.phtml, line: 345
@@ -22798,8 +22807,8 @@ msgstr ""
 # File: module/Application/view/application/air/charters.phtml, line: 442
 # File: module/Application/view/application/air/search2.phtml, line: 1114
 # File: module/Application/view/application/air/search2.phtml, line: 1126
-# File: module/Application/view/application/content/pages2.phtml, line: 305
-# File: module/Application/view/application/content/pages2.phtml, line: 423
+# File: module/Application/view/application/content/pages2.phtml, line: 386
+# File: module/Application/view/application/content/pages2.phtml, line: 638
 # File: module/Application/view/application/packages/index.phtml, line: 378
 # File: module/Application/view/application/packages/index2.phtml, line: 434
 # File: module/Application/view/application/packages/search2.phtml, line: 607
@@ -23038,7 +23047,7 @@ msgstr ""
 # File: module/Application/view/application/air/search.phtml, line: 550
 # File: module/Application/view/application/air/search2.phtml, line: 1047
 # File: module/Application/view/application/air/index2.phtml, line: 563
-# File: module/Application/view/application/content/pages2.phtml, line: 383
+# File: module/Application/view/application/content/pages2.phtml, line: 464
 # File: module/Application/view/application/index/index.phtml, line: 854
 msgid "All airlines"
 msgstr ""
@@ -23388,7 +23397,7 @@ msgstr ""
 # File: module/Application/view/application/air/search2.phtml, line: 472
 # File: module/Application/view/application/air/search2.phtml, line: 1001
 # File: module/Application/view/application/bus/summary.phtml, line: 41
-# File: module/Application/view/application/content/pages2.phtml, line: 381
+# File: module/Application/view/application/content/pages2.phtml, line: 462
 # File: module/Application/view/application/transfers/partial/v3-loader.phtml, line: 50
 # File: module/Application/view/application/transfers/search2.phtml, line: 443
 # File: module/Application/view/application/transfers/search3.phtml, line: 529
@@ -23410,14 +23419,14 @@ msgstr ""
 #
 # File: module/Application/view/application/air/charters2.phtml, line: 376
 # File: module/Application/view/application/air/checkoutconfirmeddepartures2.phtml, line: 27
-# File: module/Application/view/application/content/pages2.phtml, line: 337
+# File: module/Application/view/application/content/pages2.phtml, line: 418
 # File: module/Application/view/application/cruises/checkoutconfirmedcruises2.phtml, line: 25
 # File: module/Application/view/application/cruises/checkoutconfirmedcruises2.phtml, line: 85
 # File: module/Application/view/application/cruises/confirmedcruises2.phtml, line: 222
 # File: module/Application/view/application/cruises/search2.phtml, line: 1042
 # File: module/Application/view/application/cruises/search2.phtml, line: 1072
 # File: module/Application/view/application/escorted-tours/search2.phtml, line: 923
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 37
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 41
 # File: module/Application/view/application/hotels/search2-nov-before-cardchanges-tripadvisor.phtml, line: 819
 # File: module/Application/view/application/hotels/search2-nov-before-cardchanges-tripadvisor.phtml, line: 2220
 # File: module/Application/view/application/hotels/search2-nov11-before-cardchanges.phtml, line: 819
@@ -23426,7 +23435,7 @@ msgstr ""
 # File: module/Application/view/application/hotels/search2.attemp.3.nov.11.phtml, line: 2265
 # File: module/Application/view/application/hotels/search2.phtml, line: 833
 # File: module/Application/view/application/hotels/search2.phtml, line: 2285
-# File: module/Application/view/application/hotels/info2.phtml, line: 604
+# File: module/Application/view/application/hotels/info2.phtml, line: 606
 # File: module/Application/view/application/trip-planner/hotels.phtml, line: 47
 # File: module/Application/view/application/trip-planner/hotels.phtml, line: 128
 # File: module/Application/view/application/trip-planner/hotels.phtml, line: 278
@@ -25399,7 +25408,7 @@ msgstr ""
 # File: module/Application/view/application/air/return.phtml, line: 408
 # File: module/Application/view/application/air/search.phtml, line: 591
 # File: module/Application/view/application/air/trending-routes.phtml, line: 151
-# File: module/Application/view/application/content/pages2.phtml, line: 382
+# File: module/Application/view/application/content/pages2.phtml, line: 463
 # File: module/Application/view/application/destinations/sales.phtml, line: 314
 # File: module/Application/view/application/destinations/sales2.phtml, line: 449
 # File: module/Application/view/application/destinations/worldcup.phtml, line: 185
@@ -27417,7 +27426,7 @@ msgstr ""
 # File: module/Application/view/application/cruises/select4.phtml, line: 668
 # File: module/Application/view/application/cruises/select4.phtml, line: 673
 # File: module/Application/view/application/cruises/select4.phtml, line: 691
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 44
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 48
 msgid "Not available"
 msgstr ""
 #
@@ -28543,7 +28552,7 @@ msgid "Show %s more options"
 msgstr ""
 #
 # File: module/Application/view/application/air/summary2.phtml, line: 1370
-# File: module/Application/view/application/hotels/info2.phtml, line: 578
+# File: module/Application/view/application/hotels/info2.phtml, line: 580
 msgid "Show fewer options"
 msgstr ""
 #
@@ -30210,6 +30219,7 @@ msgstr ""
 # File: module/Application/view/application/booking/details2.phtml, line: 1310
 # File: module/Application/view/application/catalog/destination2.phtml, line: 589
 # File: module/Application/view/application/catalog/destination2.phtml, line: 642
+# File: module/Application/view/application/content/pages2.phtml, line: 654
 # File: module/Application/view/application/cruises/offer3.phtml, line: 658
 # File: module/Application/view/application/cruises/offer3.phtml, line: 756
 # File: module/Application/view/application/cruises/offer3.phtml, line: 765
@@ -30563,7 +30573,7 @@ msgid "Cruise"
 msgstr ""
 #
 # File: module/Application/view/application/booking/paynow.phtml, line: 515
-# File: module/Application/view/application/content/pages2.phtml, line: 279
+# File: module/Application/view/application/content/pages2.phtml, line: 360
 # File: module/Application/view/application/escorted-tours/confirm.phtml, line: 8
 # File: module/Application/view/application/escorted-tours/summary3.phtml, line: 253
 # File: module/Application/view/application/quotes/escortedtours.phtml, line: 62
@@ -31191,8 +31201,9 @@ msgstr ""
 # File: module/Application/view/application/cart/summary2.phtml, line: 302
 # File: module/Application/view/application/catalog/destination2.phtml, line: 555
 # File: module/Application/view/application/catalog/destination2.phtml, line: 630
-# File: module/Application/view/application/content/pages2.phtml, line: 332
-# File: module/Application/view/application/content/pages2.phtml, line: 456
+# File: module/Application/view/application/content/pages2.phtml, line: 413
+# File: module/Application/view/application/content/pages2.phtml, line: 651
+# File: module/Application/view/application/content/pages2.phtml, line: 681
 # File: module/Application/view/application/destinations/peru2.phtml, line: 114
 # File: module/Application/view/application/destinations/disneysearch.phtml, line: 239
 # File: module/Application/view/application/destinations/disneysearch.phtml, line: 240
@@ -33469,7 +33480,7 @@ msgstr ""
 # File: module/Application/view/application/cart/payment.phtml, line: 545
 # File: module/Application/view/application/cart/summary.phtml, line: 1290
 # File: module/Application/view/application/cart/summary2.phtml, line: 499
-# File: module/Application/view/application/hotels/info2.phtml, line: 1259
+# File: module/Application/view/application/hotels/info2.phtml, line: 1262
 # File: module/Application/view/application/quotes/cart.phtml, line: 826
 # File: module/Application/view/application/quotes/transfers.phtml, line: 363
 # File: module/Application/view/application/quotes/transfers.phtml, line: 428
@@ -34574,6 +34585,7 @@ msgid "Hide map"
 msgstr ""
 #
 # File: module/Application/view/application/catalog/destination2.phtml, line: 323
+# File: module/Application/view/application/content/pages2.phtml, line: 901
 # File: module/Application/view/application/hotels/brands2.phtml, line: 362
 # File: module/Application/view/application/sales/index2.phtml, line: 570
 msgid "The map could not be loaded."
@@ -34602,6 +34614,7 @@ msgstr ""
 # File: module/Application/view/application/catalog/destination2.phtml, line: 554
 # File: module/Application/view/application/catalog/destination2.phtml, line: 570
 # File: module/Application/view/application/catalog/destination2.phtml, line: 571
+# File: module/Application/view/application/content/pages2.phtml, line: 642
 # File: module/Application/view/application/destinations/disneysearch.phtml, line: 275
 # File: module/Application/view/application/hotels/search2-nov-before-cardchanges-tripadvisor.phtml, line: 989
 # File: module/Application/view/application/hotels/search2-nov11-before-cardchanges.phtml, line: 989
@@ -34661,7 +34674,7 @@ msgid "Clear all"
 msgstr ""
 #
 # File: module/Application/view/application/catalog/destination2.phtml, line: 590
-# File: module/Application/view/application/content/pages2.phtml, line: 559
+# File: module/Application/view/application/content/pages2.phtml, line: 788
 # File: module/Application/view/application/hotels/brands2.phtml, line: 355
 # File: module/Application/view/application/hotels/brands2.phtml, line: 640
 # File: module/Application/view/application/hotels/brands2.phtml, line: 716
@@ -35136,7 +35149,7 @@ msgstr ""
 # File: module/Application/view/application/cruises/search2.phtml, line: 1084
 # File: module/Application/view/application/escorted-tours/search2.phtml, line: 923
 # File: module/Application/view/application/group-tours/detail.phtml, line: 187
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 36
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 40
 # File: module/Application/view/application/hotels/search2-nov-before-cardchanges-tripadvisor.phtml, line: 819
 # File: module/Application/view/application/hotels/search2-nov-before-cardchanges-tripadvisor.phtml, line: 2220
 # File: module/Application/view/application/hotels/search2-nov11-before-cardchanges.phtml, line: 819
@@ -35145,7 +35158,7 @@ msgstr ""
 # File: module/Application/view/application/hotels/search2.attemp.3.nov.11.phtml, line: 2265
 # File: module/Application/view/application/hotels/search2.phtml, line: 833
 # File: module/Application/view/application/hotels/search2.phtml, line: 2285
-# File: module/Application/view/application/hotels/info2.phtml, line: 604
+# File: module/Application/view/application/hotels/info2.phtml, line: 606
 # File: module/Application/view/application/index/index2-content.phtml, line: 418
 # File: module/Application/view/application/packages/index.phtml, line: 458
 # File: module/Application/view/application/packages/index2.phtml, line: 454
@@ -36143,134 +36156,13 @@ msgid "We get in touch to confirm the details of your reservation."
 msgstr ""
 #
 # File: module/Application/view/application/content/pages.phtml, line: 77
-# File: module/Application/view/application/content/pages2.phtml, line: 271
-# File: module/Application/view/application/content/pages2.phtml, line: 375
-# File: module/Application/view/application/content/pages2.phtml, line: 452
-# File: module/Application/view/application/content/pages2.phtml, line: 494
-# File: module/Application/view/application/content/pages2.phtml, line: 531
-# File: module/Application/view/application/content/pages2.phtml, line: 571
+# File: module/Application/view/application/content/pages2.phtml, line: 352
+# File: module/Application/view/application/content/pages2.phtml, line: 456
+# File: module/Application/view/application/content/pages2.phtml, line: 677
+# File: module/Application/view/application/content/pages2.phtml, line: 723
+# File: module/Application/view/application/content/pages2.phtml, line: 760
+# File: module/Application/view/application/content/pages2.phtml, line: 800
 msgid "Special Offer!"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 276
-msgid "Flight + hotel deal"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 277
-msgid "Offer"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 301
-msgid "Flight + hotel deals"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 301
-msgid "deal"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 304
-# File: module/Application/view/application/content/pages2.phtml, line: 422
-msgid "Search hotel or city"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 307
-# File: module/Application/view/application/content/pages2.phtml, line: 425
-# File: module/Application/view/application/trips/index2.phtml, line: 503
-msgid "Price (low to high)"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 308
-# File: module/Application/view/application/content/pages2.phtml, line: 426
-# File: module/Application/view/application/trips/index2.phtml, line: 504
-msgid "Price (high to low)"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 309
-# File: module/Application/view/application/content/pages2.phtml, line: 427
-# File: module/Application/view/application/sales/index.phtml, line: 399
-# File: module/Application/view/application/sales/index2.phtml, line: 315
-# File: module/Application/view/application/sales/index2.phtml, line: 334
-msgid "Stars"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 327
-# File: module/Application/view/application/packages/search2.phtml, line: 526
-msgid "Flight + hotel"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 336
-msgid "nonstop"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 358
-msgid "No deals match your search."
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 453
-msgid "Promo"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 475
-msgid "No hotels match your search."
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 481
-# File: module/Application/view/application/escorted-tours/confirm3.phtml, line: 303
-# File: module/Application/view/application/escorted-tours/payment3.phtml, line: 304
-# File: module/Application/view/application/escorted-tours/search2.phtml, line: 688
-# File: module/Application/view/application/escorted-tours/search2.phtml, line: 861
-# File: module/Application/view/application/escorted-tours/select3.phtml, line: 334
-# File: module/Application/view/application/escorted-tours/summary3.phtml, line: 233
-# File: module/Application/view/application/escorted-tours/passengers3.phtml, line: 316
-# File: _backup/dec16-3ds.escorted-tours-payment3.phtml, line: 304
-# File: _backup/dec16-3ds.escorted-tours-confirm3.phtml, line: 297
-msgid "Tour"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 501
-msgid "city"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 507
-# File: module/Application/view/application/group-tours/detail.phtml, line: 189
-# File: module/Application/view/application/group-tours/index.phtml, line: 302
-msgid "Next departure"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 546
-msgid "More offers"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 546
-# File: module/Application/view/application/destinations/sales2.phtml, line: 248
-# File: module/Application/view/application/destinations/sales2.phtml, line: 318
-# File: module/Application/view/application/destinations/sales2.phtml, line: 393
-# File: module/Application/view/application/sales/index2.phtml, line: 245
-# File: module/Application/view/application/sales/index2.phtml, line: 470
-msgid "offer"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 562
-msgid "tour"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 565
-msgid "activity"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 582
-msgid "See offer"
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 592
-msgid "There are no offers on this page right now."
-msgstr ""
-#
-# File: module/Application/view/application/content/pages2.phtml, line: 601
-# File: module/Application/view/application/destinations/sales2.phtml, line: 285
-# File: module/Application/view/application/quote/partials/sendquote.phtml, line: 343
-# File: module/Application/view/application/sales/index2.phtml, line: 264
-msgid "Link copied"
 msgstr ""
 #
 # File: module/Application/view/application/content/pointstermsandconditions2.phtml, line: 22
@@ -36884,6 +36776,288 @@ msgstr ""
 #
 # File: module/Application/view/application/content/weddings2.phtml, line: 188
 msgid "Celebrate your love again, wherever it all began."
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 357
+msgid "Flight + hotel deal"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 358
+msgid "Offer"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 382
+msgid "Flight + hotel deals"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 382
+msgid "deal"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 385
+# File: module/Application/view/application/content/pages2.phtml, line: 637
+msgid "Search hotel or city"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 388
+# File: module/Application/view/application/content/pages2.phtml, line: 640
+# File: module/Application/view/application/trips/index2.phtml, line: 503
+msgid "Price (low to high)"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 389
+# File: module/Application/view/application/content/pages2.phtml, line: 641
+# File: module/Application/view/application/trips/index2.phtml, line: 504
+msgid "Price (high to low)"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 390
+# File: module/Application/view/application/content/pages2.phtml, line: 643
+# File: module/Application/view/application/sales/index.phtml, line: 399
+# File: module/Application/view/application/sales/index2.phtml, line: 315
+# File: module/Application/view/application/sales/index2.phtml, line: 334
+msgid "Stars"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 408
+# File: module/Application/view/application/packages/search2.phtml, line: 526
+msgid "Flight + hotel"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 417
+msgid "nonstop"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 439
+msgid "No deals match your search."
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 525
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 19
+# File: module/Application/view/application/hotels/info.phtml, line: 932
+# File: module/Application/view/application/hotels/info.phtml, line: 1052
+# File: module/Application/view/application2/hotels/info.phtml, line: 295
+msgid "Service"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 526
+# File: module/Application/view/application/cruises/select.old.sep.8.2026.phtml, line: 205
+# File: module/Application/view/application/cruises/select.old.sep.8.2026.phtml, line: 207
+# File: module/Application/view/application/cruises/select.phtml, line: 248
+# File: module/Application/view/application/cruises/select.phtml, line: 250
+# File: module/Application/view/application/cruises/select2.phtml, line: 339
+# File: module/Application/view/application/cruises/select2.phtml, line: 341
+# File: module/Application/view/application/cruises/select3.phtml, line: 396
+# File: module/Application/view/application/cruises/select3.phtml, line: 398
+# File: module/Application/view/application/cruises/select4.phtml, line: 242
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 20
+# File: module/Application/view/application/hotels/info.phtml, line: 896
+# File: module/Application/view/application/hotels/info.phtml, line: 1016
+# File: module/Application/view/application2/hotels/info.phtml, line: 259
+# File: module/Application/view/offers/travelers-choice/index.phtml, line: 498
+# File: module/Application/view/offers/travelers-choice/index.phtml, line: 623
+msgid "Location"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 526
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 20
+# File: module/Application/view/application/hotels/info.phtml, line: 902
+# File: module/Application/view/application/hotels/info.phtml, line: 1022
+# File: module/Application/view/application2/hotels/info.phtml, line: 265
+msgid "Cleanliness"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 526
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 20
+msgid "Food"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 527
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 21
+msgid "Breakfast"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 527
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 21
+# File: module/Application/view/application/hotels/info.phtml, line: 920
+# File: module/Application/view/application/hotels/info.phtml, line: 1040
+# File: module/Application/view/application2/hotels/info.phtml, line: 283
+# File: translate-dummy.php, line: 103
+msgid "Amenities"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 527
+# File: module/Application/view/application/content/pages2.phtml, line: 528
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 21
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 22
+msgid "Atmosphere"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 528
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 22
+# File: module/Application/view/application/hotels/info.phtml, line: 890
+# File: module/Application/view/application/hotels/info.phtml, line: 1010
+# File: module/Application/view/application/insurances/search.phtml, line: 290
+# File: module/Application/view/application/insurances/search.phtml, line: 405
+# File: module/Application/view/application/insurances/search2.phtml, line: 358
+# File: module/Application/view/application2/hotels/info.phtml, line: 253
+msgid "Value"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 529
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 23
+# File: module/Application/view/application/hotels/info.phtml, line: 908
+# File: module/Application/view/application/hotels/info.phtml, line: 1028
+# File: module/Application/view/application2/hotels/info.phtml, line: 271
+msgid "Comfort"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 529
+# File: module/Application/view/application/destinations/disneysearch.phtml, line: 311
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 23
+# File: module/Application/view/application/hotels/search.phtml, line: 366
+msgid "Pool"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 529
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 23
+msgid "Beach"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 530
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 24
+msgid "Bar"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 530
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 24
+msgid "Internet"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 530
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 24
+msgid "WiFi"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 531
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 25
+msgid "Building"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 594
+#, php-format
+msgid "Guests rate these hotels %1$s on average, from %2$s reviews"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 597
+#, php-format
+msgid "Best rated by guests: %1$s, %2$s"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 602
+#, php-format
+msgid "Top for %1$s: %2$s, %3$s"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 608
+msgid "family"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 617
+#, php-format
+msgid "Most hotels are in %1$s"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 620
+#, php-format
+msgid "%1$s of these hotels have 5 stars"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 627
+#, php-format
+msgid "in %s"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 649
+# File: module/Application/view/application/destinations/disneysearch.phtml, line: 237
+# File: module/Application/view/application/hotels/search2-nov-before-cardchanges-tripadvisor.phtml, line: 985
+# File: module/Application/view/application/hotels/search2-nov11-before-cardchanges.phtml, line: 985
+# File: module/Application/view/application/hotels/search2.attemp.3.nov.11.phtml, line: 985
+# File: module/Application/view/application/hotels/search.phtml, line: 292
+# File: module/Application/view/application/hotels/search2.phtml, line: 999
+msgid "Star rating"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 678
+msgid "Promo"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 685
+#, php-format
+msgid "%s reviews"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 703
+msgid "No hotels match your search."
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 710
+# File: module/Application/view/application/escorted-tours/confirm3.phtml, line: 303
+# File: module/Application/view/application/escorted-tours/payment3.phtml, line: 304
+# File: module/Application/view/application/escorted-tours/search2.phtml, line: 688
+# File: module/Application/view/application/escorted-tours/search2.phtml, line: 861
+# File: module/Application/view/application/escorted-tours/select3.phtml, line: 334
+# File: module/Application/view/application/escorted-tours/summary3.phtml, line: 233
+# File: module/Application/view/application/escorted-tours/passengers3.phtml, line: 316
+# File: _backup/dec16-3ds.escorted-tours-payment3.phtml, line: 304
+# File: _backup/dec16-3ds.escorted-tours-confirm3.phtml, line: 297
+msgid "Tour"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 730
+msgid "city"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 736
+# File: module/Application/view/application/group-tours/detail.phtml, line: 189
+# File: module/Application/view/application/group-tours/index.phtml, line: 302
+msgid "Next departure"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 775
+msgid "More offers"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 775
+# File: module/Application/view/application/destinations/sales2.phtml, line: 248
+# File: module/Application/view/application/destinations/sales2.phtml, line: 318
+# File: module/Application/view/application/destinations/sales2.phtml, line: 393
+# File: module/Application/view/application/sales/index2.phtml, line: 245
+# File: module/Application/view/application/sales/index2.phtml, line: 470
+msgid "offer"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 791
+msgid "tour"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 794
+msgid "activity"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 811
+msgid "See offer"
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 821
+msgid "There are no offers on this page right now."
+msgstr ""
+#
+# File: module/Application/view/application/content/pages2.phtml, line: 830
+# File: module/Application/view/application/destinations/sales2.phtml, line: 285
+# File: module/Application/view/application/quote/partials/sendquote.phtml, line: 343
+# File: module/Application/view/application/sales/index2.phtml, line: 264
+msgid "Link copied"
 msgstr ""
 #
 # File: module/Application/view/application/cruises/partial/cr-loader.phtml, line: 30
@@ -37665,7 +37839,7 @@ msgstr ""
 # File: module/Application/view/application/cruises/offer3.phtml, line: 623
 # File: module/Application/view/application/cruises/offer3.phtml, line: 868
 # File: module/Application/view/application/escorted-tours/info3.phtml, line: 743
-# File: module/Application/view/application/hotels/info2.phtml, line: 1040
+# File: module/Application/view/application/hotels/info2.phtml, line: 1043
 # File: module/Application/view/application/packages/info2.phtml, line: 523
 # File: module/Application/view/application/packages/info2.phtml, line: 799
 # File: module/Application/view/application/sales/index2.phtml, line: 387
@@ -37749,7 +37923,7 @@ msgstr ""
 # File: module/Application/view/application/disney-tickets/search2.phtml, line: 251
 # File: module/Application/view/application/escorted-tours/info3.phtml, line: 629
 # File: module/Application/view/application/escorted-tours/info3.phtml, line: 1059
-# File: module/Application/view/application/hotels/info2.phtml, line: 575
+# File: module/Application/view/application/hotels/info2.phtml, line: 577
 # File: module/Application/view/application/trips/detail2.phtml, line: 868
 # File: module/Application/view/application/trips/detail2.phtml, line: 999
 # File: module/Application/view/application/trips/detail2.phtml, line: 1071
@@ -37775,7 +37949,7 @@ msgstr ""
 # File: module/Application/view/application/cruises/offer3.phtml, line: 740
 # File: module/Application/view/application/cruises/offer3.phtml, line: 872
 # File: module/Application/view/application/escorted-tours/info3.phtml, line: 1060
-# File: module/Application/view/application/hotels/info2.phtml, line: 576
+# File: module/Application/view/application/hotels/info2.phtml, line: 578
 msgid "Read less"
 msgstr ""
 #
@@ -37836,13 +38010,13 @@ msgstr ""
 # File: module/Application/view/application/escorted-tours/info3.phtml, line: 591
 # File: module/Application/view/application/escorted-tours/info3.phtml, line: 670
 # File: module/Application/view/application/escorted-tours/info3.phtml, line: 718
-# File: module/Application/view/application/hotels/info2.phtml, line: 995
+# File: module/Application/view/application/hotels/info2.phtml, line: 998
 msgid "Open photo"
 msgstr ""
 #
 # File: module/Application/view/application/cruises/offer3.phtml, line: 896
 # File: module/Application/view/application/escorted-tours/info3.phtml, line: 595
-# File: module/Application/view/application/hotels/info2.phtml, line: 999
+# File: module/Application/view/application/hotels/info2.phtml, line: 1002
 #, php-format
 msgid "Show all %d photos"
 msgstr ""
@@ -38469,23 +38643,6 @@ msgstr ""
 # File: module/Application/view/application/cruises/select3.phtml, line: 392
 # File: module/Application/view/application/cruises/select4.phtml, line: 727
 msgid "Select the room number according to the type of cabin selected"
-msgstr ""
-#
-# File: module/Application/view/application/cruises/select.old.sep.8.2026.phtml, line: 205
-# File: module/Application/view/application/cruises/select.old.sep.8.2026.phtml, line: 207
-# File: module/Application/view/application/cruises/select.phtml, line: 248
-# File: module/Application/view/application/cruises/select.phtml, line: 250
-# File: module/Application/view/application/cruises/select2.phtml, line: 339
-# File: module/Application/view/application/cruises/select2.phtml, line: 341
-# File: module/Application/view/application/cruises/select3.phtml, line: 396
-# File: module/Application/view/application/cruises/select3.phtml, line: 398
-# File: module/Application/view/application/cruises/select4.phtml, line: 242
-# File: module/Application/view/application/hotels/info.phtml, line: 896
-# File: module/Application/view/application/hotels/info.phtml, line: 1016
-# File: module/Application/view/application2/hotels/info.phtml, line: 259
-# File: module/Application/view/offers/travelers-choice/index.phtml, line: 498
-# File: module/Application/view/offers/travelers-choice/index.phtml, line: 623
-msgid "Location"
 msgstr ""
 #
 # File: module/Application/view/application/cruises/select.old.sep.8.2026.phtml, line: 210
@@ -40475,7 +40632,7 @@ msgstr ""
 # File: module/Application/view/application/destinations/lasvegas2.phtml, line: 319
 # File: module/Application/view/application/destinations/lasvegas2.phtml, line: 466
 # File: module/Application/view/application/escorted-tours/info3.phtml, line: 1061
-# File: module/Application/view/application/hotels/info2.phtml, line: 583
+# File: module/Application/view/application/hotels/info2.phtml, line: 585
 # File: module/Application/view/application/packages/view2.phtml, line: 256
 # File: module/Application/view/application/packages/view2.phtml, line: 386
 msgid "Photo"
@@ -41198,15 +41355,6 @@ msgstr ""
 msgid "Select residency"
 msgstr ""
 #
-# File: module/Application/view/application/destinations/disneysearch.phtml, line: 237
-# File: module/Application/view/application/hotels/search2-nov-before-cardchanges-tripadvisor.phtml, line: 985
-# File: module/Application/view/application/hotels/search2-nov11-before-cardchanges.phtml, line: 985
-# File: module/Application/view/application/hotels/search2.attemp.3.nov.11.phtml, line: 985
-# File: module/Application/view/application/hotels/search.phtml, line: 292
-# File: module/Application/view/application/hotels/search2.phtml, line: 999
-msgid "Star rating"
-msgstr ""
-#
 # File: module/Application/view/application/destinations/disneysearch.phtml, line: 247
 # File: module/Application/view/application/hotels/search.phtml, line: 302
 # File: translate-dummy.php, line: 85
@@ -41296,11 +41444,6 @@ msgstr ""
 # File: module/Application/view/application/destinations/disneysearch.phtml, line: 308
 # File: module/Application/view/application/hotels/search.phtml, line: 363
 msgid "Restaurant"
-msgstr ""
-#
-# File: module/Application/view/application/destinations/disneysearch.phtml, line: 311
-# File: module/Application/view/application/hotels/search.phtml, line: 366
-msgid "Pool"
 msgstr ""
 #
 # File: module/Application/view/application/destinations/disneysearch.phtml, line: 314
@@ -44512,7 +44655,7 @@ msgid "Searching the best rates"
 msgstr ""
 #
 # File: module/Application/view/application/hotels/partial/h2-loader.phtml, line: 49
-# File: module/Application/view/application/hotels/info2.phtml, line: 2697
+# File: module/Application/view/application/hotels/info2.phtml, line: 2703
 msgid "Checking rooms and availability"
 msgstr ""
 #
@@ -44521,7 +44664,7 @@ msgid "Comparing rates and meal plans"
 msgstr ""
 #
 # File: module/Application/view/application/hotels/partial/h2-loader.phtml, line: 83
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 34
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 38
 # File: module/Application/view/application/hotels/confirm2.phtml, line: 505
 # File: module/Application/view/application/hotels/goinfo2.phtml, line: 180
 # File: module/Application/view/application/hotels/payment2.phtml, line: 817
@@ -44535,7 +44678,7 @@ msgid "Check-in"
 msgstr ""
 #
 # File: module/Application/view/application/hotels/partial/h2-loader.phtml, line: 84
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 35
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 39
 # File: module/Application/view/application/hotels/confirm2.phtml, line: 512
 # File: module/Application/view/application/hotels/goinfo2.phtml, line: 181
 # File: module/Application/view/application/hotels/payment2.phtml, line: 822
@@ -44570,62 +44713,87 @@ msgstr ""
 msgid "Extras are provided by the hotel and added to your booking total."
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 38
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 42
 msgid "Pick your check-in date"
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 39
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 43
 msgid "Now pick your check-out date"
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 40
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 44
 msgid "Some nights of these dates are not available."
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 41
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 45
 msgid "Stays of up to 30 nights."
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 42
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 46
 msgid "The calendar is not available right now."
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 43
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 95
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 47
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 103
 msgid "Loading prices..."
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 88
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 94
 msgid "Price & availability calendar"
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 90
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 96
+msgid "Calendar prices come from a single supplier and are for reference only. When you search your dates we compare all our suppliers, so the final price can be lower, or a date shown as unavailable here may still have rooms. Prices and availability are confirmed at booking."
+msgstr ""
+#
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 98
 msgid "Previous months"
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 91
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 99
 msgid "Next months"
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 93
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 101
 #, php-format
-msgid "Lowest price per night for one room, %d adult(s). Minimum stays may apply."
+msgid "Reference prices: the lowest price per night for one room, %d adult(s), from one of our suppliers. Search your dates to see every rate, which can be lower. Minimum stays may apply."
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 97
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 105
 msgid "Lower"
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 97
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 105
 msgid "Average"
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 97
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 105
 msgid "Higher"
 msgstr ""
 #
-# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 99
+# File: module/Application/view/application/hotels/partial/omnibees-calendar.phtml, line: 107
 msgid "Search these dates"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 28
+msgid "Families"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 29
+msgid "Couples"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 30
+msgid "Solo travelers"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 30
+msgid "Business travelers"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/partial/metareviews.phtml, line: 38
+#, php-format
+msgid "Based on %s reviews"
 msgstr ""
 #
 # File: module/Application/view/application/hotels/brands2.phtml, line: 366
@@ -44878,8 +45046,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/payment2.phtml, line: 848
 # File: module/Application/view/application/hotels/summary2.phtml, line: 471
 # File: module/Application/view/application/hotels/passengers2.phtml, line: 702
-# File: module/Application/view/application/hotels/info2.phtml, line: 1274
 # File: module/Application/view/application/hotels/info.phtml, line: 687
+# File: module/Application/view/application/hotels/info2.phtml, line: 1277
 # File: module/Application/view/application2/hotels/info.phtml, line: 446
 msgid "The hotel must confirm this rate. Your booking stays pending until the hotel confirms it."
 msgstr ""
@@ -44899,8 +45067,8 @@ msgstr ""
 # File: module/Application/view/application/hotels/payment2.phtml, line: 849
 # File: module/Application/view/application/hotels/summary2.phtml, line: 472
 # File: module/Application/view/application/hotels/passengers2.phtml, line: 703
-# File: module/Application/view/application/hotels/info2.phtml, line: 1276
 # File: module/Application/view/application/hotels/info.phtml, line: 688
+# File: module/Application/view/application/hotels/info2.phtml, line: 1279
 # File: module/Application/view/application2/hotels/info.phtml, line: 447
 msgid "The hotel charges the card before the stay."
 msgstr ""
@@ -44910,9 +45078,9 @@ msgstr ""
 # File: module/Application/view/application/hotels/payment2.phtml, line: 849
 # File: module/Application/view/application/hotels/summary2.phtml, line: 472
 # File: module/Application/view/application/hotels/passengers2.phtml, line: 703
-# File: module/Application/view/application/hotels/info2.phtml, line: 1344
-# File: module/Application/view/application/hotels/info2.phtml, line: 1345
 # File: module/Application/view/application/hotels/info.phtml, line: 688
+# File: module/Application/view/application/hotels/info2.phtml, line: 1347
+# File: module/Application/view/application/hotels/info2.phtml, line: 1348
 # File: module/Application/view/application2/hotels/info.phtml, line: 447
 msgid "Package rate"
 msgstr ""
@@ -45415,160 +45583,6 @@ msgstr ""
 msgid "Hotel Search"
 msgstr ""
 #
-# File: module/Application/view/application/hotels/info2.phtml, line: 577
-# File: module/Application/view/application/hotels/info2.phtml, line: 1309
-#, php-format
-msgid "Show %d more options"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 579
-# File: translate-dummy.php, line: 106
-msgid "per night"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 581
-# File: module/Application/view/application/hotels/info2.phtml, line: 1251
-#, php-format
-msgid "for %d nights"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 582
-msgid "No rates match these filters."
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 585
-msgid "ReCaptcha verification failed."
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 586
-# File: translate-dummy.php, line: 189
-msgid "Choose your dates and travelers, then search to see live rates for this hotel."
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 587
-msgid "Please confirm you are not a robot to see the live price of this package."
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 977
-# File: module/Application/view/application/hotels/info2.phtml, line: 1337
-#, php-format
-msgid "%s-star hotel"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1233
-msgid "Photos of"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1259
-# File: module/Application/view/application/trip-planner/hotels.phtml, line: 114
-# File: module/Application/view/application/trip-planner/hotels.phtml, line: 122
-# File: module/Application/view/application/trip-planner/insurance.phtml, line: 69
-# File: module/Application/view/application/trip-planner/summary.phtml, line: 94
-# File: module/Application/view/application/trip-planner/summary.phtml, line: 187
-# File: module/Application/view/application/trip-planner/summary.phtml, line: 228
-msgid "Non-refundable"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1296
-# File: module/Application/view/application/hotels/info2.phtml, line: 1501
-#, php-format
-msgid "Total for %d nights"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1337
-msgid "Official category"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1338
-#, php-format
-msgid "%d rooms"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1338
-msgid "Property size"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1339
-msgid "Pets allowed"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1339
-msgid "As stated by the property"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1339
-msgid "No pets"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1340
-# File: module/Application/view/application/hotels/info2.phtml, line: 1341
-msgid "On selected rates for your dates"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1341
-msgid "Meals available"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1342
-msgid "Board option for your dates"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1343
-#, php-format
-msgid "%s km to %s"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1343
-msgid "Nearest airport"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1344
-msgid "Flights included"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1345
-msgid "Airport transfers included"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1347
-#, php-format
-msgid "%s%% recommend"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1347
-msgid "Guest reviews"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1358
-#, php-format
-msgid "Show all %d highlights"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1380
-# File: module/Application/view/application/index/index.phtml, line: 1142
-# File: module/Application/view/application/index/index.phtml, line: 1145
-# File: module/Application/view/application/transfers/index.phtml, line: 71
-# File: module/Application/view/application/transfers/index.phtml, line: 74
-# File: module/Application/view/application/transfers/index2.phtml, line: 201
-# File: module/Application/view/application/transfers/index2.phtml, line: 205
-# File: module/Application/view/application/transfers/index3.phtml, line: 211
-# File: module/Application/view/application/transfers/index3.phtml, line: 213
-msgid "Airport"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 1441
-#, php-format
-msgid "Read all %d reviews"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 2617
-msgid "less than the lowest public price"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info2.phtml, line: 2698
-msgid "Confirming the rate"
-msgstr ""
-#
 # File: module/Application/view/application/hotels/info.phtml, line: 139
 msgid "Rating"
 msgstr ""
@@ -45749,50 +45763,16 @@ msgstr ""
 msgid "Customers Review"
 msgstr ""
 #
-# File: module/Application/view/application/hotels/info.phtml, line: 890
-# File: module/Application/view/application/hotels/info.phtml, line: 1010
-# File: module/Application/view/application/insurances/search.phtml, line: 290
-# File: module/Application/view/application/insurances/search.phtml, line: 405
-# File: module/Application/view/application/insurances/search2.phtml, line: 358
-# File: module/Application/view/application2/hotels/info.phtml, line: 253
-msgid "Value"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info.phtml, line: 902
-# File: module/Application/view/application/hotels/info.phtml, line: 1022
-# File: module/Application/view/application2/hotels/info.phtml, line: 265
-msgid "Cleanliness"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info.phtml, line: 908
-# File: module/Application/view/application/hotels/info.phtml, line: 1028
-# File: module/Application/view/application2/hotels/info.phtml, line: 271
-msgid "Comfort"
-msgstr ""
-#
 # File: module/Application/view/application/hotels/info.phtml, line: 914
 # File: module/Application/view/application/hotels/info.phtml, line: 1034
 # File: module/Application/view/application2/hotels/info.phtml, line: 277
 msgid "Neighborhood"
 msgstr ""
 #
-# File: module/Application/view/application/hotels/info.phtml, line: 920
-# File: module/Application/view/application/hotels/info.phtml, line: 1040
-# File: module/Application/view/application2/hotels/info.phtml, line: 283
-# File: translate-dummy.php, line: 103
-msgid "Amenities"
-msgstr ""
-#
 # File: module/Application/view/application/hotels/info.phtml, line: 926
 # File: module/Application/view/application/hotels/info.phtml, line: 1046
 # File: module/Application/view/application2/hotels/info.phtml, line: 289
 msgid "Condition"
-msgstr ""
-#
-# File: module/Application/view/application/hotels/info.phtml, line: 932
-# File: module/Application/view/application/hotels/info.phtml, line: 1052
-# File: module/Application/view/application2/hotels/info.phtml, line: 295
-msgid "Service"
 msgstr ""
 #
 # File: module/Application/view/application/hotels/info.phtml, line: 938
@@ -45941,6 +45921,160 @@ msgstr ""
 #
 # File: module/Application/view/application/hotels/info.phtml, line: 2025
 msgid "Personal Non‑Transferable Rate - Only You Can Use This Price"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 579
+# File: module/Application/view/application/hotels/info2.phtml, line: 1312
+#, php-format
+msgid "Show %d more options"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 581
+# File: translate-dummy.php, line: 106
+msgid "per night"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 583
+# File: module/Application/view/application/hotels/info2.phtml, line: 1254
+#, php-format
+msgid "for %d nights"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 584
+msgid "No rates match these filters."
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 587
+msgid "ReCaptcha verification failed."
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 588
+# File: translate-dummy.php, line: 189
+msgid "Choose your dates and travelers, then search to see live rates for this hotel."
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 589
+msgid "Please confirm you are not a robot to see the live price of this package."
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 980
+# File: module/Application/view/application/hotels/info2.phtml, line: 1340
+#, php-format
+msgid "%s-star hotel"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1236
+msgid "Photos of"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1262
+# File: module/Application/view/application/trip-planner/hotels.phtml, line: 114
+# File: module/Application/view/application/trip-planner/hotels.phtml, line: 122
+# File: module/Application/view/application/trip-planner/insurance.phtml, line: 69
+# File: module/Application/view/application/trip-planner/summary.phtml, line: 94
+# File: module/Application/view/application/trip-planner/summary.phtml, line: 187
+# File: module/Application/view/application/trip-planner/summary.phtml, line: 228
+msgid "Non-refundable"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1299
+# File: module/Application/view/application/hotels/info2.phtml, line: 1507
+#, php-format
+msgid "Total for %d nights"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1340
+msgid "Official category"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1341
+#, php-format
+msgid "%d rooms"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1341
+msgid "Property size"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1342
+msgid "Pets allowed"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1342
+msgid "As stated by the property"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1342
+msgid "No pets"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1343
+# File: module/Application/view/application/hotels/info2.phtml, line: 1344
+msgid "On selected rates for your dates"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1344
+msgid "Meals available"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1345
+msgid "Board option for your dates"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1346
+#, php-format
+msgid "%s km to %s"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1346
+msgid "Nearest airport"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1347
+msgid "Flights included"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1348
+msgid "Airport transfers included"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1350
+#, php-format
+msgid "%s%% recommend"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1350
+msgid "Guest reviews"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1361
+#, php-format
+msgid "Show all %d highlights"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1383
+# File: module/Application/view/application/index/index.phtml, line: 1142
+# File: module/Application/view/application/index/index.phtml, line: 1145
+# File: module/Application/view/application/transfers/index.phtml, line: 71
+# File: module/Application/view/application/transfers/index.phtml, line: 74
+# File: module/Application/view/application/transfers/index2.phtml, line: 201
+# File: module/Application/view/application/transfers/index2.phtml, line: 205
+# File: module/Application/view/application/transfers/index3.phtml, line: 211
+# File: module/Application/view/application/transfers/index3.phtml, line: 213
+msgid "Airport"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 1447
+#, php-format
+msgid "Read all %d reviews"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 2623
+msgid "less than the lowest public price"
+msgstr ""
+#
+# File: module/Application/view/application/hotels/info2.phtml, line: 2704
+msgid "Confirming the rate"
 msgstr ""
 #
 # File: module/Application/view/application/index/index2-content.phtml, line: 117
